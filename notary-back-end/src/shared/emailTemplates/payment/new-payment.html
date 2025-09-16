@@ -1,0 +1,16 @@
+<div>
+  <div class="email-receiver">
+    Dear, <b>{{username}}</b>!
+  </div>
+  <div class="email-content">
+    <div class="email-content-top">Payment created for your transaction</div>
+    <div class="email-body">
+      <p>{{reference}} - {{description}}</p>
+      <p>Amount: {{amount}}</p>
+      <p>Created time: {{createdAt}}</p>
+    </div>
+    <div class="email-content-bottom" style="margin-top: 30px">
+      <a class="btn-email-action" href="{{url}}">Transaction details</a>
+    </div>
+  </div>
+</div>

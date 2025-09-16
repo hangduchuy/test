@@ -1,0 +1,24 @@
+export enum Type {
+  BOND = 'BOND',
+  COMMISSION = 'COMMISSION',
+  INSURANCE = 'INSURANCE',
+  TRANSACTION = 'TRANSACTION',
+  APPOINTMENT = 'APPOINTMENT',
+}
+
+export enum SubType {
+  SHIPPING_LABEL = 'SHIPPING_LABEL',
+  SCANNED = 'SCANNED',
+  COMMON = 'COMMON',
+}
+
+export enum Status {
+  VERIFIED = 'VERIFIED',
+  UNVERIFIED = 'UNVERIFIED',
+  PENDING = 'PENDING',
+}
+
+export enum Direction {
+  UPLOAD = 'UPLOAD',
+  DOWNLOAD = 'DOWNLOAD',
+}

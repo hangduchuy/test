@@ -1,0 +1,131 @@
+{
+  "data": {
+    "findOneUserEntity": {
+      "id": "de6ddfa7-589f-44b7-a351-48ead0ba8e81",
+      "status": "ACTIVE",
+      "email": "employee@zigvy.com",
+      "role": "CLIENT",
+      "firstName": "Zigvy",
+      "lastName": "Employee",
+      "avatar": null,
+      "availability": [],
+      "availabilityTimezone": null,
+      "maximumDistance": null,
+      "otherEmails": [],
+      "contacts": [
+        {
+          "id": "693221f0-c0a6-4692-8000-6bf6dce0b6db",
+          "updatedAt": "2023-04-03T03:39:54.949Z",
+          "createdAt": "2023-04-03T03:39:54.949Z",
+          "status": "ACTIVE",
+          "number": "+13232323232",
+          "numberType": "CELL",
+          "type": "MAIN",
+          "__typename": "Contact"
+        }
+      ],
+      "documents": [],
+      "notaryServiceTypes": [],
+      "address1": "Ngoc Quang, 9200 Bolsa Ave",
+      "address2": "",
+      "city": "Westminster",
+      "zip": "92683",
+      "state": "CA",
+      "paymentDetail": null,
+      "paymentAddress": null,
+      "isVerified": false,
+      "userAddress": null,
+      "docShippingAddress": null,
+      "companyRole": "REGULAR",
+      "emailDisable": {
+        "all": false,
+        "invoice": false,
+        "payment": false,
+        "profile": false,
+        "assignment": false,
+        "appointment": false,
+        "transaction": false
+      },
+      "ableScanDoc": false,
+      "assignedTransactions": [],
+      "company": {
+        "id": "dea15e7f-8710-489e-b7e9-bf9d94deb67a",
+        "name": "Zigvy",
+        "address": {},
+        "serviceTypes": [
+          {
+            "id": "09516ff0-7ad3-4f86-b2e7-f9320d15df13",
+            "updatedAt": "2023-03-27T19:54:09.015Z",
+            "createdAt": "2023-03-27T19:54:09.015Z",
+            "status": "ACTIVE",
+            "name": "Ngoc",
+            "description": "this is nice",
+            "defaultPrice": {
+              "clientInPersonFee": 5,
+              "clientRONFee": 5,
+              "notaryFeePercentage": 5,
+              "__typename": "PriceSetting"
+            },
+            "transactionTypes": [
+              {
+                "id": "8469c74b-1b1f-49bc-8915-94a424f16c73",
+                "description": "Ngoc",
+                "name": "test",
+                "configs": {
+                  "RON": {
+                    "duration": 3600
+                  },
+                  "IN_PERSON": {
+                    "duration": 3600
+                  }
+                },
+                "defaultPrice": {
+                  "clientInPersonFee": 5,
+                  "clientRONFee": 5,
+                  "notaryGetInPerson": 5,
+                  "notaryGetRON": 5,
+                  "brokerFeeRON": 5,
+                  "brokerFeeInPerson": 5,
+                  "notaryFeePercentage": 5,
+                  "__typename": "PriceSetting"
+                },
+                "__typename": "TransactionType"
+              }
+            ],
+            "__typename": "ServiceType"
+          }
+        ],
+        "__typename": "Company"
+      },
+      "inviteUrl": "http://localhost:3000/signup?token=ca9236834b9e83b7ea925c8b62358c0fdcad19687c32cfecac5cede369136759",
+      "usersLocations": [
+        {
+          "id": "68b5ecee-d552-4f1e-9deb-1bc22985fc76",
+          "manageUsersPermission": false,
+          "clientPermission": true,
+          "location": {
+            "number": "+14434343434",
+            "id": "25ca7f7b-9698-4add-9f30-915e8277aa6b",
+            "name": "Ngoc",
+            "address": {
+              "zip": "80219",
+              "city": "Denver",
+              "state": "CO",
+              "address1": "State Farm Insurance Agent, 1699 S Federal",
+              "address2": ""
+            },
+            "__typename": "Location"
+          },
+          "__typename": "UsersLocations"
+        }
+      ],
+      "isAssignedTransaction": false,
+      "mainLocation": {
+        "id": "25ca7f7b-9698-4add-9f30-915e8277aa6b",
+        "name": "Ngoc",
+        "__typename": "Location"
+      },
+      "__typename": "User"
+    }
+  }
+}

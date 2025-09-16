@@ -1,0 +1,50 @@
+query getTransactionTableAppointments($transactionId: String) {
+  findAppointmentEntity(transaction: $transactionId) {
+    data {
+      ...BaseAppointmentFields
+      type
+      notary {
+        ...BaseUserFields
+        avatar {
+          ...Avatar
+        }
+      }
+      assignments {
+        ...BaseAssignmentFields
+      }
+      assignedSignatories {
+        ...BaseSignatoryFields
+      }
+    }
+    meta {
+      ...Meta
+    }
+  }
+}
+
+query getNotaryModalAppointment($appointmentId: String) {
+  findOneAppointmentEntity(id: $appointmentId) {
+    id
+    status
+    assignments {
+      id
+      status
+      notary {
+        id
+      }
+      createdAt
+    }
+    price {
+      notaryFeePercentage
+      notaryInPersonOffer
+      notaryRONOffer
+      systemInPersonFee
+      systemRONFee
+    }
+    address
+    transaction {
+      requiredScanDoc
+      id
+    }
+  }
+}

@@ -1,0 +1,81 @@
+.base-structure-wrapper {
+  height: 100%;
+  padding: 0;
+  position: relative;
+  .ant-pagination {
+    margin-right: 10px;
+  }
+  .base-structure {
+    // add padding because of chatbox;
+    display: flex;
+    align-items: stretch;
+    flex-flow: column nowrap;
+    height: 100%;
+    background-color: white;
+    position: relative;
+    .base-head {
+      border-bottom: 1px solid @gray-color;
+      display: flex;
+      flex-flow: column nowrap;
+      flex: 0 0 auto;
+      & .base-head-upper {
+        display: flex;
+        padding: 15px 15px 0;
+        min-height: 66px;
+        .common-page-header  {
+          width: 100%;
+          & > * {
+            padding-bottom: 15px;
+          }
+          .header-side {
+            display: flex;
+            max-width: 100%;
+          }
+        }
+      }
+      & .base-head-under {
+        padding: 15px;
+        border-top: 1px solid @gray-color;
+      }
+    }
+    .base-body {
+      display: flex;
+      flex-flow: row nowrap;
+      overflow: hidden;
+      flex: 1 1 auto;
+      align-items: stretch;
+      & > * {
+        // height: 100%;
+      }
+      & .base-body-left {
+        border-right: 1px solid @gray-color;
+        transition: transform 0.2s;
+        &.mobile {
+          background: white;
+          position: absolute;
+          left: 0;
+          top: 0;
+          width: auto;
+          z-index: 10;
+          & .close-base-left-button {
+            position: absolute;
+            top: 0;
+            z-index: 10;
+            right: 0;
+            > button {
+              border: none;
+              background-color: transparent;
+            }
+          }
+        }
+      }
+      & .base-body-main {
+        display: flex;
+        overflow-x: auto;
+        &.mobile {
+          // padding: 15px;
+        }
+      }
+    }
+  }
+}

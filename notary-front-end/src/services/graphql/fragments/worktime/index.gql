@@ -1,0 +1,6 @@
+fragment BaseWorkTimeFields on Worktime {
+  id
+  createdAt
+  from
+  to
+}

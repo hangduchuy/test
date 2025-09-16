@@ -1,0 +1,19 @@
+fragment PriceFields on PriceSetting {
+  priceInPerson
+  priceRON
+}
+
+fragment ClientFee on PriceSetting {
+  clientInPersonFee
+  clientRONFee
+}
+
+fragment NotaryGet on PriceSetting {
+  notaryGetInPerson
+  notaryGetRON
+}
+
+fragment BasePriceSettingFields on PriceSetting {
+  id
+  createdAt
+}

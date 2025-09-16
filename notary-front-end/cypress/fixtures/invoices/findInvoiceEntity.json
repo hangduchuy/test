@@ -1,0 +1,17 @@
+{
+  "data": {
+    "findInvoiceEntity": {
+      "data": [],
+      "meta": {
+        "page": 1,
+        "take": 10,
+        "itemCount": 0,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "pageCount": 0,
+        "__typename": "PageMetaDto"
+      },
+      "__typename": "InvoiceEntityPageDto"
+    }
+  }
+}

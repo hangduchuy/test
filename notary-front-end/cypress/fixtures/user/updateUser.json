@@ -1,0 +1,213 @@
+{
+  "data": {
+    "updateUserEntity": {
+      "id": "13f46316-1e7c-4e32-b456-e8978026abd8",
+      "status": "ACTIVE",
+      "email": "notary@zigvy.com",
+      "role": "NOTARY",
+      "firstName": "DEFAULT",
+      "lastName": "NOTARY",
+      "avatar": null,
+      "availability": [
+        {
+          "id": "1d18735b-a643-460d-8f5d-26a33fe42b15",
+          "updatedAt": "2023-04-04T20:26:09.937Z",
+          "createdAt": "2023-04-04T20:26:09.937Z",
+          "status": "ACTIVE",
+          "day": "MONDAY",
+          "availability": true,
+          "worktimes": [
+            { "id": "704bbe95-1e89-49e1-8963-a46a9d2383ed", "from": "00:00", "to": "23:59", "__typename": "Worktime" }
+          ],
+          "__typename": "Workday"
+        },
+        {
+          "id": "ded5b5c3-89bb-43b3-8728-73c738534927",
+          "updatedAt": "2023-04-04T20:26:09.937Z",
+          "createdAt": "2023-04-04T20:26:09.937Z",
+          "status": "ACTIVE",
+          "day": "TUESDAY",
+          "availability": true,
+          "worktimes": [
+            { "id": "7490b17e-18e2-4d5c-9f2c-b1f97bdd7127", "from": "00:00", "to": "23:59", "__typename": "Worktime" }
+          ],
+          "__typename": "Workday"
+        },
+        {
+          "id": "c096dbe0-cea5-489a-869b-3dde9d5db9eb",
+          "updatedAt": "2023-04-04T20:26:09.937Z",
+          "createdAt": "2023-04-04T20:26:09.937Z",
+          "status": "ACTIVE",
+          "day": "WEDNESDAY",
+          "availability": true,
+          "worktimes": [
+            { "id": "fc9b1683-8bf4-4018-afd5-72b2d548183d", "from": "00:00", "to": "23:59", "__typename": "Worktime" }
+          ],
+          "__typename": "Workday"
+        },
+        {
+          "id": "a3ea74a6-6cb7-4ef9-9195-89f5a9a75a95",
+          "updatedAt": "2023-04-04T20:26:09.937Z",
+          "createdAt": "2023-04-04T20:26:09.937Z",
+          "status": "ACTIVE",
+          "day": "THURSDAY",
+          "availability": true,
+          "worktimes": [
+            { "id": "67a9f404-7280-49cb-9798-ce6543927d6a", "from": "00:00", "to": "23:59", "__typename": "Worktime" }
+          ],
+          "__typename": "Workday"
+        },
+        {
+          "id": "2008d152-e328-47c8-a184-531e8ddc7731",
+          "updatedAt": "2023-04-04T20:26:09.937Z",
+          "createdAt": "2023-04-04T20:26:09.937Z",
+          "status": "ACTIVE",
+          "day": "FRIDAY",
+          "availability": true,
+          "worktimes": [
+            { "id": "4568ae6c-ab7b-46d0-a336-faac249ecbd2", "from": "00:00", "to": "23:59", "__typename": "Worktime" }
+          ],
+          "__typename": "Workday"
+        },
+        {
+          "id": "543dc655-35cd-4655-879c-715fbacecbfc",
+          "updatedAt": "2023-04-04T20:26:09.937Z",
+          "createdAt": "2023-04-04T20:26:09.937Z",
+          "status": "ACTIVE",
+          "day": "SATURDAY",
+          "availability": true,
+          "worktimes": [
+            { "id": "44673252-b133-4ffc-b289-a3446c142fb2", "from": "00:00", "to": "23:59", "__typename": "Worktime" }
+          ],
+          "__typename": "Workday"
+        },
+        {
+          "id": "b45b4062-05e0-4bcc-8459-a83c2d4cf34d",
+          "updatedAt": "2023-04-04T20:26:09.937Z",
+          "createdAt": "2023-04-04T20:26:09.937Z",
+          "status": "ACTIVE",
+          "day": "SUNDAY",
+          "availability": true,
+          "worktimes": [
+            { "id": "4940a2a2-be38-441a-8257-f9791343ccba", "from": "00:00", "to": "23:59", "__typename": "Worktime" }
+          ],
+          "__typename": "Workday"
+        }
+      ],
+      "availabilityTimezone": null,
+      "maximumDistance": 999,
+      "otherEmails": [],
+      "contacts": [
+        {
+          "id": "134b5948-0688-4deb-a39d-e18577a373e4",
+          "updatedAt": "2023-04-05T01:04:32.167Z",
+          "createdAt": "2023-04-05T01:00:18.675Z",
+          "status": "ACTIVE",
+          "number": "+84338758008",
+          "numberType": "PHONE",
+          "type": "Test",
+          "__typename": "Contact"
+        }
+      ],
+      "documents": [],
+      "notaryServiceTypes": [
+        {
+          "id": "5861072e-5e85-432d-9b3d-ecfcf306225c",
+          "updatedAt": "2023-04-04T01:43:01.411Z",
+          "createdAt": "2023-04-04T01:43:01.411Z",
+          "status": "ACTIVE",
+          "name": "Test service",
+          "description": "service desc",
+          "defaultPrice": {
+            "clientInPersonFee": 600,
+            "clientRONFee": 100,
+            "notaryFeePercentage": 12,
+            "__typename": "PriceSetting"
+          },
+          "transactionTypes": [
+            {
+              "id": "a1ef0662-9d80-4504-a553-21c8db4721f8",
+              "description": "type desc",
+              "name": "Test Type",
+              "configs": { "RON": { "duration": 3600 }, "IN_PERSON": { "duration": 3600 } },
+              "defaultPrice": {
+                "clientInPersonFee": 600,
+                "clientRONFee": 100,
+                "notaryGetInPerson": 100,
+                "notaryGetRON": 200,
+                "brokerFeeRON": 100,
+                "brokerFeeInPerson": 600,
+                "notaryFeePercentage": 12,
+                "__typename": "PriceSetting"
+              },
+              "__typename": "TransactionType"
+            },
+            {
+              "id": "020232d6-4f9e-46a1-8ab7-fe8e1c294fb8",
+              "description": "type desc",
+              "name": "Test Type",
+              "configs": { "RON": { "duration": 3600 }, "IN_PERSON": { "duration": 3600 } },
+              "defaultPrice": {
+                "clientInPersonFee": 600,
+                "clientRONFee": 100,
+                "notaryGetInPerson": 100,
+                "notaryGetRON": 200,
+                "brokerFeeRON": 100,
+                "brokerFeeInPerson": 600,
+                "notaryFeePercentage": 12,
+                "__typename": "PriceSetting"
+              },
+              "__typename": "TransactionType"
+            },
+            {
+              "id": "50d3208a-716b-4e1b-8c21-5ea970ee2277",
+              "description": "asd",
+              "name": "Test Type 2",
+              "configs": { "RON": { "duration": 3600 }, "IN_PERSON": { "duration": 3600 } },
+              "defaultPrice": {
+                "clientInPersonFee": 600,
+                "clientRONFee": 100,
+                "notaryGetInPerson": 50,
+                "notaryGetRON": 100,
+                "brokerFeeRON": 100,
+                "brokerFeeInPerson": 600,
+                "notaryFeePercentage": 12,
+                "__typename": "PriceSetting"
+              },
+              "__typename": "TransactionType"
+            }
+          ],
+          "__typename": "ServiceType"
+        }
+      ],
+      "address1": "100 William Street",
+      "address2": "",
+      "city": "New York City",
+      "zip": "10038",
+      "state": "NY",
+      "paymentDetail": null,
+      "paymentAddress": null,
+      "isVerified": true,
+      "userAddress": null,
+      "docShippingAddress": null,
+      "companyRole": null,
+      "emailDisable": {
+        "all": false,
+        "invoice": false,
+        "payment": false,
+        "profile": false,
+        "assignment": false,
+        "appointment": false,
+        "transaction": false
+      },
+      "ableScanDoc": true,
+      "assignedTransactions": [],
+      "company": null,
+      "inviteUrl": "http://localhost:3000/signup?token=9262e5905017a20457df0f3dbeee386dcde50e5bc690e499537f7034ce39ef58",
+      "usersLocations": [],
+      "isAssignedTransaction": false,
+      "mainLocation": null,
+      "__typename": "User"
+    }
+  }
+}

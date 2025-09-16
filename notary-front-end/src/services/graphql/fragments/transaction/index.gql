@@ -1,0 +1,18 @@
+fragment TransactionFee on Transaction {
+  clientFee
+  notaryGet
+}
+
+fragment ReturnShipping on Transaction {
+  returnShippingAddress
+  returnShippingNumber
+  returnShippingAccount
+}
+
+fragment BaseTransactionFields on Transaction {
+  id
+  createdAt
+  status
+  reference
+  description
+}

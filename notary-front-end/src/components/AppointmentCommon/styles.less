@@ -1,0 +1,23 @@
+.appointment-collapse:has(.ant-collapse-item-active){
+    background: #F6F6FB;
+}
+
+.custom-border::before {
+    content: " ";
+    position: absolute;
+    border-right: 2px #E6E5F0 solid;
+    top: 25%;
+    left: 0;
+    height: 50%;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+.appointment-collapse-manage-item{
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+.appointment-collapse-manage-item + .appointment-collapse-manage-item{
+    margin-left: 1rem; 
+    padding-left: 1rem; 
+}

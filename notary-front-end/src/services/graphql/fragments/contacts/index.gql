@@ -1,0 +1,7 @@
+fragment Contact on Contact {
+  id
+  createdAt
+  number
+  numberType
+  type
+}

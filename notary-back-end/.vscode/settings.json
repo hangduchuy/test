@@ -1,0 +1,5 @@
+{
+  "cSpell.words": ["Injectable", "microservices", "nestjs", "postgres", "sparkpost"],
+  "editor.detectIndentation": false,
+  "typescript.tsdk": "node_modules/typescript/lib"
+}

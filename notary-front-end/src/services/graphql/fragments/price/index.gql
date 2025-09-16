@@ -1,0 +1,16 @@
+fragment NotaryOffer on Price {
+  notaryInPersonOffer
+  notaryRONOffer
+}
+
+fragment SystemFee on Price {
+  systemInPersonFee
+  systemRONFee
+}
+
+fragment Price on Price {
+  id
+  ...NotaryOffer
+  ...SystemFee
+  notaryFeePercentage
+}

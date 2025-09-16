@@ -1,0 +1,8 @@
+{
+  "data": {
+    "createOrUpdateManyUsersLocationsEntity": [
+      { "id": "3d224140-6d24-4558-b4c0-040605acb9a2", "__typename": "UsersLocations" },
+      { "id": "b165a730-9ae2-4f50-9106-aef3a5c507b4", "__typename": "UsersLocations" }
+    ]
+  }
+}

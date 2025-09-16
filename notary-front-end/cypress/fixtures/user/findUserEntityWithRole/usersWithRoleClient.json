@@ -1,0 +1,93 @@
+{
+  "data": {
+    "findUserEntityWithRole": {
+      "__typename": "UserEntityPageDto",
+      "data": [
+        {
+          "__typename": "User",
+          "inviteUrl": "http://localhost:3000/signup?token=5ed551fb648e5873a84fb6bc763afb92880f31de4539ef6b5aee3062651a3c7c",
+          "companyRole": "REGULAR",
+          "id": "fcb5c01a-81b2-4d37-ad90-3f9aa4308c9b",
+          "updatedAt": "2023-04-04T01:51:39.534Z",
+          "createdAt": "2023-04-04T08:50:45.831Z",
+          "status": "ACTIVE",
+          "email": "LocationAdminClient@gmail.com",
+          "firstName": "THIS IS MOCK DATA",
+          "lastName": "AS WELL",
+          "role": "CLIENT",
+          "isVerified": false,
+          "ableScanDoc": false,
+          "mainLocation": {
+            "__typename": "Location",
+            "id": "3c221037-a3a2-4822-a544-cbb346c29c8b",
+            "name": "Main Office"
+          },
+          "address1": "123 William Street, 123 William St",
+          "address2": "123",
+          "city": "New York City",
+          "zip": "10038",
+          "state": "NY"
+        },
+        {
+          "__typename": "User",
+          "inviteUrl": "http://localhost:3000/signup?token=7d2c9b43ff909411e35beea45be29fbd9fe56a4f71cdfc6955f9a7fc86900d77",
+          "companyRole": "REGULAR",
+          "id": "cc1ca6b3-1a86-40c1-9402-a7bdcf386ef8",
+          "updatedAt": "2023-04-04T01:48:33.873Z",
+          "createdAt": "2023-04-04T08:47:45.039Z",
+          "status": "ACTIVE",
+          "email": "PeasantClient@gmail.com",
+          "firstName": "Peasant",
+          "lastName": "Client",
+          "role": "CLIENT",
+          "isVerified": false,
+          "ableScanDoc": false,
+          "mainLocation": {
+            "__typename": "Location",
+            "id": "3c221037-a3a2-4822-a544-cbb346c29c8b",
+            "name": "Main Office"
+          },
+          "address1": "123 William Street, 123 William St",
+          "address2": "123",
+          "city": "New York City",
+          "zip": "10038",
+          "state": "NY"
+        },
+        {
+          "__typename": "User",
+          "inviteUrl": "http://localhost:3000/signup?token=c936d59a84353b9092f1980ae3f73921672283db8fc96e3f2ee9a8d5ca223ad7",
+          "companyRole": "ADMIN",
+          "id": "ac7fc0fe-0fe5-4491-9d8d-80473597114f",
+          "updatedAt": "2023-04-04T01:46:41.995Z",
+          "createdAt": "2023-04-04T08:44:04.036Z",
+          "status": "ACTIVE",
+          "email": "SuperClient@gmail.com",
+          "firstName": "Super",
+          "lastName": "Client",
+          "role": "CLIENT",
+          "isVerified": false,
+          "ableScanDoc": false,
+          "mainLocation": {
+            "__typename": "Location",
+            "id": "3c221037-a3a2-4822-a544-cbb346c29c8b",
+            "name": "Main Office"
+          },
+          "address1": "123 William Street, 123 William St",
+          "address2": "123",
+          "city": "New York City",
+          "zip": "10038",
+          "state": "NY"
+        }
+      ],
+      "meta": {
+        "__typename": "PageMetaDto",
+        "page": 1,
+        "take": 10,
+        "itemCount": 3,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "pageCount": 1
+      }
+    }
+  }
+}

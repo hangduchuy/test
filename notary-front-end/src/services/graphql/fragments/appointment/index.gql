@@ -1,0 +1,64 @@
+fragment AppointmentShipping on Appointment {
+  autoGenShippingLabel
+  shippingOptions
+}
+
+fragment BaseAppointmentFields on Appointment {
+  id
+  createdAt
+  status
+  type
+  date
+  address
+  duration
+  description
+}
+
+fragment AppointmentCollapse on Appointment {
+  ...BaseAppointmentFields
+  autoGenShippingLabel
+  documentStatus
+  autoAssignStatus
+  labelFiles {
+    ...BaseFileFields
+  }
+  scannedFiles {
+    ...BaseFileFields
+  }
+  files {
+    ...BaseFileFields
+  }
+  assignedSignatories {
+    ...BaseSignatoryFields
+  }
+  mainPrice {
+    ...Price
+  }
+  price {
+    ...Price
+  }
+  notary {
+    ...BaseUserFields
+    ...Address
+    ...FullName
+    docShippingAddress
+    paymentAddress
+    rating
+    avatar {
+      ...Avatar
+    }
+    contacts {
+      ...Contact
+    }
+    documents {
+      ...BaseDocumentFields
+      files {
+        ...BaseFileFields
+        ...PipeFrom
+      }
+    }
+  }
+  ratings {
+    ...CommonUserRating
+  }
+}

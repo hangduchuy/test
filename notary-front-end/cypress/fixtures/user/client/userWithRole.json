@@ -1,0 +1,114 @@
+{
+  "data": {
+    "findUserEntityWithRole": {
+      "data": [
+        {
+          "id": "fcb5c01a-81b2-4d37-ad90-3f9aa4308c9b",
+          "updatedAt": "2023-04-04T01:51:39.534Z",
+          "createdAt": "2023-04-04T08:50:45.831Z",
+          "status": "ACTIVE",
+          "email": "LocationAdminClient@gmail.com",
+          "firstName": "LocationAdmin",
+          "lastName": "Client",
+          "role": "CLIENT",
+          "isVerified": false,
+          "ableScanDoc": false,
+          "mainLocation": {
+            "id": "3c221037-a3a2-4822-a544-cbb346c29c8b",
+            "name": "Main Office",
+            "__typename": "Location"
+          },
+          "__typename": "User",
+          "address1": "123 William Street, 123 William St",
+          "address2": "123",
+          "city": "New York City",
+          "zip": "10038",
+          "state": "NY",
+          "inviteUrl": "http://localhost:3000/signup?token=f3025f8b2fa67a68c614fbbf37b52309f17a231f2a4085644f130afefee49c28",
+          "companyRole": "REGULAR"
+        },
+        {
+          "id": "cc1ca6b3-1a86-40c1-9402-a7bdcf386ef8",
+          "updatedAt": "2023-04-07T01:35:06.819Z",
+          "createdAt": "2023-04-04T08:47:45.039Z",
+          "status": "ACTIVE",
+          "email": "PeasantClient@gmail.com",
+          "firstName": "Peasant",
+          "lastName": "Client",
+          "role": "CLIENT",
+          "isVerified": false,
+          "ableScanDoc": false,
+          "mainLocation": {
+            "id": "3c221037-a3a2-4822-a544-cbb346c29c8b",
+            "name": "Main Office",
+            "__typename": "Location"
+          },
+          "__typename": "User",
+          "address1": "123 William Street, 123 William St",
+          "address2": "123",
+          "city": "New York City",
+          "zip": "10038",
+          "state": "NY",
+          "inviteUrl": "http://localhost:3000/signup?token=4879df7a9eddc3e59dbc10f7bd2447abf89877adf5ea510d95c09ce3a91d86e3",
+          "companyRole": "REGULAR"
+        },
+        {
+          "id": "ac7fc0fe-0fe5-4491-9d8d-80473597114f",
+          "updatedAt": "2023-04-04T01:46:41.995Z",
+          "createdAt": "2023-04-04T08:44:04.036Z",
+          "status": "ACTIVE",
+          "email": "SuperClient@gmail.com",
+          "firstName": "Super",
+          "lastName": "Client",
+          "role": "CLIENT",
+          "isVerified": false,
+          "ableScanDoc": false,
+          "mainLocation": {
+            "id": "3c221037-a3a2-4822-a544-cbb346c29c8b",
+            "name": "Main Office",
+            "__typename": "Location"
+          },
+          "__typename": "User",
+          "address1": "123 William Street, 123 William St",
+          "address2": "123",
+          "city": "New York City",
+          "zip": "10038",
+          "state": "NY",
+          "inviteUrl": "http://localhost:3000/signup?token=0dcb6c8fc867235593486645628a4c5025341f7daef10a9ec47febdc77717e28",
+          "companyRole": "ADMIN"
+        },
+        {
+          "id": "12f46316-1e7c-4e32-b456-e8978026abd8",
+          "updatedAt": "2023-04-04T01:34:41.683Z",
+          "createdAt": "2023-04-04T08:34:41.683Z",
+          "status": "ACTIVE",
+          "email": "client@zigvy.com",
+          "firstName": "DEFAULT",
+          "lastName": "CLIENT",
+          "role": "CLIENT",
+          "isVerified": false,
+          "ableScanDoc": false,
+          "mainLocation": null,
+          "__typename": "User",
+          "address1": null,
+          "address2": null,
+          "city": null,
+          "zip": null,
+          "state": null,
+          "inviteUrl": "http://localhost:3000/signup?token=8da6463a23a3de220c038e29b6ae5fa41e404f8430dddfc9bd566776e704592b",
+          "companyRole": null
+        }
+      ],
+      "meta": {
+        "page": 1,
+        "take": 10,
+        "itemCount": 4,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "pageCount": 1,
+        "__typename": "PageMetaDto"
+      },
+      "__typename": "UserEntityPageDto"
+    }
+  }
+}

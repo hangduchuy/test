@@ -1,0 +1,114 @@
+{
+  "data": {
+    "updateCompanyEntity": {
+      "id": "014dcd8d-ebeb-4335-908a-2e10d36116dd",
+      "name": "test company",
+      "address": {},
+      "serviceTypes": [
+        {
+          "id": "5861072e-5e85-432d-9b3d-ecfcf306225c",
+          "updatedAt": "2023-04-04T01:43:01.411Z",
+          "createdAt": "2023-04-04T01:43:01.411Z",
+          "status": "ACTIVE",
+          "name": "Test service",
+          "description": "service desc",
+          "defaultPrice": {
+            "clientInPersonFee": 600,
+            "clientRONFee": 100,
+            "notaryFeePercentage": 12,
+            "__typename": "PriceSetting"
+          },
+          "transactionTypes": [
+            {
+              "id": "a1ef0662-9d80-4504-a553-21c8db4721f8",
+              "description": "type desc",
+              "name": "Test Type",
+              "configs": { "RON": { "duration": 3600 }, "IN_PERSON": { "duration": 3600 } },
+              "defaultPrice": {
+                "clientInPersonFee": 600,
+                "clientRONFee": 100,
+                "notaryGetInPerson": 100,
+                "notaryGetRON": 200,
+                "brokerFeeRON": 100,
+                "brokerFeeInPerson": 600,
+                "notaryFeePercentage": 12,
+                "__typename": "PriceSetting"
+              },
+              "__typename": "TransactionType"
+            },
+            {
+              "id": "020232d6-4f9e-46a1-8ab7-fe8e1c294fb8",
+              "description": "type desc",
+              "name": "Test Type",
+              "configs": { "RON": { "duration": 3600 }, "IN_PERSON": { "duration": 3600 } },
+              "defaultPrice": {
+                "clientInPersonFee": 600,
+                "clientRONFee": 100,
+                "notaryGetInPerson": 100,
+                "notaryGetRON": 200,
+                "brokerFeeRON": 100,
+                "brokerFeeInPerson": 600,
+                "notaryFeePercentage": 12,
+                "__typename": "PriceSetting"
+              },
+              "__typename": "TransactionType"
+            },
+            {
+              "id": "50d3208a-716b-4e1b-8c21-5ea970ee2277",
+              "description": "asd",
+              "name": "Test Type 2",
+              "configs": { "RON": { "duration": 3600 }, "IN_PERSON": { "duration": 3600 } },
+              "defaultPrice": {
+                "clientInPersonFee": 600,
+                "clientRONFee": 100,
+                "notaryGetInPerson": 50,
+                "notaryGetRON": 100,
+                "brokerFeeRON": 100,
+                "brokerFeeInPerson": 600,
+                "notaryFeePercentage": 12,
+                "__typename": "PriceSetting"
+              },
+              "__typename": "TransactionType"
+            },
+            {
+              "id": "c1fc5228-855f-4a24-90f3-5e1fd7355eb6",
+              "description": "123",
+              "name": "test",
+              "configs": { "RON": { "duration": 3600 }, "IN_PERSON": { "duration": 3600 } },
+              "defaultPrice": {
+                "clientInPersonFee": 600,
+                "clientRONFee": 100,
+                "notaryGetInPerson": 123,
+                "notaryGetRON": 123,
+                "brokerFeeRON": 100,
+                "brokerFeeInPerson": 600,
+                "notaryFeePercentage": 12,
+                "__typename": "PriceSetting"
+              },
+              "__typename": "TransactionType"
+            },
+            {
+              "id": "9974a65f-08c3-4b3b-a31d-bff606f77c33",
+              "description": "123",
+              "name": "test",
+              "configs": { "RON": { "duration": 3600 }, "IN_PERSON": { "duration": 3600 } },
+              "defaultPrice": {
+                "clientInPersonFee": 600,
+                "clientRONFee": 100,
+                "notaryGetInPerson": 123,
+                "notaryGetRON": 123,
+                "brokerFeeRON": 100,
+                "brokerFeeInPerson": 600,
+                "notaryFeePercentage": 12,
+                "__typename": "PriceSetting"
+              },
+              "__typename": "TransactionType"
+            }
+          ],
+          "__typename": "ServiceType"
+        }
+      ],
+      "__typename": "Company"
+    }
+  }
+}

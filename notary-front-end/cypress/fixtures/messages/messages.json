@@ -1,0 +1,17 @@
+{
+  "data": {
+    "getMessages": {
+      "__typename": "MessageEntityPageDto",
+      "data": [],
+      "meta": {
+        "__typename": "PageMetaDto",
+        "page": 1,
+        "take": 20,
+        "itemCount": 0,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "pageCount": 0
+      }
+    }
+  }
+}

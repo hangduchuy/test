@@ -1,0 +1,260 @@
+/* eslint-disable @typescript-eslint/no-unused-vars */
+/* eslint-disable no-nested-ternary */
+import { Row } from 'antd';
+import classNames from 'classnames';
+import AddressFormatComponent from 'components/common/AddressFormatComponent';
+import IconComponent from 'components/common/IconComponent';
+import LinkedDocument from 'components/common/LinkedDocument';
+import InputFieldsGenerator from 'components/InputFieldsGenerator';
+import type { DataFieldProps } from 'components/InputFieldsGenerator/types';
+import Tab from 'components/Tab';
+import TabPane from 'components/Tab/TabPane';
+import { FORMAT_DATE_TIME_FOR_DISPLAY } from 'constants/days';
+import ROUTES from 'constants/route';
+import useCurrentLoggedInUser from 'hooks/apollo/queries/useCurrentLoggedInUser';
+import useWindowSize from 'hooks/useWindowSize';
+import moment from 'moment';
+import type { SyntheticEvent } from 'react';
+import React, { useState } from 'react';
+import { useHistory } from 'react-router';
+import { ScheduledNotaryType } from 'services/graphql/_generated_/hooks-types';
+import type { IAppointment } from 'types/appointments';
+import type { GeneralFunction } from 'types/common';
+import { RoleEnum } from 'types/user';
+import { formatCurrency, getFullName, getLink } from 'utils';
+
+import AppointmentContent from './AppointmentContent';
+import { InputsContainerStyled } from './styled';
+
+const mobileThreshold = 800;
+
+const AutoAssignComponent: React.FC<{
+  appointment: IAppointment;
+  startPolling?: GeneralFunction;
+  stopPolling?: GeneralFunction;
+  refetchAppointment?: GeneralFunction;
+}> = ({ appointment, startPolling, stopPolling, refetchAppointment }) => {
+  const [toggle, setToggle] = useState(false);
+  const history = useHistory();
+  const { role } = useCurrentLoggedInUser();
+  const parentTransactionId = appointment.transaction?.id;
+
+  const { width } = useWindowSize();
+  const isMobile = width < mobileThreshold;
+
+  const toggleMenu = (e: SyntheticEvent) => {
+    e.stopPropagation();
+    setToggle((c) => !c);
+  };
+
+  const hideNavBar = () => {
+    setToggle(false);
+  };
+
+  const onTabClick = () => {
+    hideNavBar();
+  };
+
+  const getAppointmentDataField = (appointmentData: IAppointment) => {
+    const assignedSignatories = appointmentData?.assignedSignatories || [];
+    const autoGenShippingLabel = appointmentData.autoGenShippingLabel ? 'Yes' : 'No';
+    const shippingOptionServiceType = appointmentData.shippingOptions?.serviceType;
+    const duration = appointmentData?.duration || 0;
+    const address = appointmentData?.address || {};
+    const date = moment(appointmentData?.date || '').format(FORMAT_DATE_TIME_FOR_DISPLAY);
+    const signatories = assignedSignatories.map(getFullName);
+    const mainPrice = appointmentData?.price;
+
+    let costFields: DataFieldProps[] = [];
+    const isAppointmentInPerson = appointmentData.type === ScheduledNotaryType.IN_PERSON;
+
+    const clientFee: string | number | undefined = isAppointmentInPerson
+      ? mainPrice?.systemInPersonFee
+      : mainPrice?.systemRONFee;
+
+    switch (role) {
+      case RoleEnum.ADMIN:
+        costFields = [
+          {
+            label: 'Client Fee',
+            value: clientFee ? formatCurrency(clientFee) : 'None',
+          },
+        ];
+        break;
+      case RoleEnum.CLIENT:
+        costFields = [
+          // {
+          //   label: 'Notary Price',
+          //   value: notaryPayText,
+          // },
+          // {
+          //   label: 'Broker Price Per Appointment',
+          //   value: brokerPrice,
+          // },
+          // {
+          //   label: 'Total Price',
+          //   value: clientFeeText,
+          // },
+        ];
+        break;
+      // case RoleEnum.NOTARY:
+      //   costFields = [
+      //     {
+      //       label: 'Notary Price',
+      //       value: notaryPayText,
+      //     },
+      //   ];
+      //   break;
+      default:
+        break;
+    }
+
+    const files = appointmentData?.files || [];
+
+    const documentsDataField: DataFieldProps[] = [
+      {
+        label: 'Appointment Documents',
+        value: (
+          <div>
+            {(files?.length || 0) > 0
+              ? files.map((file) => (
+                  <LinkedDocument
+                    key={file.id}
+                    id={file.id}
+                    name={file.name}
+                    size={file.size}
+                    threshold={120}
+                    disableDownload={true}
+                  />
+                ))
+              : 'No linked documents'}
+          </div>
+        ),
+      },
+      {
+        label: (
+          <div className='flex gap-2'>
+            <span>Return Shipping Label</span>
+            {appointment?.labelFiles &&
+              appointment.labelFiles.length > 0 &&
+              appointment.labelFiles.map((file) => <LinkedDocument key={file.id} id={file.id} threshold={250} />)}
+          </div>
+        ),
+        value: (
+          <div>
+            {appointmentData.isShippingLabelAutogenerated
+              ? 'Autogenerated Label'
+              : !appointmentData.labelFiles?.length && 'No Shipping Label'}
+          </div>
+        ),
+      },
+    ];
+
+    // const getAutoGenShippingLabel =
+    //   autoGenShippingLabel === 'Yes'
+    //     ? [
+    //         {
+    //           label: 'Shipping Service Type',
+    //           value: shippingOptionServiceType,
+    //         },
+    //         // {
+    //         //   label: 'Autogenerate Return Shipping Label',
+    //         //   value: autoGenShippingLabel,
+    //         // },
+    //       ]
+    //     : [];
+
+    const appointmentDataField: DataFieldProps[] = [
+      {
+        label: 'Signatories',
+        value: signatories,
+        // sideFields: [
+        //   {
+        //     label: 'Notary',
+        //     value: notaryFieldValue,
+        //     size: 11,
+        //   },
+        // ],
+      },
+      {
+        label: 'Date & Time',
+        value: date,
+      },
+      {
+        label: 'Estimated Appointment Duration',
+        value: `${duration / 3600}h`,
+      },
+      {
+        label: 'Address',
+        value: <AddressFormatComponent addressDetail={address} separateLines />,
+      },
+      ...costFields,
+      // ...getAutoGenShippingLabel,
+      ...documentsDataField,
+    ];
+
+    return appointmentDataField;
+  };
+
+  const mainTabClassName = classNames('service-page-container gx-h-100', {
+    mobile: isMobile,
+  });
+  return (
+    <div className='auto-assign-page-container'>
+      <Tab
+        className={mainTabClassName}
+        tabPosition='left'
+        activeKey={appointment.id}
+        displayMenuInMobile={toggle}
+        onTabClick={onTabClick}
+        onContentClick={hideNavBar}
+        mobileThreshold={800}>
+        <TabPane
+          key='-1'
+          tab={
+            <Row align='middle' className='gx-mx-0 tab-header'>
+              <div
+                className='flex items-center'
+                onClick={() => {
+                  if (history.action !== 'POP') {
+                    history.goBack();
+                  } else if (parentTransactionId) {
+                    history.push(getLink(ROUTES.TRANSACTION_DETAIL, { id: parentTransactionId }));
+                  }
+                }}>
+                <IconComponent name='chevron-left' size={20} />
+                <div className='ml-3 text-lg'>Back</div>
+              </div>
+            </Row>
+          }
+          disabled
+        />
+        <TabPane
+          tab={
+            <div className='pl-4 pt-4'>
+              <div className='tab-content-header'>
+                <InputsContainerStyled>
+                  <InputFieldsGenerator
+                    dataFields={getAppointmentDataField(appointment)}
+                    className='auto-assign-page'
+                  />
+                </InputsContainerStyled>
+              </div>
+            </div>
+          }
+          key={appointment.id}>
+          <AppointmentContent
+            appointment={appointment}
+            toggleMenu={toggleMenu}
+            displayMenuInMobile={toggle}
+            startPolling={startPolling}
+            stopPolling={stopPolling}
+            refetchAppointment={refetchAppointment}
+          />
+        </TabPane>
+      </Tab>
+    </div>
+  );
+};
+
+export default React.memo(AutoAssignComponent);

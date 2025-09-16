@@ -1,0 +1,3 @@
+fragment BaseClientFields on User {
+  ...BaseUserFields
+}

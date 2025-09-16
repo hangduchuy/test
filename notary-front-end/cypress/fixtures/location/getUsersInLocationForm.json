@@ -1,0 +1,57 @@
+{
+  "data": {
+    "findUserEntityWithRole": {
+      "data": [
+        {
+          "id": "fcb5c01a-81b2-4d37-ad90-3f9aa4308c9b",
+          "firstName": "LocationAdmin",
+          "lastName": "Client",
+          "avatar": null,
+          "company": {
+            "locations": [
+              {
+                "name": "Main Office",
+                "id": "3c221037-a3a2-4822-a544-cbb346c29c8b",
+                "address": {
+                  "zip": "10038",
+                  "city": "New York City",
+                  "state": "NY",
+                  "address1": "123 William Street, 123 William St",
+                  "address2": "123"
+                },
+                "__typename": "Location"
+              }
+            ],
+            "__typename": "Company"
+          },
+          "__typename": "User"
+        },
+        {
+          "id": "cc1ca6b3-1a86-40c1-9402-a7bdcf386ef8",
+          "firstName": "Peasant",
+          "lastName": "Client",
+          "avatar": null,
+          "company": {
+            "locations": [
+              {
+                "name": "Main Office",
+                "id": "3c221037-a3a2-4822-a544-cbb346c29c8b",
+                "address": {
+                  "zip": "10038",
+                  "city": "New York City",
+                  "state": "NY",
+                  "address1": "123 William Street, 123 William St",
+                  "address2": "123"
+                },
+                "__typename": "Location"
+              }
+            ],
+            "__typename": "Company"
+          },
+          "__typename": "User"
+        }
+      ],
+      "__typename": "UserEntityPageDto"
+    }
+  }
+}

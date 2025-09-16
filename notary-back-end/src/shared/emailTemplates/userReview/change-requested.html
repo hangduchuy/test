@@ -1,0 +1,17 @@
+<div>
+  <div class="email-receiver">
+    Dear, <b>{{username}}</b>!
+  </div>
+  <div class="email-content">
+    <div class="email-content-top">
+      Thank you for taking the time to fill out the information.<br>
+      We feel that your profile should be further improved, below are comments from the moderators<br>
+      <div style="padding: 20px; text-align: left;">
+        {{#requestedChanges}}
+        <strong class="ticket-title">{{section}}</strong><br>
+        <p class="ticket-description">{{comment}}</p>
+        {{/requestedChanges}}
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,5 @@
+mutation assignSignatoriesToTransaction($transaction: String!, $signatoryIds: [String!]!) {
+  assignSignatoriesToTransaction(transaction: $transaction, signatoryIds: $signatoryIds) {
+    id
+  }
+}

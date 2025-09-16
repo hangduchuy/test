@@ -1,0 +1,15 @@
+fragment PipeFrom on File {
+  pipeFrom
+  thumbnailPipeFrom
+}
+
+fragment BaseFileFields on File {
+  id
+  type
+  details
+  name
+  path
+  extension
+  size
+  createdAt
+}

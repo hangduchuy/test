@@ -1,0 +1,17 @@
+fragment RatingFields on UserRating {
+  rating
+  review
+}
+
+fragment CommonUserRating on UserRating {
+  id
+  createdAt
+  rating
+  review
+  ratedUser {
+    ...BaseUserFields
+  }
+  raterUser {
+    ...BaseUserFields
+  }
+}

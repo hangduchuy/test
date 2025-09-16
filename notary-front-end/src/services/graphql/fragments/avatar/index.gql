@@ -1,0 +1,6 @@
+fragment Avatar on File {
+  id
+  createdAt
+  thumbnailPipeFrom
+  pipeFrom
+}

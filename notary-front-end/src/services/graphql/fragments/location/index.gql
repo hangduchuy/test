@@ -1,0 +1,6 @@
+fragment BaseLocationFields on Location {
+  id
+  createdAt
+  name
+  address
+}

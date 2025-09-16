@@ -1,0 +1,6 @@
+query GetUnreadMessagesCount {
+  getUnreadMessagesCount {
+    chatRoomId
+    unreadCount
+  }
+}

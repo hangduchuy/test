@@ -1,0 +1,77 @@
+{
+  "data": {
+    "findLocationEntity": {
+      "data": [
+        {
+          "id": "25ca7f7b-9698-4add-9f30-915e8277aa6b",
+          "name": "Ngoc",
+          "address": {
+            "zip": "80219",
+            "city": "Denver",
+            "state": "CO",
+            "address1": "Bao Ngoc Nguyen",
+            "address2": ""
+          },
+          "number": "+14434343434",
+          "returnShippingAccount": {},
+          "usersLocations": [
+            {
+              "id": "68b5ecee-d552-4f1e-9deb-1bc22985fc76",
+              "clientPermission": true,
+              "manageUsersPermission": false,
+              "user": {
+                "id": "de6ddfa7-589f-44b7-a351-48ead0ba8e81",
+                "firstName": "Zigvy",
+                "lastName": "Employee",
+                "avatar": null,
+                "__typename": "User"
+              },
+              "__typename": "UsersLocations"
+            }
+          ],
+          "__typename": "Location"
+        },
+        {
+          "id": "9fa72cd8-0498-4ba2-8bdf-c320525e36b0",
+          "name": "Small Business",
+          "address": {
+            "zip": "10044",
+            "city": "New York City",
+            "state": "NY",
+            "address1": "Smallpox Hospital, Main St",
+            "address2": ""
+          },
+          "number": "+14434343434",
+          "returnShippingAccount": {},
+          "usersLocations": [],
+          "__typename": "Location"
+        },
+        {
+          "id": "b9653cf4-0c7a-4ef2-b04b-028278fed566",
+          "name": "Small Business",
+          "address": {
+            "zip": "33134",
+            "city": "Coral Gables",
+            "state": "FL",
+            "address1": "Small Tea, 205 Aragon Ave",
+            "address2": ""
+          },
+          "number": "+14434343434",
+          "returnShippingAccount": {},
+          "usersLocations": [],
+          "__typename": "Location"
+        }
+      ],
+      "meta": {
+        "page": 1,
+        "take": 10,
+        "itemCount": 3,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "pageCount": 1,
+        "__typename": "PageMetaDto"
+      },
+      "__typename": "LocationEntityPageDto"
+    }
+  }
+}

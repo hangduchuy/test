@@ -1,0 +1,43 @@
+{
+    "user": {
+        "id": "de6ddfa7-589f-44b7-a351-48ead0ba8e81",
+        "createdAt": "2023-04-03T10:39:54.570Z",
+        "updatedAt": "2023-04-03T03:40:28.149Z",
+        "status": "ACTIVE",
+        "email": "employee@zigvy.com",
+        "role": "CLIENT",
+        "firstName": "Zigvy",
+        "lastName": "Employee",
+        "company": "dea15e7f-8710-489e-b7e9-bf9d94deb67a",
+        "companyRole": "REGULAR",
+        "address1": "Ngoc Quang, 9200 Bolsa Ave",
+        "address2": "",
+        "city": "Westminster",
+        "zip": "92683",
+        "state": "CA",
+        "paymentAddress": null,
+        "paymentDetail": null,
+        "shippingAddress": null,
+        "availabilityTimezone": null,
+        "isVerified": false,
+        "userAddress": null,
+        "docShippingAddress": null,
+        "maximumDistance": null,
+        "backupStatus": null,
+        "emailDisable": {
+            "all": false,
+            "invoice": false,
+            "payment": false,
+            "profile": false,
+            "assignment": false,
+            "appointment": false,
+            "transaction": false
+        },
+        "mainLocation": "25ca7f7b-9698-4add-9f30-915e8277aa6b",
+        "ableScanDoc": false
+    },
+    "token": {
+        "expiresIn": 3600,
+        "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImRlNmRkZmE3LTU4OWYtNDRiNy1hMzUxLTQ4ZWFkMGJhOGU4MSIsInR5cGUiOiJBQ0NFU1NfVE9LRU4iLCJpYXQiOjE2ODA1MTg0NDAsImV4cCI6MTY4MDUyMjA0MH0.hhbfIMl6nNJcv8j0bpvPtE-eALHvvH74-G_h_bc5_Ns"
+    }
+}

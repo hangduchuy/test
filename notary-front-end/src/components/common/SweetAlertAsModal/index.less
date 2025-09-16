@@ -1,0 +1,111 @@
+.modal-sweet-alert-wrapper {
+  // background-color: rgba(0, 0, 0, 0.4);
+  // inset: 0px;
+  // z-index: 5400;
+  // display: flex;
+  // flex-direction: row;
+  // align-items: center;
+  // justify-content: center;
+  // padding: 0.625em;
+
+  .modal-sweet-alert {
+    height: 100% !important;
+    width: 100% !important;
+    padding: 0;
+    position: inherit;
+    margin: 0;
+    max-height: 100%;
+    max-width: 100%;
+    overflow: hidden;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .ant-modal-close {
+    display: none;
+  }
+
+  .ant-modal-body {
+    padding: 0
+  }
+ 
+  .ant-modal-content {
+    display: flex;
+    overflow: hidden;
+    background-color: rgb(255, 255, 255);
+    outline: none;
+    width: 32em !important;
+    padding: 1.25rem;
+    margin: auto;
+    border-radius: 0.3125em;
+    position: relative;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 100% !important;
+    z-index: 5600;
+    animation: 300ms ease 0s 1 normal none running showSweetAlert;
+    .modal-sweet-alert-title {
+      font-size: 20px !important;
+      font-weight: 400 !important;
+      position: relative;
+      max-width: 100%;
+      margin: 0px 0px 0.4em;
+      padding: 0px;
+      text-align: center;
+      text-transform: none;
+      overflow-wrap: break-word;
+    }
+  }
+}
+
+.reject-modal-wrapper, .accept-modal-wrapper {
+  .ant-modal-content {
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    .ant-modal-header {
+      background: #dc2626;
+      border-top-left-radius: 6px;
+      border-top-right-radius: 6px;
+      .ant-modal-title {
+        text-align: center;
+        text-transform: capitalize;
+        color: white;
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        font-size: 1rem;
+        font-weight: bold;
+      }
+    }
+    .ant-modal-close-x {
+      display: block;
+      width: 56px;
+      height: 56px;
+      font-size: 16px;
+      font-style: normal;
+      line-height: 56px;
+      text-align: center;
+      text-transform: none;
+      text-rendering: auto;
+      .ant-modal-close-icon {
+        background: #f03e3e;
+        padding: 7px;
+        border-radius: 100%;
+        color: white;
+      }
+    }
+  }
+}
+
+.accept-modal-wrapper {
+  .ant-modal-content {
+    .ant-modal-header {
+      background: #51a351;
+    }
+    .ant-modal-close-x {
+      .ant-modal-close-icon {
+        background: #37b24d;
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "data": {
+    "findLoggerEntity": {
+      "__typename": "LoggerEntityPageDto",
+      "data": [
+        {
+          "__typename": "Logger",
+          "id": "432f558f-3384-4c4f-844f-986e98c1aca5",
+          "createdAt": "2023-04-06T01:29:07.217Z",
+          "details": {
+            "message": "Appointment 04/19/2023 at 5:04:00 am with signatory  at address 789 St.Marks Ave, 789 Saint Marks Ave 123, New York City, New York 11213"
+          },
+          "activityType": "CREATED",
+          "user": {
+            "__typename": "User",
+            "id": "ac7fc0fe-0fe5-4491-9d8d-80473597114f",
+            "firstName": "Super",
+            "lastName": "Client",
+            "avatar": null,
+            "role": "CLIENT"
+          }
+        },
+        {
+          "__typename": "Logger",
+          "id": "0408df52-91ff-4b5b-90d0-16105cd56180",
+          "createdAt": "2023-04-05T10:20:42.870Z",
+          "details": { "message": "Transaction 145 created" },
+          "activityType": "CREATED",
+          "user": {
+            "__typename": "User",
+            "id": "ac7fc0fe-0fe5-4491-9d8d-80473597114f",
+            "firstName": "Super",
+            "lastName": "Client",
+            "avatar": null,
+            "role": "CLIENT"
+          }
+        }
+      ],
+      "meta": {
+        "__typename": "PageMetaDto",
+        "page": 1,
+        "take": 10,
+        "itemCount": 2,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "pageCount": 1
+      }
+    }
+  }
+}

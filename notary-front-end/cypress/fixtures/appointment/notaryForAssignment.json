@@ -1,0 +1,165 @@
+{
+  "data": {
+    "findNotaryEntity": {
+      "__typename": "NotaryEntityPageDto",
+      "data": [
+        {
+          "__typename": "Notary",
+          "isAvailable": false,
+          "id": "13f46316-1e7c-4e32-b456-e8978026abd8",
+          "state": "NY",
+          "avatar": null,
+          "address1": "123 William Street, 123 William St",
+          "address2": "123",
+          "paymentAddress": null,
+          "docShippingAddress": null,
+          "userAddress": null,
+          "city": "New York City",
+          "rating": 0,
+          "email": "notary@zigvy.com",
+          "firstName": "DEFAULT",
+          "lastName": "NOTARY",
+          "role": "NOTARY",
+          "isVerified": true,
+          "ableScanDoc": true,
+          "mainLocation": null,
+          "availability": [
+            {
+              "__typename": "Workday",
+              "id": "1d18735b-a643-460d-8f5d-26a33fe42b15",
+              "updatedAt": "2023-04-04T20:26:09.937Z",
+              "createdAt": "2023-04-04T20:26:09.937Z",
+              "status": "ACTIVE",
+              "day": "MONDAY",
+              "availability": true,
+              "worktimes": [
+                {
+                  "__typename": "Worktime",
+                  "id": "704bbe95-1e89-49e1-8963-a46a9d2383ed",
+                  "from": "00:00",
+                  "to": "23:59"
+                }
+              ]
+            },
+            {
+              "__typename": "Workday",
+              "id": "ded5b5c3-89bb-43b3-8728-73c738534927",
+              "updatedAt": "2023-04-04T20:26:09.937Z",
+              "createdAt": "2023-04-04T20:26:09.937Z",
+              "status": "ACTIVE",
+              "day": "TUESDAY",
+              "availability": true,
+              "worktimes": [
+                {
+                  "__typename": "Worktime",
+                  "id": "7490b17e-18e2-4d5c-9f2c-b1f97bdd7127",
+                  "from": "00:00",
+                  "to": "23:59"
+                }
+              ]
+            },
+            {
+              "__typename": "Workday",
+              "id": "c096dbe0-cea5-489a-869b-3dde9d5db9eb",
+              "updatedAt": "2023-04-04T20:26:09.937Z",
+              "createdAt": "2023-04-04T20:26:09.937Z",
+              "status": "ACTIVE",
+              "day": "WEDNESDAY",
+              "availability": true,
+              "worktimes": [
+                {
+                  "__typename": "Worktime",
+                  "id": "fc9b1683-8bf4-4018-afd5-72b2d548183d",
+                  "from": "00:00",
+                  "to": "23:59"
+                }
+              ]
+            },
+            {
+              "__typename": "Workday",
+              "id": "a3ea74a6-6cb7-4ef9-9195-89f5a9a75a95",
+              "updatedAt": "2023-04-04T20:26:09.937Z",
+              "createdAt": "2023-04-04T20:26:09.937Z",
+              "status": "ACTIVE",
+              "day": "THURSDAY",
+              "availability": true,
+              "worktimes": [
+                {
+                  "__typename": "Worktime",
+                  "id": "67a9f404-7280-49cb-9798-ce6543927d6a",
+                  "from": "00:00",
+                  "to": "23:59"
+                }
+              ]
+            },
+            {
+              "__typename": "Workday",
+              "id": "2008d152-e328-47c8-a184-531e8ddc7731",
+              "updatedAt": "2023-04-04T20:26:09.937Z",
+              "createdAt": "2023-04-04T20:26:09.937Z",
+              "status": "ACTIVE",
+              "day": "FRIDAY",
+              "availability": true,
+              "worktimes": [
+                {
+                  "__typename": "Worktime",
+                  "id": "4568ae6c-ab7b-46d0-a336-faac249ecbd2",
+                  "from": "00:00",
+                  "to": "23:59"
+                }
+              ]
+            },
+            {
+              "__typename": "Workday",
+              "id": "543dc655-35cd-4655-879c-715fbacecbfc",
+              "updatedAt": "2023-04-04T20:26:09.937Z",
+              "createdAt": "2023-04-04T20:26:09.937Z",
+              "status": "ACTIVE",
+              "day": "SATURDAY",
+              "availability": true,
+              "worktimes": [
+                {
+                  "__typename": "Worktime",
+                  "id": "44673252-b133-4ffc-b289-a3446c142fb2",
+                  "from": "00:00",
+                  "to": "23:59"
+                }
+              ]
+            },
+            {
+              "__typename": "Workday",
+              "id": "b45b4062-05e0-4bcc-8459-a83c2d4cf34d",
+              "updatedAt": "2023-04-04T20:26:09.937Z",
+              "createdAt": "2023-04-04T20:26:09.937Z",
+              "status": "ACTIVE",
+              "day": "SUNDAY",
+              "availability": true,
+              "worktimes": [
+                {
+                  "__typename": "Worktime",
+                  "id": "4940a2a2-be38-441a-8257-f9791343ccba",
+                  "from": "00:00",
+                  "to": "23:59"
+                }
+              ]
+            }
+          ],
+          "contacts": [
+            {
+              "__typename": "Contact",
+              "id": "134b5948-0688-4deb-a39d-e18577a373e4",
+              "updatedAt": "2023-04-05T01:04:32.167Z",
+              "createdAt": "2023-04-05T01:00:18.675Z",
+              "status": "ACTIVE",
+              "number": "+84338758008",
+              "numberType": "PHONE",
+              "type": "Test"
+            }
+          ],
+          "documents": [],
+          "transactionDistance": 6292.5
+        }
+      ]
+    }
+  }
+}

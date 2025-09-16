@@ -1,0 +1,153 @@
+{
+  "data": {
+    "findAppointmentEntity": {
+      "data": [
+        {
+          "id": "edcb052c-73e9-4daf-a8d1-9e690d147f2c",
+          "updatedAt": "2023-03-28T00:36:30.263Z",
+          "createdAt": "2023-03-28T00:36:30.070Z",
+          "status": "OPEN",
+          "brokerFeeInPerson": 5,
+          "brokerFeeRON": 5,
+          "notaryFeeInPerson": 5,
+          "notaryFeeRON": 5,
+          "oldNotaryFee": 0,
+          "documentStatus": "NONE",
+          "type": "IN_PERSON",
+          "signatoryIds": ["f33d59a8-8f36-4a53-afe7-da562f96bc49", "fe593c5d-942f-40ff-abed-7bce60e75d0e"],
+          "assignedSignatories": [
+            {
+              "id": "fe593c5d-942f-40ff-abed-7bce60e75d0e",
+              "updatedAt": "2023-03-27T19:55:51.907Z",
+              "createdAt": "2023-03-28T02:55:51.907Z",
+              "status": "SENT",
+              "email": "signatoryTest@zigvy.com",
+              "firstName": "Ngoc",
+              "lastName": " Luc",
+              "role": "SIGNATORY",
+              "isVerified": false,
+              "ableScanDoc": false,
+              "mainLocation": null,
+              "__typename": "User",
+              "contacts": [
+                {
+                  "id": "53e7bf3d-662e-4dfa-bacb-3226d0047bbc",
+                  "updatedAt": "2023-03-27T19:55:52.084Z",
+                  "createdAt": "2023-03-27T19:55:52.084Z",
+                  "status": "ACTIVE",
+                  "number": "87465345611",
+                  "numberType": "CELL",
+                  "type": "MAIN",
+                  "__typename": "Contact"
+                }
+              ],
+              "avatar": null,
+              "isAssignedSignatoryTransactions": false
+            },
+            {
+              "id": "f33d59a8-8f36-4a53-afe7-da562f96bc49",
+              "updatedAt": "2023-03-31T02:58:05.042Z",
+              "createdAt": "2023-03-31T09:58:03.984Z",
+              "status": "ACTIVE",
+              "email": "signatoryAccount@zigvy.com",
+              "firstName": "Signatory",
+              "lastName": "Zigvy",
+              "role": "SIGNATORY",
+              "isVerified": false,
+              "ableScanDoc": false,
+              "mainLocation": null,
+              "__typename": "User",
+              "contacts": [
+                {
+                  "id": "771f7c34-13b2-4bdc-b5e5-f3c950d476cf",
+                  "updatedAt": "2023-03-31T02:58:04.150Z",
+                  "createdAt": "2023-03-31T02:58:04.150Z",
+                  "status": "ACTIVE",
+                  "number": "87465345678",
+                  "numberType": "CELL",
+                  "type": "MAIN",
+                  "__typename": "Contact"
+                }
+              ],
+              "avatar": null,
+              "isAssignedSignatoryTransactions": false
+            }
+          ],
+          "chatRoom": {
+            "id": "dd3cd297-5c76-4466-a65a-69a4f8c71174",
+            "unreadMessagesCount": 0,
+            "__typename": "ChatRoom"
+          },
+          "date": "2023-03-28T03:00:00.000Z",
+          "address": {
+            "zip": "85003",
+            "city": "Phoenix",
+            "state": "AZ",
+            "address1": "111 West Monroe Street",
+            "address2": "",
+            "coordinate": [-112.07566, 33.450033]
+          },
+          "duration": 3600,
+          "description": "",
+          "clientInPersonFee": 10,
+          "clientRONFee": 10,
+          "notaryGetInPerson": 0,
+          "notaryGetRON": 0,
+          "ratings": [],
+          "notary": null,
+          "assignments": [],
+          "files": [],
+          "scannedFiles": [],
+          "uploadedFiles": [],
+          "labelFiles": [],
+          "autoGenShippingLabel": true,
+          "transaction": {
+            "requiredScanDoc": false,
+            "id": "9c11a5df-1e76-43cf-8d38-a4951c951e45",
+            "__typename": "Transaction"
+          },
+          "shippingOptions": {
+            "serviceType": "PRIORITY_OVERNIGHT"
+          },
+          "autoAssignStatus": "NONE",
+          "signatoryTransactionType": {
+            "__typename": "TransactionType",
+            "serviceType": {
+              "__typename": "ServiceType",
+              "id": "5861072e-5e85-432d-9b3d-ecfcf306225c",
+              "name": "Test service"
+            },
+            "id": "a1ef0662-9d80-4504-a553-21c8db4721f8",
+            "description": "type desc",
+            "name": "Test Type",
+            "configs": {
+              "RON": { "duration": 3600 },
+              "IN_PERSON": { "duration": 3600 }
+            },
+            "defaultPrice": {
+              "__typename": "PriceSetting",
+              "clientInPersonFee": 200,
+              "clientRONFee": 100,
+              "notaryGetInPerson": 100,
+              "notaryGetRON": 200,
+              "brokerFeeRON": 100,
+              "brokerFeeInPerson": 200,
+              "notaryFeePercentage": 12
+            }
+          },
+          "__typename": "Appointment"
+        }
+      ],
+      "meta": {
+        "page": 1,
+        "take": 50,
+        "itemCount": 1,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "pageCount": 1,
+        "__typename": "PageMetaDto"
+      },
+      "__typename": "AppointmentEntityPageDto"
+    }
+  }
+}

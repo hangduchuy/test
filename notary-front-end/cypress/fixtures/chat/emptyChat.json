@@ -1,0 +1,129 @@
+{
+    "data": {
+        "getChatRoomConversations": {
+            "data": [
+                {
+                    "id": "9cc7c86e-68a1-4b2a-b010-69a14cee1070",
+                    "unreadMessagesCount": 0,
+                    "lastMessage": null,
+                    "appointment": {
+                        "notary": {
+                            "id": "13f46316-1e7c-4e32-b456-e8978026abd8",
+                            "firstName": "DEFAULT",
+                            "lastName": "NOTARY",
+                            "avatar": null,
+                            "__typename": "User"
+                        },
+                        "id": "e5ddd881-cefd-402a-9ed3-560f6f62f737",
+                        "description": "",
+                        "date": "2023-03-29T05:05:00.000Z",
+                        "signatoryIds": [
+                            "f33d59a8-8f36-4a53-afe7-da562f96bc49"
+                        ],
+                        "__typename": "Appointment"
+                    },
+                    "chatRelations": [
+                        {
+                            "id": "63c1f9b0-1b2a-48c6-87da-08be3f9a3e0a",
+                            "user": {
+                                "avatar": null,
+                                "id": "6cfbe060-82d7-411e-9403-1be09d3dafbc",
+                                "firstName": "Ngoc",
+                                "lastName": "Nguyen",
+                                "__typename": "User"
+                            },
+                            "leftTime": null,
+                            "__typename": "ChatRelation"
+                        },
+                        {
+                            "id": "5d278ad5-c07b-4c8c-95f2-c6345a230399",
+                            "user": {
+                                "avatar": null,
+                                "id": "f33d59a8-8f36-4a53-afe7-da562f96bc49",
+                                "firstName": "Ngoc",
+                                "lastName": " Luc",
+                                "__typename": "User"
+                            },
+                            "leftTime": null,
+                            "__typename": "ChatRelation"
+                        },
+                        {
+                            "id": "a327ce11-de63-4f45-8756-0cf20721c087",
+                            "user": {
+                                "avatar": null,
+                                "id": "13f46316-1e7c-4e32-b456-e8978026abd8",
+                                "firstName": "DEFAULT",
+                                "lastName": "NOTARY",
+                                "__typename": "User"
+                            },
+                            "leftTime": null,
+                            "__typename": "ChatRelation"
+                        }
+                    ],
+                    "__typename": "ChatRoom"
+                },
+                {
+                    "id": "d4cb281e-8a32-49e8-8fdd-0b9eedde17ac",
+                    "unreadMessagesCount": 0,
+                    "lastMessage": null,
+                    "appointment": {
+                        "notary": {
+                            "id": "13f46316-1e7c-4e32-b456-e8978026abd8",
+                            "firstName": "DEFAULT",
+                            "lastName": "NOTARY",
+                            "avatar": null,
+                            "__typename": "User"
+                        },
+                        "id": "fd91a15a-4561-4abb-92c1-b67836ce2a0f",
+                        "description": "",
+                        "date": "2023-03-29T08:05:00.000Z",
+                        "signatoryIds": [
+                            "f33d59a8-8f36-4a53-afe7-da562f96bc49"
+                        ],
+                        "__typename": "Appointment"
+                    },
+                    "chatRelations": [
+                        {
+                            "id": "c9d9bc08-639f-4421-b544-f50580f562ba",
+                            "user": {
+                                "avatar": null,
+                                "id": "6cfbe060-82d7-411e-9403-1be09d3dafbc",
+                                "firstName": "Ngoc",
+                                "lastName": "Nguyen",
+                                "__typename": "User"
+                            },
+                            "leftTime": null,
+                            "__typename": "ChatRelation"
+                        },
+                        {
+                            "id": "7c2eb4b8-9c9c-4d87-b16c-131ec9da867b",
+                            "user": {
+                                "avatar": null,
+                                "id": "f33d59a8-8f36-4a53-afe7-da562f96bc49",
+                                "firstName": "Ngoc",
+                                "lastName": " Luc",
+                                "__typename": "User"
+                            },
+                            "leftTime": null,
+                            "__typename": "ChatRelation"
+                        },
+                        {
+                            "id": "a29a70aa-3da8-4ee9-91c6-efbd7fba30ac",
+                            "user": {
+                                "avatar": null,
+                                "id": "13f46316-1e7c-4e32-b456-e8978026abd8",
+                                "firstName": "DEFAULT",
+                                "lastName": "NOTARY",
+                                "__typename": "User"
+                            },
+                            "leftTime": null,
+                            "__typename": "ChatRelation"
+                        }
+                    ],
+                    "__typename": "ChatRoom"
+                }
+            ],
+            "__typename": "ChatRoomEntityPageDto"
+        }
+    }
+}

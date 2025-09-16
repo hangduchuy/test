@@ -1,0 +1,19 @@
+{
+  "data": {
+    "sendMessage": {
+      "id": "76e3d32a-45a9-4e08-861c-716c16f39171",
+      "status": "UNREAD",
+      "createdAt": "2023-04-14T11:07:32.427Z",
+      "message": "asd",
+      "from": {
+        "id": "9c11a5df-1e76-43cf-8d38-a4951c951e45",
+        "firstName": "Signatory",
+        "lastName": "Real",
+        "avatar": null,
+        "__typename": "User"
+      },
+      "chatRoom": { "id": "0278c65a-4f62-44d6-9798-a7e1919b5d43", "__typename": "ChatRoom" },
+      "__typename": "Message"
+    }
+  }
+}

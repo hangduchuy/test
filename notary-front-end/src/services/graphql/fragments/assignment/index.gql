@@ -1,0 +1,5 @@
+fragment BaseAssignmentFields on Assignment {
+  id
+  createdAt
+  status
+}

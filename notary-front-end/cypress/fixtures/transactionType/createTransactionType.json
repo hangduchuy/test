@@ -1,0 +1,21 @@
+{
+  "data": {
+    "createTransactionTypeEntity": {
+      "id": "c1fc5228-855f-4a24-90f3-5e1fd7355eb6",
+      "description": "123",
+      "name": "test",
+      "configs": { "RON": { "duration": 3600 }, "IN_PERSON": { "duration": 3600 } },
+      "defaultPrice": {
+        "clientInPersonFee": 600,
+        "clientRONFee": 100,
+        "notaryGetInPerson": 123,
+        "notaryGetRON": 123,
+        "brokerFeeRON": 100,
+        "brokerFeeInPerson": 600,
+        "notaryFeePercentage": 12,
+        "__typename": "PriceSetting"
+      },
+      "__typename": "TransactionType"
+    }
+  }
+}

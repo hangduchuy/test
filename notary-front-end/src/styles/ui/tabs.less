@@ -1,0 +1,220 @@
+/*Tabs Styles*/
+.@{class-prefix}-tabs-half {
+  & .ant-tabs-bar {
+    margin-bottom: 0;
+  }
+
+  & .ant-tabs-nav {
+    display: block;
+
+    & .ant-tabs-tab {
+      margin: 0;
+      width: 50%;
+      text-align: center;
+      display: block;
+    }
+
+    & .ant-tabs-ink-bar {
+      width: 50%;
+    }
+  }
+}
+
+.@{class-prefix}-card-tabs {
+  & .ant-card-head-title {
+    text-transform: capitalize;
+    font-size: @font-size-lg;
+  }
+
+  & .ant-card-extra {
+    position: relative;
+    z-index: 2;
+  }
+
+  & .ant-tabs {
+    margin-top: -40px;
+
+    @media screen and (max-width: @screen-xs-max) {
+      margin-top: 0;
+    }
+  }
+
+  & .ant-tabs-tab {
+    padding-left: 5px;
+    padding-right: 5px;
+    margin-right: 15px;
+  }
+
+  & .ant-tabs-tab-active {
+    font-weight: @font-weight-normal;
+  }
+
+  & .ant-tabs-nav-wrap {
+    .justify-content(center);
+    font-size: @font-size-lg;
+
+    @media screen and (max-width: @screen-xs-max) {
+      .justify-content(flex-start);
+    }
+  }
+
+  & .ant-card-body {
+    padding-top: @gx-card-padding-base - 20px;
+  }
+}
+
+.@{class-prefix}-tabs-right {
+  & .ant-tabs-nav-wrap {
+    .justify-content(flex-end);
+
+    @media screen and (max-width: @screen-xs-max) {
+      .justify-content(flex-start);
+    }
+  }
+}
+
+.@{class-prefix}-profile-tabs {
+  height: 100%;
+  & .ant-tabs {
+    height: 100%;
+    background-color: #fff;
+    color: #2a3037;
+    & .ant-tabs-ink-bar.ant-tabs-ink-bar-animated {
+      background: transparent;
+    }
+
+    & .ant-tabs-tab.ant-tabs-tab-active {
+      background-color: #e6faff;
+    }
+
+    & .ant-tabs-tab.ant-tabs-tab-disabled {
+      background-color: #fbfbfb;
+      margin: 0;
+      cursor: default;
+      padding: 25px !important;
+      border-right: #e9ecef;
+
+      & .ant-tabs-tab-btn {
+        & .tab-header {
+          font-size: 17px;
+          color: #2a3037;
+          text-transform: capitalize;
+          display: flex;
+          justify-content: flex-start;
+          align-items: center;
+          font-weight: 500;
+        }
+      }
+    }
+
+    & .ant-tabs-tab {
+      margin: 0 !important;
+      padding: 17px 25px !important;
+
+      & .ant-tabs-tab-btn {
+        width: 100%;
+        & .tab-content {
+          & .tab-content-header {
+            display: flex;
+            justify-content: space-between;
+            color: @primary-color;
+            font-size: 13px;
+            margin-bottom: 8px;
+
+            & .title {
+              text-align: left;
+              font-weight: 400;
+            }
+          }
+
+          & .tab-content-body {
+            text-align: left;
+            color: #7f7f7f;
+            font-weight: normal;
+            font-size: 13px;
+            margin-left: 10px;
+          }
+        }
+      }
+    }
+
+    & .ant-tabs-nav {
+      border-right: 1px #e9ecef solid;
+      overflow: auto;
+    }
+
+    & .ant-tabs-nav-operations {
+      display: none;
+    }
+  }
+
+  // ----CUSTOM TAB------
+  & .custom-tabs-container {
+    height: 100%;
+    background-color: #fff;
+    color: #2a3037;
+    // & .ant-tabs-ink-bar.ant-tabs-ink-bar-animated {
+    //   background: transparent;
+    // }
+
+    & .custom-tabs-tab-nav {
+      margin: 0 !important;
+      padding: 17px 25px !important;
+      width: 100%;
+      &.custom-tabs-active {
+        background-color: #e6faff;
+      }
+
+      &.custom-tabs-disabled {
+        background-color: #fbfbfb;
+        margin: 0;
+        cursor: default;
+        padding: 25px !important;
+        border-right: #e9ecef;
+      }
+
+      & .tab-header {
+        font-size: 17px;
+        color: #2a3037;
+        text-transform: capitalize;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        font-weight: 500;
+      }
+
+      & .tab-content {
+        width: 100%;
+        & .tab-content-header {
+          display: flex;
+          justify-content: space-between;
+          color: @primary-color;
+          font-size: 13px;
+          margin-bottom: 8px;
+
+          & .title {
+            text-align: left;
+            font-weight: 400;
+          }
+        }
+
+        & .tab-content-body {
+          text-align: left;
+          color: #7f7f7f;
+          font-weight: normal;
+          font-size: 13px;
+          margin-left: 10px;
+        }
+      }
+    }
+
+    // & .ant-tabs-nav {
+    //   border-right: 1px #e9ecef solid;
+    //   overflow: auto;
+    // }
+
+    // & .ant-tabs-nav-operations {
+    //   display: none;
+    // }
+  }
+}

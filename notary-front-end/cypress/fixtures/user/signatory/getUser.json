@@ -1,0 +1,59 @@
+{
+  "data": {
+    "findOneUserEntity": {
+      "id": "f33d59a8-8f36-4a53-afe7-da562f96bc49",
+      "status": "SENT",
+      "email": "signatoryAccount@zigvy.com",
+      "role": "SIGNATORY",
+      "firstName": "Signatory",
+      "lastName": "Zigvy",
+      "avatar": null,
+      "availability": [],
+      "availabilityTimezone": null,
+      "maximumDistance": null,
+      "otherEmails": [],
+      "contacts": [
+        {
+          "id": "771f7c34-13b2-4bdc-b5e5-f3c950d476cf",
+          "updatedAt": "2023-03-31T02:58:04.150Z",
+          "createdAt": "2023-03-31T02:58:04.150Z",
+          "status": "ACTIVE",
+          "number": "87465345678",
+          "numberType": "CELL",
+          "type": "MAIN",
+          "__typename": "Contact"
+        }
+      ],
+      "documents": [],
+      "notaryServiceTypes": [],
+      "address1": null,
+      "address2": null,
+      "city": null,
+      "zip": null,
+      "state": null,
+      "paymentDetail": null,
+      "paymentAddress": null,
+      "isVerified": false,
+      "userAddress": null,
+      "docShippingAddress": null,
+      "companyRole": null,
+      "emailDisable": {
+        "all": false,
+        "invoice": false,
+        "payment": false,
+        "profile": false,
+        "assignment": false,
+        "appointment": false,
+        "transaction": false
+      },
+      "ableScanDoc": false,
+      "assignedTransactions": [],
+      "company": null,
+      "inviteUrl": "http://localhost:3000/signup?token=082d33ed46e7cc43479b3e0f0768abbd1c746ed82414f75682dba9bb55e02a31",
+      "usersLocations": [],
+      "isAssignedTransaction": false,
+      "mainLocation": null,
+      "__typename": "User"
+    }
+  }
+}

@@ -1,0 +1,1420 @@
+{
+  "data": {
+    "findTransactionEntity": {
+      "data": [
+        {
+          "id": "82090a9e-f3f7-4dc9-be88-22974a3b5232",
+          "updatedAt": "2023-04-05T18:32:29.628Z",
+          "createdAt": "2023-04-05T18:32:29.628Z",
+          "status": "ACTIVE",
+          "returnShippingAddress": {
+            "zip": "10038",
+            "city": "New York City",
+            "state": "NY",
+            "address1": "123 William Street, 123 William St",
+            "address2": "123"
+          },
+          "reference": "55555",
+          "description": "asd",
+          "requiredScanDoc": false,
+          "appointments": [
+            {
+              "id": "fd310861-c7db-47ef-8f61-fd7ad097e20b",
+              "updatedAt": "2023-04-05T18:32:46.480Z",
+              "createdAt": "2023-04-05T18:32:46.384Z",
+              "status": "OPEN",
+              "brokerFeeInPerson": 200,
+              "brokerFeeRON": 100,
+              "notaryFeeInPerson": 100,
+              "notaryFeeRON": 200,
+              "oldNotaryFee": 0,
+              "documentStatus": "NONE",
+              "type": "IN_PERSON",
+              "signatoryIds": ["44d2150d-5ed1-4aef-8aa8-8856d2d128da", "cccc2b32-1ea7-4fde-a214-21f9876d2172"],
+              "assignedSignatories": [
+                {
+                  "id": "44d2150d-5ed1-4aef-8aa8-8856d2d128da",
+                  "email": "test+4@mail.com",
+                  "firstName": "New Signatory",
+                  "lastName": "Test",
+                  "contacts": [
+                    {
+                      "id": "1a943aab-8b30-4082-929e-85c6dd68b6f6",
+                      "updatedAt": "2023-04-05T02:50:00.551Z",
+                      "createdAt": "2023-04-05T02:50:00.551Z",
+                      "status": "ACTIVE",
+                      "number": "+13324234324",
+                      "numberType": "CELL",
+                      "type": "MAIN",
+                      "__typename": "Contact"
+                    }
+                  ],
+                  "__typename": "User"
+                },
+                {
+                  "id": "cccc2b32-1ea7-4fde-a214-21f9876d2172",
+                  "email": "test+2@mail.com",
+                  "firstName": "New Signatory",
+                  "lastName": "Test",
+                  "contacts": [],
+                  "__typename": "User"
+                }
+              ],
+              "date": "2023-04-26T20:03:00.000Z",
+              "address": {
+                "zip": "10038",
+                "city": "New York City",
+                "state": "NY",
+                "address1": "123 William Street, 123 William St",
+                "address2": "",
+                "coordinate": [-74.006803, 40.709228]
+              },
+              "duration": 3600,
+              "description": "",
+              "clientInPersonFee": 300,
+              "clientRONFee": 300,
+              "notaryGetInPerson": 0,
+              "notaryGetRON": 0,
+              "ratings": [],
+              "notary": null,
+              "assignments": [],
+              "files": [],
+              "scannedFiles": [],
+              "uploadedFiles": [],
+              "labelFiles": [],
+              "autoGenShippingLabel": true,
+              "transaction": {
+                "requiredScanDoc": false,
+                "id": "82090a9e-f3f7-4dc9-be88-22974a3b5232",
+                "__typename": "Transaction"
+              },
+              "shippingOptions": { "serviceType": "PRIORITY_OVERNIGHT" },
+              "autoAssignStatus": "NONE",
+              "signatoryTransactionType": null,
+              "__typename": "Appointment"
+            },
+            {
+              "id": "be80c566-7e53-44a4-891e-c67b99ad69c1",
+              "updatedAt": "2023-04-05T18:33:08.741Z",
+              "createdAt": "2023-04-05T18:33:08.645Z",
+              "status": "OPEN",
+              "brokerFeeInPerson": 200,
+              "brokerFeeRON": 100,
+              "notaryFeeInPerson": 100,
+              "notaryFeeRON": 200,
+              "oldNotaryFee": 0,
+              "documentStatus": "NONE",
+              "type": "IN_PERSON",
+              "signatoryIds": [
+                "44d2150d-5ed1-4aef-8aa8-8856d2d128da",
+                "cccc2b32-1ea7-4fde-a214-21f9876d2172",
+                "9c11a5df-1e76-43cf-8d38-a4951c951e45"
+              ],
+              "assignedSignatories": [
+                {
+                  "id": "44d2150d-5ed1-4aef-8aa8-8856d2d128da",
+                  "email": "test+4@mail.com",
+                  "firstName": "New Signatory",
+                  "lastName": "Test",
+                  "contacts": [
+                    {
+                      "id": "1a943aab-8b30-4082-929e-85c6dd68b6f6",
+                      "updatedAt": "2023-04-05T02:50:00.551Z",
+                      "createdAt": "2023-04-05T02:50:00.551Z",
+                      "status": "ACTIVE",
+                      "number": "+13324234324",
+                      "numberType": "CELL",
+                      "type": "MAIN",
+                      "__typename": "Contact"
+                    }
+                  ],
+                  "__typename": "User"
+                },
+                {
+                  "id": "cccc2b32-1ea7-4fde-a214-21f9876d2172",
+                  "email": "test+2@mail.com",
+                  "firstName": "New Signatory",
+                  "lastName": "Test",
+                  "contacts": [],
+                  "__typename": "User"
+                },
+                {
+                  "id": "9c11a5df-1e76-43cf-8d38-a4951c951e45",
+                  "email": "Signatory1@gmail.com",
+                  "firstName": "Signatory",
+                  "lastName": "Real",
+                  "contacts": [
+                    {
+                      "id": "a1b80e33-82c7-448f-aef0-508b115dbb9e",
+                      "updatedAt": "2023-04-04T02:04:09.125Z",
+                      "createdAt": "2023-04-04T02:04:09.125Z",
+                      "status": "ACTIVE",
+                      "number": "+84338758004",
+                      "numberType": "PHONE",
+                      "type": "Main",
+                      "__typename": "Contact"
+                    }
+                  ],
+                  "__typename": "User"
+                }
+              ],
+              "date": "2023-04-12T20:09:00.000Z",
+              "address": {
+                "zip": "11237",
+                "city": "New York City",
+                "state": "NY",
+                "address1": "234 Starr Warehouse, 234 Starr St",
+                "address2": "123",
+                "coordinate": [-73.92234, 40.705551]
+              },
+              "duration": 3600,
+              "description": "",
+              "clientInPersonFee": 300,
+              "clientRONFee": 300,
+              "notaryGetInPerson": 0,
+              "notaryGetRON": 0,
+              "ratings": [],
+              "notary": null,
+              "assignments": [],
+              "files": [],
+              "scannedFiles": [],
+              "uploadedFiles": [],
+              "labelFiles": [],
+              "autoGenShippingLabel": true,
+              "transaction": {
+                "requiredScanDoc": false,
+                "id": "82090a9e-f3f7-4dc9-be88-22974a3b5232",
+                "__typename": "Transaction"
+              },
+              "shippingOptions": { "serviceType": "PRIORITY_OVERNIGHT" },
+              "autoAssignStatus": "NONE",
+              "signatoryTransactionType": null,
+              "__typename": "Appointment"
+            },
+            {
+              "id": "ac1bb9e7-a61e-40b5-854e-a80bbd9a779c",
+              "updatedAt": "2023-04-05T18:33:28.340Z",
+              "createdAt": "2023-04-05T18:33:28.232Z",
+              "status": "OPEN",
+              "brokerFeeInPerson": 200,
+              "brokerFeeRON": 100,
+              "notaryFeeInPerson": 100,
+              "notaryFeeRON": 200,
+              "oldNotaryFee": 0,
+              "documentStatus": "NONE",
+              "type": "IN_PERSON",
+              "signatoryIds": [
+                "44d2150d-5ed1-4aef-8aa8-8856d2d128da",
+                "cccc2b32-1ea7-4fde-a214-21f9876d2172",
+                "9c11a5df-1e76-43cf-8d38-a4951c951e45"
+              ],
+              "assignedSignatories": [
+                {
+                  "id": "44d2150d-5ed1-4aef-8aa8-8856d2d128da",
+                  "email": "test+4@mail.com",
+                  "firstName": "New Signatory",
+                  "lastName": "Test",
+                  "contacts": [
+                    {
+                      "id": "1a943aab-8b30-4082-929e-85c6dd68b6f6",
+                      "updatedAt": "2023-04-05T02:50:00.551Z",
+                      "createdAt": "2023-04-05T02:50:00.551Z",
+                      "status": "ACTIVE",
+                      "number": "+13324234324",
+                      "numberType": "CELL",
+                      "type": "MAIN",
+                      "__typename": "Contact"
+                    }
+                  ],
+                  "__typename": "User"
+                },
+                {
+                  "id": "cccc2b32-1ea7-4fde-a214-21f9876d2172",
+                  "email": "test+2@mail.com",
+                  "firstName": "New Signatory",
+                  "lastName": "Test",
+                  "contacts": [],
+                  "__typename": "User"
+                },
+                {
+                  "id": "9c11a5df-1e76-43cf-8d38-a4951c951e45",
+                  "email": "Signatory1@gmail.com",
+                  "firstName": "Signatory",
+                  "lastName": "Real",
+                  "contacts": [
+                    {
+                      "id": "a1b80e33-82c7-448f-aef0-508b115dbb9e",
+                      "updatedAt": "2023-04-04T02:04:09.125Z",
+                      "createdAt": "2023-04-04T02:04:09.125Z",
+                      "status": "ACTIVE",
+                      "number": "+84338758004",
+                      "numberType": "PHONE",
+                      "type": "Main",
+                      "__typename": "Contact"
+                    }
+                  ],
+                  "__typename": "User"
+                }
+              ],
+              "date": "2023-04-10T19:02:00.000Z",
+              "address": {
+                "zip": "98501",
+                "city": "Olympia",
+                "state": "WA",
+                "address1": "1230 Room, 111 Washington St NE",
+                "address2": "131",
+                "coordinate": [-122.900742, 47.045188]
+              },
+              "duration": 3600,
+              "description": "",
+              "clientInPersonFee": 300,
+              "clientRONFee": 300,
+              "notaryGetInPerson": 0,
+              "notaryGetRON": 0,
+              "ratings": [],
+              "notary": null,
+              "assignments": [],
+              "files": [],
+              "scannedFiles": [],
+              "uploadedFiles": [],
+              "labelFiles": [],
+              "autoGenShippingLabel": true,
+              "transaction": {
+                "requiredScanDoc": false,
+                "id": "82090a9e-f3f7-4dc9-be88-22974a3b5232",
+                "__typename": "Transaction"
+              },
+              "shippingOptions": { "serviceType": "PRIORITY_OVERNIGHT" },
+              "autoAssignStatus": "NONE",
+              "signatoryTransactionType": null,
+              "__typename": "Appointment"
+            }
+          ],
+          "assignedSignatories": [
+            {
+              "id": "cccc2b32-1ea7-4fde-a214-21f9876d2172",
+              "email": "test+2@mail.com",
+              "firstName": "New Signatory",
+              "lastName": "Test",
+              "avatar": null,
+              "contacts": [],
+              "__typename": "User"
+            },
+            {
+              "id": "9c11a5df-1e76-43cf-8d38-a4951c951e45",
+              "email": "Signatory1@gmail.com",
+              "firstName": "Signatory",
+              "lastName": "Real",
+              "avatar": null,
+              "contacts": [
+                {
+                  "id": "a1b80e33-82c7-448f-aef0-508b115dbb9e",
+                  "updatedAt": "2023-04-04T02:04:09.125Z",
+                  "createdAt": "2023-04-04T02:04:09.125Z",
+                  "status": "ACTIVE",
+                  "number": "+84338758004",
+                  "numberType": "PHONE",
+                  "type": "Main",
+                  "__typename": "Contact"
+                }
+              ],
+              "__typename": "User"
+            },
+            {
+              "id": "44d2150d-5ed1-4aef-8aa8-8856d2d128da",
+              "email": "test+4@mail.com",
+              "firstName": "New Signatory",
+              "lastName": "Test",
+              "avatar": null,
+              "contacts": [
+                {
+                  "id": "1a943aab-8b30-4082-929e-85c6dd68b6f6",
+                  "updatedAt": "2023-04-05T02:50:00.551Z",
+                  "createdAt": "2023-04-05T02:50:00.551Z",
+                  "status": "ACTIVE",
+                  "number": "+13324234324",
+                  "numberType": "CELL",
+                  "type": "MAIN",
+                  "__typename": "Contact"
+                }
+              ],
+              "__typename": "User"
+            }
+          ],
+          "signatories": [],
+          "isPaid": false,
+          "transactionType": {
+            "id": "020232d6-4f9e-46a1-8ab7-fe8e1c294fb8",
+            "description": "type desc",
+            "name": "Test Type",
+            "configs": { "RON": { "duration": 3600 }, "IN_PERSON": { "duration": 3600 } },
+            "defaultPrice": {
+              "clientInPersonFee": 200,
+              "clientRONFee": 100,
+              "notaryGetInPerson": 100,
+              "notaryGetRON": 200,
+              "brokerFeeRON": 100,
+              "brokerFeeInPerson": 200,
+              "notaryFeePercentage": 12,
+              "__typename": "PriceSetting"
+            },
+            "__typename": "TransactionType",
+            "serviceType": {
+              "id": "5861072e-5e85-432d-9b3d-ecfcf306225c",
+              "name": "Test service",
+              "__typename": "ServiceType"
+            }
+          },
+          "clientFee": 900,
+          "createdBy": {
+            "firstName": "Super",
+            "lastName": "Client",
+            "id": "ac7fc0fe-0fe5-4491-9d8d-80473597114f",
+            "company": {
+              "id": "014dcd8d-ebeb-4335-908a-2e10d36116dd",
+              "serviceTypes": [
+                {
+                  "id": "5861072e-5e85-432d-9b3d-ecfcf306225c",
+                  "updatedAt": "2023-04-04T01:43:01.411Z",
+                  "createdAt": "2023-04-04T01:43:01.411Z",
+                  "status": "ACTIVE",
+                  "name": "Test service",
+                  "description": "service desc",
+                  "defaultPrice": {
+                    "clientInPersonFee": 200,
+                    "clientRONFee": 100,
+                    "notaryFeePercentage": 12,
+                    "__typename": "PriceSetting"
+                  },
+                  "transactionTypes": [
+                    {
+                      "id": "a1ef0662-9d80-4504-a553-21c8db4721f8",
+                      "description": "type desc",
+                      "name": "Test Type",
+                      "configs": { "RON": { "duration": 3600 }, "IN_PERSON": { "duration": 3600 } },
+                      "defaultPrice": {
+                        "clientInPersonFee": 200,
+                        "clientRONFee": 100,
+                        "notaryGetInPerson": 100,
+                        "notaryGetRON": 200,
+                        "brokerFeeRON": 100,
+                        "brokerFeeInPerson": 200,
+                        "notaryFeePercentage": 12,
+                        "__typename": "PriceSetting"
+                      },
+                      "__typename": "TransactionType"
+                    },
+                    {
+                      "id": "020232d6-4f9e-46a1-8ab7-fe8e1c294fb8",
+                      "description": "type desc",
+                      "name": "Test Type",
+                      "configs": { "RON": { "duration": 3600 }, "IN_PERSON": { "duration": 3600 } },
+                      "defaultPrice": {
+                        "clientInPersonFee": 200,
+                        "clientRONFee": 100,
+                        "notaryGetInPerson": 100,
+                        "notaryGetRON": 200,
+                        "brokerFeeRON": 100,
+                        "brokerFeeInPerson": 200,
+                        "notaryFeePercentage": 12,
+                        "__typename": "PriceSetting"
+                      },
+                      "__typename": "TransactionType"
+                    }
+                  ],
+                  "__typename": "ServiceType"
+                }
+              ],
+              "__typename": "Company"
+            },
+            "__typename": "User"
+          },
+          "assigners": [
+            {
+              "firstName": "Super",
+              "lastName": "Client",
+              "id": "ac7fc0fe-0fe5-4491-9d8d-80473597114f",
+              "company": {
+                "id": "014dcd8d-ebeb-4335-908a-2e10d36116dd",
+                "serviceTypes": [
+                  {
+                    "id": "5861072e-5e85-432d-9b3d-ecfcf306225c",
+                    "updatedAt": "2023-04-04T01:43:01.411Z",
+                    "createdAt": "2023-04-04T01:43:01.411Z",
+                    "status": "ACTIVE",
+                    "name": "Test service",
+                    "description": "service desc",
+                    "defaultPrice": {
+                      "clientInPersonFee": 200,
+                      "clientRONFee": 100,
+                      "notaryFeePercentage": 12,
+                      "__typename": "PriceSetting"
+                    },
+                    "transactionTypes": [
+                      {
+                        "id": "a1ef0662-9d80-4504-a553-21c8db4721f8",
+                        "description": "type desc",
+                        "name": "Test Type",
+                        "configs": { "RON": { "duration": 3600 }, "IN_PERSON": { "duration": 3600 } },
+                        "defaultPrice": {
+                          "clientInPersonFee": 200,
+                          "clientRONFee": 100,
+                          "notaryGetInPerson": 100,
+                          "notaryGetRON": 200,
+                          "brokerFeeRON": 100,
+                          "brokerFeeInPerson": 200,
+                          "notaryFeePercentage": 12,
+                          "__typename": "PriceSetting"
+                        },
+                        "__typename": "TransactionType"
+                      },
+                      {
+                        "id": "020232d6-4f9e-46a1-8ab7-fe8e1c294fb8",
+                        "description": "type desc",
+                        "name": "Test Type",
+                        "configs": { "RON": { "duration": 3600 }, "IN_PERSON": { "duration": 3600 } },
+                        "defaultPrice": {
+                          "clientInPersonFee": 200,
+                          "clientRONFee": 100,
+                          "notaryGetInPerson": 100,
+                          "notaryGetRON": 200,
+                          "brokerFeeRON": 100,
+                          "brokerFeeInPerson": 200,
+                          "notaryFeePercentage": 12,
+                          "__typename": "PriceSetting"
+                        },
+                        "__typename": "TransactionType"
+                      }
+                    ],
+                    "__typename": "ServiceType"
+                  }
+                ],
+                "__typename": "Company"
+              },
+              "__typename": "User"
+            }
+          ],
+          "__typename": "Transaction",
+          "documents": []
+        },
+        {
+          "id": "e59627b0-8c40-4ea5-808c-1023356e0cf7",
+          "updatedAt": "2023-04-05T18:29:21.590Z",
+          "createdAt": "2023-04-05T03:20:42.669Z",
+          "status": "MATCHED",
+          "returnShippingAddress": {
+            "zip": "10038",
+            "city": "New York City",
+            "state": "NY",
+            "address1": "123 William Street, 123 William St",
+            "address2": "123"
+          },
+          "reference": "6666",
+          "description": "5",
+          "requiredScanDoc": true,
+          "appointments": [
+            {
+              "id": "9c4570ff-424d-43d0-8cb4-e1a734eeac0c",
+              "updatedAt": "2023-04-05T18:29:21.552Z",
+              "createdAt": "2023-04-05T18:29:07.196Z",
+              "status": "REQUESTED",
+              "brokerFeeInPerson": 200,
+              "brokerFeeRON": 100,
+              "notaryFeeInPerson": 100,
+              "notaryFeeRON": 200,
+              "oldNotaryFee": 0,
+              "documentStatus": "NONE",
+              "type": "IN_PERSON",
+              "signatoryIds": ["44d2150d-5ed1-4aef-8aa8-8856d2d128da", "cccc2b32-1ea7-4fde-a214-21f9876d2172"],
+              "assignedSignatories": [
+                {
+                  "id": "44d2150d-5ed1-4aef-8aa8-8856d2d128da",
+                  "email": "test+4@mail.com",
+                  "firstName": "New Signatory",
+                  "lastName": "Test",
+                  "contacts": [
+                    {
+                      "id": "1a943aab-8b30-4082-929e-85c6dd68b6f6",
+                      "updatedAt": "2023-04-05T02:50:00.551Z",
+                      "createdAt": "2023-04-05T02:50:00.551Z",
+                      "status": "ACTIVE",
+                      "number": "+13324234324",
+                      "numberType": "CELL",
+                      "type": "MAIN",
+                      "__typename": "Contact"
+                    }
+                  ],
+                  "__typename": "User"
+                },
+                {
+                  "id": "cccc2b32-1ea7-4fde-a214-21f9876d2172",
+                  "email": "test+2@mail.com",
+                  "firstName": "New Signatory",
+                  "lastName": "Test",
+                  "contacts": [],
+                  "__typename": "User"
+                }
+              ],
+              "date": "2023-04-18T22:04:00.000Z",
+              "address": {
+                "zip": "11213",
+                "city": "New York City",
+                "state": "NY",
+                "address1": "789 St.Marks Ave, 789 Saint Marks Ave",
+                "address2": "123",
+                "coordinate": [-73.946176, 40.675471]
+              },
+              "duration": 3600,
+              "description": "",
+              "clientInPersonFee": 300,
+              "clientRONFee": 300,
+              "notaryGetInPerson": 0,
+              "notaryGetRON": 0,
+              "ratings": [],
+              "notary": null,
+              "assignments": [
+                {
+                  "id": "2ddd279e-dcc3-42c9-91db-4ac2d5525320",
+                  "updatedAt": "2023-04-05T18:29:21.512Z",
+                  "createdAt": "2023-04-05T18:29:21.512Z",
+                  "status": "PENDING",
+                  "notaryStatus": "PENDING",
+                  "unexpectedReason": null,
+                  "desiredFee": null,
+                  "notary": {
+                    "id": "13f46316-1e7c-4e32-b456-e8978026abd8",
+                    "firstName": "DEFAULT",
+                    "lastName": "NOTARY",
+                    "__typename": "User"
+                  },
+                  "__typename": "Assignment"
+                }
+              ],
+              "files": [],
+              "scannedFiles": [],
+              "uploadedFiles": [],
+              "labelFiles": [],
+              "autoGenShippingLabel": true,
+              "transaction": {
+                "requiredScanDoc": true,
+                "id": "e59627b0-8c40-4ea5-808c-1023356e0cf7",
+                "__typename": "Transaction"
+              },
+              "shippingOptions": { "serviceType": "PRIORITY_OVERNIGHT" },
+              "autoAssignStatus": "NONE",
+              "signatoryTransactionType": null,
+              "__typename": "Appointment"
+            }
+          ],
+          "assignedSignatories": [
+            {
+              "id": "cccc2b32-1ea7-4fde-a214-21f9876d2172",
+              "email": "test+2@mail.com",
+              "firstName": "New Signatory",
+              "lastName": "Test",
+              "avatar": null,
+              "contacts": [],
+              "__typename": "User"
+            },
+            {
+              "id": "44d2150d-5ed1-4aef-8aa8-8856d2d128da",
+              "email": "test+4@mail.com",
+              "firstName": "New Signatory",
+              "lastName": "Test",
+              "avatar": null,
+              "contacts": [
+                {
+                  "id": "1a943aab-8b30-4082-929e-85c6dd68b6f6",
+                  "updatedAt": "2023-04-05T02:50:00.551Z",
+                  "createdAt": "2023-04-05T02:50:00.551Z",
+                  "status": "ACTIVE",
+                  "number": "+13324234324",
+                  "numberType": "CELL",
+                  "type": "MAIN",
+                  "__typename": "Contact"
+                }
+              ],
+              "__typename": "User"
+            }
+          ],
+          "signatories": [],
+          "isPaid": false,
+          "transactionType": {
+            "id": "020232d6-4f9e-46a1-8ab7-fe8e1c294fb8",
+            "description": "type desc",
+            "name": "Test Type",
+            "configs": { "RON": { "duration": 3600 }, "IN_PERSON": { "duration": 3600 } },
+            "defaultPrice": {
+              "clientInPersonFee": 200,
+              "clientRONFee": 100,
+              "notaryGetInPerson": 100,
+              "notaryGetRON": 200,
+              "brokerFeeRON": 100,
+              "brokerFeeInPerson": 200,
+              "notaryFeePercentage": 12,
+              "__typename": "PriceSetting"
+            },
+            "__typename": "TransactionType",
+            "serviceType": {
+              "id": "5861072e-5e85-432d-9b3d-ecfcf306225c",
+              "name": "Test service",
+              "__typename": "ServiceType"
+            }
+          },
+          "clientFee": 300,
+          "createdBy": {
+            "firstName": "Super",
+            "lastName": "Client",
+            "id": "ac7fc0fe-0fe5-4491-9d8d-80473597114f",
+            "company": {
+              "id": "014dcd8d-ebeb-4335-908a-2e10d36116dd",
+              "serviceTypes": [
+                {
+                  "id": "5861072e-5e85-432d-9b3d-ecfcf306225c",
+                  "updatedAt": "2023-04-04T01:43:01.411Z",
+                  "createdAt": "2023-04-04T01:43:01.411Z",
+                  "status": "ACTIVE",
+                  "name": "Test service",
+                  "description": "service desc",
+                  "defaultPrice": {
+                    "clientInPersonFee": 200,
+                    "clientRONFee": 100,
+                    "notaryFeePercentage": 12,
+                    "__typename": "PriceSetting"
+                  },
+                  "transactionTypes": [
+                    {
+                      "id": "a1ef0662-9d80-4504-a553-21c8db4721f8",
+                      "description": "type desc",
+                      "name": "Test Type",
+                      "configs": { "RON": { "duration": 3600 }, "IN_PERSON": { "duration": 3600 } },
+                      "defaultPrice": {
+                        "clientInPersonFee": 200,
+                        "clientRONFee": 100,
+                        "notaryGetInPerson": 100,
+                        "notaryGetRON": 200,
+                        "brokerFeeRON": 100,
+                        "brokerFeeInPerson": 200,
+                        "notaryFeePercentage": 12,
+                        "__typename": "PriceSetting"
+                      },
+                      "__typename": "TransactionType"
+                    },
+                    {
+                      "id": "020232d6-4f9e-46a1-8ab7-fe8e1c294fb8",
+                      "description": "type desc",
+                      "name": "Test Type",
+                      "configs": { "RON": { "duration": 3600 }, "IN_PERSON": { "duration": 3600 } },
+                      "defaultPrice": {
+                        "clientInPersonFee": 200,
+                        "clientRONFee": 100,
+                        "notaryGetInPerson": 100,
+                        "notaryGetRON": 200,
+                        "brokerFeeRON": 100,
+                        "brokerFeeInPerson": 200,
+                        "notaryFeePercentage": 12,
+                        "__typename": "PriceSetting"
+                      },
+                      "__typename": "TransactionType"
+                    }
+                  ],
+                  "__typename": "ServiceType"
+                }
+              ],
+              "__typename": "Company"
+            },
+            "__typename": "User"
+          },
+          "assigners": [
+            {
+              "firstName": "Super",
+              "lastName": "Client",
+              "id": "ac7fc0fe-0fe5-4491-9d8d-80473597114f",
+              "company": {
+                "id": "014dcd8d-ebeb-4335-908a-2e10d36116dd",
+                "serviceTypes": [
+                  {
+                    "id": "5861072e-5e85-432d-9b3d-ecfcf306225c",
+                    "updatedAt": "2023-04-04T01:43:01.411Z",
+                    "createdAt": "2023-04-04T01:43:01.411Z",
+                    "status": "ACTIVE",
+                    "name": "Test service",
+                    "description": "service desc",
+                    "defaultPrice": {
+                      "clientInPersonFee": 200,
+                      "clientRONFee": 100,
+                      "notaryFeePercentage": 12,
+                      "__typename": "PriceSetting"
+                    },
+                    "transactionTypes": [
+                      {
+                        "id": "a1ef0662-9d80-4504-a553-21c8db4721f8",
+                        "description": "type desc",
+                        "name": "Test Type",
+                        "configs": { "RON": { "duration": 3600 }, "IN_PERSON": { "duration": 3600 } },
+                        "defaultPrice": {
+                          "clientInPersonFee": 200,
+                          "clientRONFee": 100,
+                          "notaryGetInPerson": 100,
+                          "notaryGetRON": 200,
+                          "brokerFeeRON": 100,
+                          "brokerFeeInPerson": 200,
+                          "notaryFeePercentage": 12,
+                          "__typename": "PriceSetting"
+                        },
+                        "__typename": "TransactionType"
+                      },
+                      {
+                        "id": "020232d6-4f9e-46a1-8ab7-fe8e1c294fb8",
+                        "description": "type desc",
+                        "name": "Test Type",
+                        "configs": { "RON": { "duration": 3600 }, "IN_PERSON": { "duration": 3600 } },
+                        "defaultPrice": {
+                          "clientInPersonFee": 200,
+                          "clientRONFee": 100,
+                          "notaryGetInPerson": 100,
+                          "notaryGetRON": 200,
+                          "brokerFeeRON": 100,
+                          "brokerFeeInPerson": 200,
+                          "notaryFeePercentage": 12,
+                          "__typename": "PriceSetting"
+                        },
+                        "__typename": "TransactionType"
+                      }
+                    ],
+                    "__typename": "ServiceType"
+                  }
+                ],
+                "__typename": "Company"
+              },
+              "__typename": "User"
+            }
+          ],
+          "__typename": "Transaction",
+          "documents": []
+        },
+        {
+          "id": "1dd6733b-ebb1-4d0c-9caa-f1e707e5f454",
+          "updatedAt": "2023-04-05T18:28:23.409Z",
+          "createdAt": "2023-04-04T01:53:50.329Z",
+          "status": "MATCHED",
+          "returnShippingAddress": {
+            "zip": "10038",
+            "city": "New York City",
+            "state": "NY",
+            "address1": "123 William Street, 123 William St",
+            "address2": "123"
+          },
+          "reference": "7777",
+          "description": "trans desc",
+          "requiredScanDoc": false,
+          "appointments": [
+            {
+              "id": "6e0cc31e-2eed-4174-a9b9-492c5429ed02",
+              "updatedAt": "2023-04-05T02:50:12.123Z",
+              "createdAt": "2023-04-04T02:45:44.344Z",
+              "status": "REQUESTED",
+              "brokerFeeInPerson": 200,
+              "brokerFeeRON": 100,
+              "notaryFeeInPerson": 100,
+              "notaryFeeRON": 200,
+              "oldNotaryFee": 0,
+              "documentStatus": "NONE",
+              "type": "IN_PERSON",
+              "signatoryIds": ["9c11a5df-1e76-43cf-8d38-a4951c951e45", "f5aae776-59ee-4737-aa0a-70ef85dd1d3e"],
+              "assignedSignatories": [
+                {
+                  "id": "9c11a5df-1e76-43cf-8d38-a4951c951e45",
+                  "email": "Signatory1@gmail.com",
+                  "firstName": "Signatory",
+                  "lastName": "Real",
+                  "contacts": [
+                    {
+                      "id": "a1b80e33-82c7-448f-aef0-508b115dbb9e",
+                      "updatedAt": "2023-04-04T02:04:09.125Z",
+                      "createdAt": "2023-04-04T02:04:09.125Z",
+                      "status": "ACTIVE",
+                      "number": "+84338758004",
+                      "numberType": "PHONE",
+                      "type": "Main",
+                      "__typename": "Contact"
+                    }
+                  ],
+                  "__typename": "User"
+                },
+                {
+                  "id": "f5aae776-59ee-4737-aa0a-70ef85dd1d3e",
+                  "email": "Signatory@gmail.com",
+                  "firstName": "SignatoryNumber",
+                  "lastName": "One",
+                  "contacts": [
+                    {
+                      "id": "18d5ef98-4b5b-4942-8196-f67e0e940397",
+                      "updatedAt": "2023-04-04T01:56:04.965Z",
+                      "createdAt": "2023-04-04T01:56:04.965Z",
+                      "status": "ACTIVE",
+                      "number": "+84338758005",
+                      "numberType": "CELL",
+                      "type": "MAIN",
+                      "__typename": "Contact"
+                    }
+                  ],
+                  "__typename": "User"
+                }
+              ],
+              "date": "2023-04-05T20:02:00.000Z",
+              "address": {
+                "zip": "10038",
+                "city": "New York City",
+                "state": "NY",
+                "address1": "123 William Street, 123 William St",
+                "address2": "123",
+                "coordinate": [-74.006803, 40.709228]
+              },
+              "duration": 3600,
+              "description": "",
+              "clientInPersonFee": 300,
+              "clientRONFee": 300,
+              "notaryGetInPerson": 0,
+              "notaryGetRON": 0,
+              "ratings": [],
+              "notary": null,
+              "assignments": [
+                {
+                  "id": "96f2fc8e-b17c-40be-9e6d-19512341b1fe",
+                  "updatedAt": "2023-04-04T20:27:35.720Z",
+                  "createdAt": "2023-04-04T20:26:47.605Z",
+                  "status": "PENDING",
+                  "notaryStatus": "ACCEPTED",
+                  "unexpectedReason": "",
+                  "desiredFee": 0,
+                  "notary": {
+                    "id": "13f46316-1e7c-4e32-b456-e8978026abd8",
+                    "firstName": "DEFAULT",
+                    "lastName": "NOTARY",
+                    "__typename": "User"
+                  },
+                  "__typename": "Assignment"
+                }
+              ],
+              "files": [],
+              "scannedFiles": [],
+              "uploadedFiles": [],
+              "labelFiles": [],
+              "autoGenShippingLabel": true,
+              "transaction": {
+                "requiredScanDoc": false,
+                "id": "1dd6733b-ebb1-4d0c-9caa-f1e707e5f454",
+                "__typename": "Transaction"
+              },
+              "shippingOptions": { "serviceType": "PRIORITY_OVERNIGHT" },
+              "autoAssignStatus": "NONE",
+              "signatoryTransactionType": null,
+              "__typename": "Appointment"
+            },
+            {
+              "id": "de4b51c2-e439-4b96-8129-f4bb925938d0",
+              "updatedAt": "2023-04-05T18:28:23.383Z",
+              "createdAt": "2023-04-04T02:46:19.957Z",
+              "status": "REQUESTED",
+              "brokerFeeInPerson": 200,
+              "brokerFeeRON": 100,
+              "notaryFeeInPerson": 100,
+              "notaryFeeRON": 200,
+              "oldNotaryFee": 0,
+              "documentStatus": "NONE",
+              "type": "IN_PERSON",
+              "signatoryIds": ["9c11a5df-1e76-43cf-8d38-a4951c951e45", "f5aae776-59ee-4737-aa0a-70ef85dd1d3e"],
+              "assignedSignatories": [
+                {
+                  "id": "9c11a5df-1e76-43cf-8d38-a4951c951e45",
+                  "email": "Signatory1@gmail.com",
+                  "firstName": "Signatory",
+                  "lastName": "Real",
+                  "contacts": [
+                    {
+                      "id": "a1b80e33-82c7-448f-aef0-508b115dbb9e",
+                      "updatedAt": "2023-04-04T02:04:09.125Z",
+                      "createdAt": "2023-04-04T02:04:09.125Z",
+                      "status": "ACTIVE",
+                      "number": "+84338758004",
+                      "numberType": "PHONE",
+                      "type": "Main",
+                      "__typename": "Contact"
+                    }
+                  ],
+                  "__typename": "User"
+                },
+                {
+                  "id": "f5aae776-59ee-4737-aa0a-70ef85dd1d3e",
+                  "email": "Signatory@gmail.com",
+                  "firstName": "SignatoryNumber",
+                  "lastName": "One",
+                  "contacts": [
+                    {
+                      "id": "18d5ef98-4b5b-4942-8196-f67e0e940397",
+                      "updatedAt": "2023-04-04T01:56:04.965Z",
+                      "createdAt": "2023-04-04T01:56:04.965Z",
+                      "status": "ACTIVE",
+                      "number": "+84338758005",
+                      "numberType": "CELL",
+                      "type": "MAIN",
+                      "__typename": "Contact"
+                    }
+                  ],
+                  "__typename": "User"
+                }
+              ],
+              "date": "2023-04-25T19:08:00.000Z",
+              "address": {
+                "zip": "10038",
+                "city": "New York City",
+                "state": "NY",
+                "address1": "William Street, 163 William St",
+                "address2": "123",
+                "coordinate": [-74.007725, 40.70858725]
+              },
+              "duration": 3600,
+              "description": "",
+              "clientInPersonFee": 300,
+              "clientRONFee": 300,
+              "notaryGetInPerson": 0,
+              "notaryGetRON": 0,
+              "ratings": [],
+              "notary": null,
+              "assignments": [
+                {
+                  "id": "92ef6eae-5e15-46d6-bed0-6532e4d285a8",
+                  "updatedAt": "2023-04-05T18:28:23.349Z",
+                  "createdAt": "2023-04-05T18:28:23.349Z",
+                  "status": "PENDING",
+                  "notaryStatus": "PENDING",
+                  "unexpectedReason": null,
+                  "desiredFee": null,
+                  "notary": {
+                    "id": "13f46316-1e7c-4e32-b456-e8978026abd8",
+                    "firstName": "DEFAULT",
+                    "lastName": "NOTARY",
+                    "__typename": "User"
+                  },
+                  "__typename": "Assignment"
+                }
+              ],
+              "files": [],
+              "scannedFiles": [],
+              "uploadedFiles": [],
+              "labelFiles": [],
+              "autoGenShippingLabel": true,
+              "transaction": {
+                "requiredScanDoc": false,
+                "id": "1dd6733b-ebb1-4d0c-9caa-f1e707e5f454",
+                "__typename": "Transaction"
+              },
+              "shippingOptions": { "serviceType": "PRIORITY_OVERNIGHT" },
+              "autoAssignStatus": "NONE",
+              "signatoryTransactionType": null,
+              "__typename": "Appointment"
+            },
+            {
+              "id": "479f5867-eba1-43af-9314-6e27b0c0491a",
+              "updatedAt": "2023-04-04T20:28:16.053Z",
+              "createdAt": "2023-04-04T02:48:22.746Z",
+              "status": "REQUESTED",
+              "brokerFeeInPerson": 200,
+              "brokerFeeRON": 100,
+              "notaryFeeInPerson": 100,
+              "notaryFeeRON": 200,
+              "oldNotaryFee": 0,
+              "documentStatus": "NONE",
+              "type": "IN_PERSON",
+              "signatoryIds": ["9c11a5df-1e76-43cf-8d38-a4951c951e45", "f5aae776-59ee-4737-aa0a-70ef85dd1d3e"],
+              "assignedSignatories": [
+                {
+                  "id": "9c11a5df-1e76-43cf-8d38-a4951c951e45",
+                  "email": "Signatory1@gmail.com",
+                  "firstName": "Signatory",
+                  "lastName": "Real",
+                  "contacts": [
+                    {
+                      "id": "a1b80e33-82c7-448f-aef0-508b115dbb9e",
+                      "updatedAt": "2023-04-04T02:04:09.125Z",
+                      "createdAt": "2023-04-04T02:04:09.125Z",
+                      "status": "ACTIVE",
+                      "number": "+84338758004",
+                      "numberType": "PHONE",
+                      "type": "Main",
+                      "__typename": "Contact"
+                    }
+                  ],
+                  "__typename": "User"
+                },
+                {
+                  "id": "f5aae776-59ee-4737-aa0a-70ef85dd1d3e",
+                  "email": "Signatory@gmail.com",
+                  "firstName": "SignatoryNumber",
+                  "lastName": "One",
+                  "contacts": [
+                    {
+                      "id": "18d5ef98-4b5b-4942-8196-f67e0e940397",
+                      "updatedAt": "2023-04-04T01:56:04.965Z",
+                      "createdAt": "2023-04-04T01:56:04.965Z",
+                      "status": "ACTIVE",
+                      "number": "+84338758005",
+                      "numberType": "CELL",
+                      "type": "MAIN",
+                      "__typename": "Contact"
+                    }
+                  ],
+                  "__typename": "User"
+                }
+              ],
+              "date": "2023-04-07T13:59:00.000Z",
+              "address": {
+                "zip": "10038",
+                "city": "New York City",
+                "state": "NY",
+                "address1": "William Street, 163 William St",
+                "address2": "",
+                "coordinate": [-74.007725, 40.70858725]
+              },
+              "duration": 3600,
+              "description": "",
+              "clientInPersonFee": 300,
+              "clientRONFee": 300,
+              "notaryGetInPerson": 0,
+              "notaryGetRON": 0,
+              "ratings": [],
+              "notary": null,
+              "assignments": [
+                {
+                  "id": "7d9e7373-2201-4a97-bee8-15681ed30794",
+                  "updatedAt": "2023-04-04T20:28:18.113Z",
+                  "createdAt": "2023-04-04T20:28:16.019Z",
+                  "status": "PENDING",
+                  "notaryStatus": "ACCEPTED",
+                  "unexpectedReason": null,
+                  "desiredFee": null,
+                  "notary": {
+                    "id": "13f46316-1e7c-4e32-b456-e8978026abd8",
+                    "firstName": "DEFAULT",
+                    "lastName": "NOTARY",
+                    "__typename": "User"
+                  },
+                  "__typename": "Assignment"
+                }
+              ],
+              "files": [],
+              "scannedFiles": [],
+              "uploadedFiles": [],
+              "labelFiles": [],
+              "autoGenShippingLabel": true,
+              "transaction": {
+                "requiredScanDoc": false,
+                "id": "1dd6733b-ebb1-4d0c-9caa-f1e707e5f454",
+                "__typename": "Transaction"
+              },
+              "shippingOptions": { "serviceType": "PRIORITY_OVERNIGHT" },
+              "autoAssignStatus": "NONE",
+              "signatoryTransactionType": null,
+              "__typename": "Appointment"
+            },
+            {
+              "id": "f29e7439-3b52-4f3a-82d9-085227435e9b",
+              "updatedAt": "2023-04-05T18:23:31.785Z",
+              "createdAt": "2023-04-05T18:23:31.589Z",
+              "status": "OPEN",
+              "brokerFeeInPerson": 200,
+              "brokerFeeRON": 100,
+              "notaryFeeInPerson": 100,
+              "notaryFeeRON": 200,
+              "oldNotaryFee": 0,
+              "documentStatus": "NONE",
+              "type": "IN_PERSON",
+              "signatoryIds": ["44d2150d-5ed1-4aef-8aa8-8856d2d128da"],
+              "assignedSignatories": [
+                {
+                  "id": "44d2150d-5ed1-4aef-8aa8-8856d2d128da",
+                  "email": "test+4@mail.com",
+                  "firstName": "New Signatory",
+                  "lastName": "Test",
+                  "contacts": [
+                    {
+                      "id": "1a943aab-8b30-4082-929e-85c6dd68b6f6",
+                      "updatedAt": "2023-04-05T02:50:00.551Z",
+                      "createdAt": "2023-04-05T02:50:00.551Z",
+                      "status": "ACTIVE",
+                      "number": "+13324234324",
+                      "numberType": "CELL",
+                      "type": "MAIN",
+                      "__typename": "Contact"
+                    }
+                  ],
+                  "__typename": "User"
+                }
+              ],
+              "date": "2023-04-05T20:03:00.000Z",
+              "address": {
+                "zip": "10038",
+                "city": "New York City",
+                "state": "NY",
+                "address1": "123 William Street, 123 William St",
+                "address2": "123",
+                "coordinate": [-74.006803, 40.709228]
+              },
+              "duration": 3600,
+              "description": "",
+              "clientInPersonFee": 300,
+              "clientRONFee": 300,
+              "notaryGetInPerson": 0,
+              "notaryGetRON": 0,
+              "ratings": [],
+              "notary": null,
+              "assignments": [],
+              "files": [],
+              "scannedFiles": [],
+              "uploadedFiles": [],
+              "labelFiles": [],
+              "autoGenShippingLabel": true,
+              "transaction": {
+                "requiredScanDoc": false,
+                "id": "1dd6733b-ebb1-4d0c-9caa-f1e707e5f454",
+                "__typename": "Transaction"
+              },
+              "shippingOptions": { "serviceType": "PRIORITY_OVERNIGHT" },
+              "autoAssignStatus": "NONE",
+              "signatoryTransactionType": null,
+              "__typename": "Appointment"
+            }
+          ],
+          "assignedSignatories": [
+            {
+              "id": "f5aae776-59ee-4737-aa0a-70ef85dd1d3e",
+              "email": "Signatory@gmail.com",
+              "firstName": "SignatoryNumber",
+              "lastName": "One",
+              "avatar": null,
+              "contacts": [
+                {
+                  "id": "18d5ef98-4b5b-4942-8196-f67e0e940397",
+                  "updatedAt": "2023-04-04T01:56:04.965Z",
+                  "createdAt": "2023-04-04T01:56:04.965Z",
+                  "status": "ACTIVE",
+                  "number": "+84338758005",
+                  "numberType": "CELL",
+                  "type": "MAIN",
+                  "__typename": "Contact"
+                }
+              ],
+              "__typename": "User"
+            },
+            {
+              "id": "9c11a5df-1e76-43cf-8d38-a4951c951e45",
+              "email": "Signatory1@gmail.com",
+              "firstName": "Signatory",
+              "lastName": "Real",
+              "avatar": null,
+              "contacts": [
+                {
+                  "id": "a1b80e33-82c7-448f-aef0-508b115dbb9e",
+                  "updatedAt": "2023-04-04T02:04:09.125Z",
+                  "createdAt": "2023-04-04T02:04:09.125Z",
+                  "status": "ACTIVE",
+                  "number": "+84338758004",
+                  "numberType": "PHONE",
+                  "type": "Main",
+                  "__typename": "Contact"
+                }
+              ],
+              "__typename": "User"
+            },
+            {
+              "id": "44d2150d-5ed1-4aef-8aa8-8856d2d128da",
+              "email": "test+4@mail.com",
+              "firstName": "New Signatory",
+              "lastName": "Test",
+              "avatar": null,
+              "contacts": [
+                {
+                  "id": "1a943aab-8b30-4082-929e-85c6dd68b6f6",
+                  "updatedAt": "2023-04-05T02:50:00.551Z",
+                  "createdAt": "2023-04-05T02:50:00.551Z",
+                  "status": "ACTIVE",
+                  "number": "+13324234324",
+                  "numberType": "CELL",
+                  "type": "MAIN",
+                  "__typename": "Contact"
+                }
+              ],
+              "__typename": "User"
+            }
+          ],
+          "signatories": [],
+          "isPaid": false,
+          "transactionType": {
+            "id": "020232d6-4f9e-46a1-8ab7-fe8e1c294fb8",
+            "description": "type desc",
+            "name": "Test Type",
+            "configs": { "RON": { "duration": 3600 }, "IN_PERSON": { "duration": 3600 } },
+            "defaultPrice": {
+              "clientInPersonFee": 200,
+              "clientRONFee": 100,
+              "notaryGetInPerson": 100,
+              "notaryGetRON": 200,
+              "brokerFeeRON": 100,
+              "brokerFeeInPerson": 200,
+              "notaryFeePercentage": 12,
+              "__typename": "PriceSetting"
+            },
+            "__typename": "TransactionType",
+            "serviceType": {
+              "id": "5861072e-5e85-432d-9b3d-ecfcf306225c",
+              "name": "Test service",
+              "__typename": "ServiceType"
+            }
+          },
+          "clientFee": 1200,
+          "createdBy": {
+            "firstName": "Super",
+            "lastName": "Client",
+            "id": "ac7fc0fe-0fe5-4491-9d8d-80473597114f",
+            "company": {
+              "id": "014dcd8d-ebeb-4335-908a-2e10d36116dd",
+              "serviceTypes": [
+                {
+                  "id": "5861072e-5e85-432d-9b3d-ecfcf306225c",
+                  "updatedAt": "2023-04-04T01:43:01.411Z",
+                  "createdAt": "2023-04-04T01:43:01.411Z",
+                  "status": "ACTIVE",
+                  "name": "Test service",
+                  "description": "service desc",
+                  "defaultPrice": {
+                    "clientInPersonFee": 200,
+                    "clientRONFee": 100,
+                    "notaryFeePercentage": 12,
+                    "__typename": "PriceSetting"
+                  },
+                  "transactionTypes": [
+                    {
+                      "id": "a1ef0662-9d80-4504-a553-21c8db4721f8",
+                      "description": "type desc",
+                      "name": "Test Type",
+                      "configs": { "RON": { "duration": 3600 }, "IN_PERSON": { "duration": 3600 } },
+                      "defaultPrice": {
+                        "clientInPersonFee": 200,
+                        "clientRONFee": 100,
+                        "notaryGetInPerson": 100,
+                        "notaryGetRON": 200,
+                        "brokerFeeRON": 100,
+                        "brokerFeeInPerson": 200,
+                        "notaryFeePercentage": 12,
+                        "__typename": "PriceSetting"
+                      },
+                      "__typename": "TransactionType"
+                    },
+                    {
+                      "id": "020232d6-4f9e-46a1-8ab7-fe8e1c294fb8",
+                      "description": "type desc",
+                      "name": "Test Type",
+                      "configs": { "RON": { "duration": 3600 }, "IN_PERSON": { "duration": 3600 } },
+                      "defaultPrice": {
+                        "clientInPersonFee": 200,
+                        "clientRONFee": 100,
+                        "notaryGetInPerson": 100,
+                        "notaryGetRON": 200,
+                        "brokerFeeRON": 100,
+                        "brokerFeeInPerson": 200,
+                        "notaryFeePercentage": 12,
+                        "__typename": "PriceSetting"
+                      },
+                      "__typename": "TransactionType"
+                    }
+                  ],
+                  "__typename": "ServiceType"
+                }
+              ],
+              "__typename": "Company"
+            },
+            "__typename": "User"
+          },
+          "assigners": [
+            {
+              "firstName": "Super",
+              "lastName": "Client",
+              "id": "ac7fc0fe-0fe5-4491-9d8d-80473597114f",
+              "company": {
+                "id": "014dcd8d-ebeb-4335-908a-2e10d36116dd",
+                "serviceTypes": [
+                  {
+                    "id": "5861072e-5e85-432d-9b3d-ecfcf306225c",
+                    "updatedAt": "2023-04-04T01:43:01.411Z",
+                    "createdAt": "2023-04-04T01:43:01.411Z",
+                    "status": "ACTIVE",
+                    "name": "Test service",
+                    "description": "service desc",
+                    "defaultPrice": {
+                      "clientInPersonFee": 200,
+                      "clientRONFee": 100,
+                      "notaryFeePercentage": 12,
+                      "__typename": "PriceSetting"
+                    },
+                    "transactionTypes": [
+                      {
+                        "id": "a1ef0662-9d80-4504-a553-21c8db4721f8",
+                        "description": "type desc",
+                        "name": "Test Type",
+                        "configs": { "RON": { "duration": 3600 }, "IN_PERSON": { "duration": 3600 } },
+                        "defaultPrice": {
+                          "clientInPersonFee": 200,
+                          "clientRONFee": 100,
+                          "notaryGetInPerson": 100,
+                          "notaryGetRON": 200,
+                          "brokerFeeRON": 100,
+                          "brokerFeeInPerson": 200,
+                          "notaryFeePercentage": 12,
+                          "__typename": "PriceSetting"
+                        },
+                        "__typename": "TransactionType"
+                      },
+                      {
+                        "id": "020232d6-4f9e-46a1-8ab7-fe8e1c294fb8",
+                        "description": "type desc",
+                        "name": "Test Type",
+                        "configs": { "RON": { "duration": 3600 }, "IN_PERSON": { "duration": 3600 } },
+                        "defaultPrice": {
+                          "clientInPersonFee": 200,
+                          "clientRONFee": 100,
+                          "notaryGetInPerson": 100,
+                          "notaryGetRON": 200,
+                          "brokerFeeRON": 100,
+                          "brokerFeeInPerson": 200,
+                          "notaryFeePercentage": 12,
+                          "__typename": "PriceSetting"
+                        },
+                        "__typename": "TransactionType"
+                      }
+                    ],
+                    "__typename": "ServiceType"
+                  }
+                ],
+                "__typename": "Company"
+              },
+              "__typename": "User"
+            }
+          ],
+          "__typename": "Transaction",
+          "documents": []
+        }
+      ],
+      "meta": {
+        "page": 1,
+        "take": 10,
+        "itemCount": 3,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "pageCount": 1,
+        "__typename": "PageMetaDto"
+      },
+      "__typename": "TransactionEntityPageDto"
+    }
+  }
+}

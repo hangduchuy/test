@@ -1,0 +1,10 @@
+.git
+dist
+dist-staging
+dist-prod
+node_modules
+db-data
+.vuepress
+.vscode
+docs
+*.tar.gz

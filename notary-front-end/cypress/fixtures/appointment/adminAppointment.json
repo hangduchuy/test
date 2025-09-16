@@ -1,0 +1,374 @@
+{
+    "data": {
+        "findAppointmentEntity": {
+            "data": [
+                {
+                    "id": "d628ac38-1be7-4153-b7a6-0c2ee4d5caf1",
+                    "updatedAt": "2023-03-31T02:58:12.243Z",
+                    "createdAt": "2023-03-31T02:58:05.305Z",
+                    "status": "APPROVED",
+                    "brokerFeeInPerson": 100,
+                    "brokerFeeRON": 100,
+                    "notaryFeeInPerson": 22,
+                    "notaryFeeRON": 11,
+                    "oldNotaryFee": 0,
+                    "documentStatus": "NONE",
+                    "type": "IN_PERSON",
+                    "signatoryIds": [
+                        "fe593c5d-942f-40ff-abed-7bce60e75d0e"
+                    ],
+                    "assignedSignatories": [
+                        {
+                            "id": "fe593c5d-942f-40ff-abed-7bce60e75d0e",
+                            "email": "ba4c5542-8666-4597-8b4b-01b302d442a8@zigvy.com",
+                            "firstName": "Signatory",
+                            "lastName": "Zigvy",
+                            "contacts": [
+                                {
+                                    "id": "771f7c34-13b2-4bdc-b5e5-f3c950d476cf",
+                                    "updatedAt": "2023-03-31T02:58:04.150Z",
+                                    "createdAt": "2023-03-31T02:58:04.150Z",
+                                    "status": "ACTIVE",
+                                    "number": "87465345678",
+                                    "numberType": "CELL",
+                                    "type": "MAIN",
+                                    "__typename": "Contact"
+                                }
+                            ],
+                            "__typename": "User"
+                        }
+                    ],
+                    "date": "2021-12-29T20:20:30.797Z",
+                    "address": {
+                        "zip": "35674",
+                        "city": "Tuscumbia",
+                        "state": "AL",
+                        "address1": "Alabama Music Hall of Fame, 617 Highway 72 W",
+                        "address2": ""
+                    },
+                    "duration": 3600,
+                    "description": "This is auto test appointment",
+                    "clientInPersonFee": 122,
+                    "clientRONFee": 111,
+                    "notaryGetInPerson": 20,
+                    "notaryGetRON": 10,
+                    "ratings": [],
+                    "notary": {
+                        "id": "34316da8-b89f-4920-b7a1-84ea08e6646a",
+                        "firstName": "Notary",
+                        "lastName": "Zigvy",
+                        "email": "32b92410-3613-42fb-81ae-441075c24a15@zigvy.com",
+                        "role": "NOTARY",
+                        "company": null,
+                        "otherEmails": [],
+                        "contacts": [
+                            {
+                                "status": "ACTIVE",
+                                "number": "8746534567",
+                                "numberType": "CELL",
+                                "type": "MAIN",
+                                "__typename": "Contact"
+                            }
+                        ],
+                        "avatar": null,
+                        "city": "Tuscaloosa",
+                        "state": "AL",
+                        "__typename": "User",
+                        "documents": [
+                            {
+                                "id": "03b057c8-66cf-44ce-8492-d34e44170edd",
+                                "updatedAt": "2023-03-31T02:57:46.491Z",
+                                "createdAt": "2023-03-31T02:57:46.491Z",
+                                "status": "UNVERIFIED",
+                                "type": "COMMISSION",
+                                "details": {
+                                    "state": "AZ",
+                                    "county": "Maricopa",
+                                    "commissionNo": "12356",
+                                    "commissionPeriod": [
+                                        "2021-11-14",
+                                        "2029-12-29"
+                                    ]
+                                },
+                                "files": [
+                                    {
+                                        "id": "f51257c4-98c4-48e2-b73c-46f9ddbc197d",
+                                        "updatedAt": "2023-03-31T02:57:46.508Z",
+                                        "createdAt": "2023-03-31T02:57:46.508Z",
+                                        "status": "ACTIVE",
+                                        "name": "Commission_test_file.pdf",
+                                        "thumbnailPipeFrom": "https://notarizeme-resources-stg.s3.amazonaws.com/users/34316da8-b89f-4920-b7a1-84ea08e6646a/Commission_test_file_1680256666499_thumbnail.jpg",
+                                        "pipeFrom": "https://notarizeme-resources-stg.s3.amazonaws.com/users/34316da8-b89f-4920-b7a1-84ea08e6646a/Commission_test_file_1680256666499.pdf",
+                                        "details": {},
+                                        "type": "application/pdf",
+                                        "extension": "pdf",
+                                        "size": null,
+                                        "__typename": "File"
+                                    }
+                                ],
+                                "__typename": "Document"
+                            },
+                            {
+                                "id": "8a32202c-7742-4ba4-b9b1-18b95da9f53d",
+                                "updatedAt": "2023-03-31T02:57:50.693Z",
+                                "createdAt": "2023-03-31T02:57:50.693Z",
+                                "status": "UNVERIFIED",
+                                "type": "BOND",
+                                "details": {
+                                    "company": "Test company",
+                                    "bondType": "bond",
+                                    "policyNo": "123123",
+                                    "policyEffectiveDate": [
+                                        "2021-09-01",
+                                        "2021-10-19"
+                                    ]
+                                },
+                                "files": [
+                                    {
+                                        "id": "368a1a1d-3cd0-4e3b-a61b-b8551ac0ef67",
+                                        "updatedAt": "2023-03-31T02:57:50.712Z",
+                                        "createdAt": "2023-03-31T02:57:50.712Z",
+                                        "status": "ACTIVE",
+                                        "name": "Bond_test_file.pdf",
+                                        "thumbnailPipeFrom": "https://notarizeme-resources-stg.s3.amazonaws.com/users/34316da8-b89f-4920-b7a1-84ea08e6646a/Bond_test_file_1680256670705_thumbnail.jpg",
+                                        "pipeFrom": "https://notarizeme-resources-stg.s3.amazonaws.com/users/34316da8-b89f-4920-b7a1-84ea08e6646a/Bond_test_file_1680256670705.pdf",
+                                        "details": {},
+                                        "type": "application/pdf",
+                                        "extension": "pdf",
+                                        "size": null,
+                                        "__typename": "File"
+                                    }
+                                ],
+                                "__typename": "Document"
+                            },
+                            {
+                                "id": "c9ee9e7d-7d8a-4e31-a8e3-099edb3aa095",
+                                "updatedAt": "2023-03-31T02:57:54.797Z",
+                                "createdAt": "2023-03-31T02:57:54.797Z",
+                                "status": "UNVERIFIED",
+                                "type": "INSURANCE",
+                                "details": {
+                                    "company": "Zigvy",
+                                    "bondType": "eoinsurance",
+                                    "policyNo": "Error and Omissions",
+                                    "policyEffectiveDate": [
+                                        "2021-12-22",
+                                        "2023-01-31"
+                                    ]
+                                },
+                                "files": [
+                                    {
+                                        "id": "d13ad401-ee0d-4153-9d44-efc14dc8fd47",
+                                        "updatedAt": "2023-03-31T02:57:54.813Z",
+                                        "createdAt": "2023-03-31T02:57:54.813Z",
+                                        "status": "ACTIVE",
+                                        "name": "Errins_test_file.pdf",
+                                        "thumbnailPipeFrom": "https://notarizeme-resources-stg.s3.amazonaws.com/users/34316da8-b89f-4920-b7a1-84ea08e6646a/Errins_test_file_1680256674807_thumbnail.jpg",
+                                        "pipeFrom": "https://notarizeme-resources-stg.s3.amazonaws.com/users/34316da8-b89f-4920-b7a1-84ea08e6646a/Errins_test_file_1680256674807.pdf",
+                                        "details": {},
+                                        "type": "application/pdf",
+                                        "extension": "pdf",
+                                        "size": null,
+                                        "__typename": "File"
+                                    }
+                                ],
+                                "__typename": "Document"
+                            },
+                            {
+                                "id": "30429128-c634-44a2-8c59-4b64d235ba51",
+                                "updatedAt": "2023-03-31T02:57:58.942Z",
+                                "createdAt": "2023-03-31T02:57:58.942Z",
+                                "status": "UNVERIFIED",
+                                "type": "INSURANCE",
+                                "details": {
+                                    "company": "Test company",
+                                    "bondType": "carinsurance",
+                                    "policyNo": "123123",
+                                    "policyEffectiveDate": [
+                                        "2021-09-15",
+                                        "2021-10-15"
+                                    ]
+                                },
+                                "files": [
+                                    {
+                                        "id": "2886fcb8-9f80-421d-9b73-8acf8e4e195c",
+                                        "updatedAt": "2023-03-31T02:57:58.956Z",
+                                        "createdAt": "2023-03-31T02:57:58.956Z",
+                                        "status": "ACTIVE",
+                                        "name": "Carins_test_file.pdf",
+                                        "thumbnailPipeFrom": "https://notarizeme-resources-stg.s3.amazonaws.com/users/34316da8-b89f-4920-b7a1-84ea08e6646a/Carins_test_file_1680256678948_thumbnail.jpg",
+                                        "pipeFrom": "https://notarizeme-resources-stg.s3.amazonaws.com/users/34316da8-b89f-4920-b7a1-84ea08e6646a/Carins_test_file_1680256678948.pdf",
+                                        "details": {},
+                                        "type": "application/pdf",
+                                        "extension": "pdf",
+                                        "size": null,
+                                        "__typename": "File"
+                                    }
+                                ],
+                                "__typename": "Document"
+                            },
+                            {
+                                "id": "47e1a30c-80aa-4b51-92f4-c2bc4604b2ee",
+                                "updatedAt": "2023-03-31T02:58:10.375Z",
+                                "createdAt": "2023-03-31T02:58:10.375Z",
+                                "status": "UNVERIFIED",
+                                "type": "TRANSACTION",
+                                "details": {
+                                    "description": "This is auto test scanned document"
+                                },
+                                "files": [
+                                    {
+                                        "id": "80301380-7832-4a35-8b03-b45c1e176b62",
+                                        "updatedAt": "2023-03-31T02:58:12.158Z",
+                                        "createdAt": "2023-03-31T02:58:12.158Z",
+                                        "status": "ACTIVE",
+                                        "name": "test.pdf",
+                                        "thumbnailPipeFrom": "restricted",
+                                        "pipeFrom": "restricted",
+                                        "details": {
+                                            "description": "This is auto test scanned document"
+                                        },
+                                        "type": "application/pdf",
+                                        "extension": "pdf",
+                                        "size": 343744,
+                                        "__typename": "File"
+                                    }
+                                ],
+                                "__typename": "Document"
+                            }
+                        ],
+                        "rating": 0
+                    },
+                    "assignments": [
+                        {
+                            "id": "4b0acd34-20b5-4f6c-8914-0013ea75b93b",
+                            "updatedAt": "2023-03-31T02:58:07.305Z",
+                            "createdAt": "2023-03-31T02:58:05.690Z",
+                            "status": "APPROVED",
+                            "notaryStatus": "ACCEPTED",
+                            "unexpectedReason": null,
+                            "desiredFee": null,
+                            "notary": {
+                                "id": "34316da8-b89f-4920-b7a1-84ea08e6646a",
+                                "firstName": "Notary",
+                                "lastName": "Zigvy",
+                                "__typename": "User"
+                            },
+                            "__typename": "Assignment"
+                        }
+                    ],
+                    "files": [
+                        {
+                            "details": {
+                                "description": "This is auto test common document"
+                            },
+                            "name": "test.pdf",
+                            "path": "development/47338c2d-6584-4270-ac29-a759418d828a.pdf",
+                            "pipeFrom": "restricted",
+                            "id": "47338c2d-6584-4270-ac29-a759418d828a",
+                            "status": "ACTIVE",
+                            "size": 343744,
+                            "__typename": "File"
+                        }
+                    ],
+                    "scannedFiles": [],
+                    "uploadedFiles": [],
+                    "labelFiles": [],
+                    "autoGenShippingLabel": true,
+                    "transaction": {
+                        "requiredScanDoc": true,
+                        "id": "34c1af91-8929-4477-b744-c7a19ad3edf8",
+                        "__typename": "Transaction",
+                        "reference": "AUTO_Test_Transaction_REF",
+                        "transactionType": {
+                            "id": "f20c3c8e-59e2-452f-9a14-103fa1e5617d",
+                            "__typename": "TransactionType"
+                        },
+                        "createdBy": {
+                            "id": "df1a6f0a-a800-4d44-bab5-a13f82bd8000",
+                            "firstName": "Employee - location 1",
+                            "lastName": "Zigvy",
+                            "avatar": null,
+                            "company": {
+                                "name": "Test company 1",
+                                "__typename": "Company"
+                            },
+                            "__typename": "User"
+                        },
+                        "assigners": [
+                            {
+                                "id": "df1a6f0a-a800-4d44-bab5-a13f82bd8000",
+                                "firstName": "Employee - location 1",
+                                "lastName": "Zigvy",
+                                "avatar": null,
+                                "company": {
+                                    "name": "Test company 1",
+                                    "__typename": "Company"
+                                },
+                                "__typename": "User"
+                            },
+                            {
+                                "id": "51827a10-ed3c-4ed5-9ce1-e0535b0a4e8d",
+                                "firstName": "Employee - location 2",
+                                "lastName": "Zigvy",
+                                "avatar": null,
+                                "company": {
+                                    "name": "Test company 1",
+                                    "__typename": "Company"
+                                },
+                                "__typename": "User"
+                            }
+                        ],
+                        "signatories": [
+                            {
+                                "id": "085af855-bb9e-4c7d-ad66-0d0f58d0574e",
+                                "email": "test@zigvy.com",
+                                "phone": "7465538563",
+                                "lastName": "Zigvy",
+                                "firstName": "Signatory"
+                            }
+                        ],
+                        "assignedSignatories": [
+                            {
+                                "id": "fe593c5d-942f-40ff-abed-7bce60e75d0e",
+                                "email": "ba4c5542-8666-4597-8b4b-01b302d442a8@zigvy.com",
+                                "firstName": "Signatory",
+                                "lastName": "Zigvy",
+                                "contacts": [
+                                    {
+                                        "id": "771f7c34-13b2-4bdc-b5e5-f3c950d476cf",
+                                        "updatedAt": "2023-03-31T02:58:04.150Z",
+                                        "createdAt": "2023-03-31T02:58:04.150Z",
+                                        "status": "ACTIVE",
+                                        "number": "87465345678",
+                                        "numberType": "CELL",
+                                        "type": "MAIN",
+                                        "__typename": "Contact"
+                                    }
+                                ],
+                                "__typename": "User"
+                            }
+                        ]
+                    },
+                    "shippingOptions": {
+                        "serviceType": "STANDARD_OVERNIGHT"
+                    },
+                    "autoAssignStatus": "NONE",
+                    "signatoryTransactionType": null,
+                    "__typename": "Appointment",
+                    "distance": null
+                }
+            ],
+            "meta": {
+                "page": 1,
+                "take": 10,
+                "itemCount": 1,
+                "hasNextPage": false,
+                "hasPreviousPage": false,
+                "pageCount": 1,
+                "__typename": "PageMetaDto"
+            },
+            "__typename": "AppointmentEntityPageDto"
+        }
+    }
+}

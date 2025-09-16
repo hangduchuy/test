@@ -1,0 +1,5 @@
+fragment BaseServiceTypeFields on ServiceType {
+  id
+  name
+  createdAt
+}

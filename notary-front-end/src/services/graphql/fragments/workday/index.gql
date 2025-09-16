@@ -1,0 +1,13 @@
+fragment BaseWorkdaysFields on Workday {
+  id
+  createdAt
+  day
+  availability
+}
+
+fragment Workday on Workday {
+  ...BaseWorkdaysFields
+  worktimes {
+    ...BaseWorkTimeFields
+  }
+}

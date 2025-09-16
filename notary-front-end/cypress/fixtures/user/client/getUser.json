@@ -1,0 +1,816 @@
+{
+  "data": {
+    "findOneUserEntity": {
+      "id": "6cfbe060-82d7-411e-9403-1be09d3dafbc",
+      "status": "ACTIVE",
+      "email": "clientTest@zigvy.com",
+      "role": "CLIENT",
+      "firstName": "ASD",
+      "lastName": "ASD",
+      "avatar": null,
+      "availability": [],
+      "availabilityTimezone": null,
+      "maximumDistance": null,
+      "otherEmails": [],
+      "contacts": [
+        {
+          "id": "16113d7d-e3a3-4afb-a071-2237ba1f1012",
+          "updatedAt": "2023-03-27T19:54:53.372Z",
+          "createdAt": "2023-03-27T19:54:53.372Z",
+          "status": "ACTIVE",
+          "number": "+13232323232",
+          "numberType": "CELL",
+          "type": "",
+          "__typename": "Contact"
+        }
+      ],
+      "documents": [],
+      "notaryServiceTypes": [],
+      "address1": "Ngoc Anh Restaurant, 6795 Wilson Blvd",
+      "address2": "",
+      "city": "Falls Church",
+      "zip": "22044",
+      "state": "VA",
+      "paymentDetail": null,
+      "paymentAddress": null,
+      "isVerified": false,
+      "userAddress": null,
+      "docShippingAddress": null,
+      "companyRole": "ADMIN",
+      "emailDisable": {
+        "all": false,
+        "invoice": false,
+        "payment": false,
+        "profile": false,
+        "assignment": false,
+        "appointment": false,
+        "transaction": false
+      },
+      "ableScanDoc": false,
+      "assignedTransactions": [
+        {
+          "id": "e42d3c7b-962b-49a5-a85a-28a8eb435347",
+          "updatedAt": "2023-03-29T01:01:58.546Z",
+          "createdAt": "2023-03-27T19:55:40.765Z",
+          "status": "ACTIVE",
+          "returnShippingAddress": {
+            "zip": "80219",
+            "city": "Denver",
+            "state": "CO",
+            "address1": "State Farm Insurance Agent, 1699 S Federal",
+            "address2": ""
+          },
+          "reference": "3123213",
+          "description": "this is nice",
+          "requiredScanDoc": false,
+          "appointments": [
+            {
+              "id": "e5ddd881-cefd-402a-9ed3-560f6f62f737",
+              "updatedAt": "2023-03-30T21:31:00.887Z",
+              "createdAt": "2023-03-28T22:00:01.613Z",
+              "status": "COMPLETED",
+              "brokerFeeInPerson": 5,
+              "brokerFeeRON": 5,
+              "notaryFeeInPerson": 5,
+              "notaryFeeRON": 5,
+              "oldNotaryFee": 0,
+              "documentStatus": "MAILED",
+              "type": "IN_PERSON",
+              "signatoryIds": ["f33d59a8-8f36-4a53-afe7-da562f96bc49"],
+              "assignedSignatories": [
+                {
+                  "id": "f33d59a8-8f36-4a53-afe7-da562f96bc49",
+                  "email": "signatory1@zigvy.com",
+                  "firstName": "Ngoc",
+                  "lastName": " Luc",
+                  "contacts": [
+                    {
+                      "id": "53e7bf3d-662e-4dfa-bacb-3226d0047bbc",
+                      "updatedAt": "2023-03-27T19:55:52.084Z",
+                      "createdAt": "2023-03-27T19:55:52.084Z",
+                      "status": "ACTIVE",
+                      "number": "+14343434343",
+                      "numberType": "CELL",
+                      "type": "MAIN",
+                      "__typename": "Contact"
+                    }
+                  ],
+                  "__typename": "User"
+                }
+              ],
+              "date": "2023-03-29T05:05:00.000Z",
+              "address": {
+                "zip": "85003",
+                "city": "Phoenix",
+                "state": "AZ",
+                "address1": "111 West Monroe Street",
+                "address2": "",
+                "coordinate": [-112.07566, 33.450033]
+              },
+              "duration": 3600,
+              "description": "",
+              "clientInPersonFee": 10,
+              "clientRONFee": 10,
+              "notaryGetInPerson": 5,
+              "notaryGetRON": 5,
+              "ratings": [
+                {
+                  "raterUser": {
+                    "id": "6cfbe060-82d7-411e-9403-1be09d3dafbc",
+                    "firstName": "Ngoc",
+                    "lastName": "Nguyen",
+                    "email": "clientTest@zigvy.com",
+                    "role": "CLIENT",
+                    "company": {
+                      "name": "Zigvy",
+                      "__typename": "Company"
+                    },
+                    "otherEmails": [],
+                    "contacts": [
+                      {
+                        "status": "ACTIVE",
+                        "number": "+13232323232",
+                        "numberType": "CELL",
+                        "type": "",
+                        "__typename": "Contact"
+                      }
+                    ],
+                    "avatar": null,
+                    "city": "Falls Church",
+                    "state": "VA",
+                    "__typename": "User"
+                  },
+                  "ratedUser": {
+                    "id": "13f46316-1e7c-4e32-b456-e8978026abd8",
+                    "firstName": "DEFAULT",
+                    "lastName": "NOTARY",
+                    "email": "notary@zigvy.com",
+                    "role": "NOTARY",
+                    "company": null,
+                    "otherEmails": [],
+                    "contacts": [],
+                    "avatar": null,
+                    "city": "Phoenix",
+                    "state": "AZ",
+                    "__typename": "User"
+                  },
+                  "review": "Ok",
+                  "rating": 3,
+                  "__typename": "UserRating"
+                }
+              ],
+              "notary": {
+                "id": "13f46316-1e7c-4e32-b456-e8978026abd8",
+                "firstName": "DEFAULT",
+                "lastName": "NOTARY",
+                "email": "notary@zigvy.com",
+                "role": "NOTARY",
+                "company": null,
+                "otherEmails": [],
+                "contacts": [],
+                "avatar": null,
+                "city": "Phoenix",
+                "state": "AZ",
+                "__typename": "User",
+                "documents": [],
+                "rating": 3.5
+              },
+              "assignments": [
+                {
+                  "id": "da4de24d-e09f-494f-8d45-403fab719187",
+                  "updatedAt": "2023-03-28T22:01:26.563Z",
+                  "createdAt": "2023-03-28T22:00:05.629Z",
+                  "status": "APPROVED",
+                  "notaryStatus": "ACCEPTED",
+                  "unexpectedReason": null,
+                  "desiredFee": null,
+                  "notary": {
+                    "id": "13f46316-1e7c-4e32-b456-e8978026abd8",
+                    "firstName": "DEFAULT",
+                    "lastName": "NOTARY",
+                    "__typename": "User"
+                  },
+                  "__typename": "Assignment"
+                }
+              ],
+              "files": [],
+              "scannedFiles": [],
+              "uploadedFiles": [],
+              "labelFiles": [],
+              "autoGenShippingLabel": true,
+              "transaction": {
+                "requiredScanDoc": false,
+                "id": "e42d3c7b-962b-49a5-a85a-28a8eb435347",
+                "__typename": "Transaction"
+              },
+              "shippingOptions": {
+                "serviceType": "PRIORITY_OVERNIGHT"
+              },
+              "autoAssignStatus": "NONE",
+              "signatoryTransactionType": null,
+              "__typename": "Appointment"
+            }
+          ],
+          "assignedSignatories": [
+            {
+              "id": "f33d59a8-8f36-4a53-afe7-da562f96bc49",
+              "email": "signatory@zigvy.com",
+              "firstName": "Ngoc",
+              "lastName": " Luc",
+              "avatar": null,
+              "contacts": [
+                {
+                  "id": "53e7bf3d-662e-4dfa-bacb-3226d0047bbc",
+                  "updatedAt": "2023-03-27T19:55:52.084Z",
+                  "createdAt": "2023-03-27T19:55:52.084Z",
+                  "status": "ACTIVE",
+                  "number": "+14343434343",
+                  "numberType": "CELL",
+                  "type": "MAIN",
+                  "__typename": "Contact"
+                }
+              ],
+              "__typename": "User"
+            }
+          ],
+          "signatories": [],
+          "isPaid": false,
+          "transactionType": {
+            "id": "8469c74b-1b1f-49bc-8915-94a424f16c73",
+            "description": "Ngoc",
+            "name": "test",
+            "configs": {
+              "RON": {
+                "duration": 3600
+              },
+              "IN_PERSON": {
+                "duration": 3600
+              }
+            },
+            "defaultPrice": {
+              "clientInPersonFee": 5,
+              "clientRONFee": 5,
+              "notaryGetInPerson": 5,
+              "notaryGetRON": 5,
+              "brokerFeeRON": 5,
+              "brokerFeeInPerson": 5,
+              "notaryFeePercentage": 5,
+              "__typename": "PriceSetting"
+            },
+            "__typename": "TransactionType",
+            "serviceType": {
+              "id": "09516ff0-7ad3-4f86-b2e7-f9320d15df13",
+              "name": "Ngoc",
+              "__typename": "ServiceType"
+            }
+          },
+          "clientFee": 10,
+          "createdBy": {
+            "firstName": "Ngoc",
+            "lastName": "Nguyen",
+            "id": "6cfbe060-82d7-411e-9403-1be09d3dafbc",
+            "company": {
+              "id": "dea15e7f-8710-489e-b7e9-bf9d94deb67a",
+              "serviceTypes": [
+                {
+                  "id": "09516ff0-7ad3-4f86-b2e7-f9320d15df13",
+                  "updatedAt": "2023-03-27T19:54:09.015Z",
+                  "createdAt": "2023-03-27T19:54:09.015Z",
+                  "status": "ACTIVE",
+                  "name": "Ngoc",
+                  "description": "this is nice",
+                  "defaultPrice": {
+                    "clientInPersonFee": 5,
+                    "clientRONFee": 5,
+                    "notaryFeePercentage": 5,
+                    "__typename": "PriceSetting"
+                  },
+                  "transactionTypes": [
+                    {
+                      "id": "8469c74b-1b1f-49bc-8915-94a424f16c73",
+                      "description": "Ngoc",
+                      "name": "test",
+                      "configs": {
+                        "RON": {
+                          "duration": 3600
+                        },
+                        "IN_PERSON": {
+                          "duration": 3600
+                        }
+                      },
+                      "defaultPrice": {
+                        "clientInPersonFee": 5,
+                        "clientRONFee": 5,
+                        "notaryGetInPerson": 5,
+                        "notaryGetRON": 5,
+                        "brokerFeeRON": 5,
+                        "brokerFeeInPerson": 5,
+                        "notaryFeePercentage": 5,
+                        "__typename": "PriceSetting"
+                      },
+                      "__typename": "TransactionType"
+                    }
+                  ],
+                  "__typename": "ServiceType"
+                }
+              ],
+              "__typename": "Company"
+            },
+            "__typename": "User"
+          },
+          "assigners": [
+            {
+              "firstName": "Ngoc",
+              "lastName": "Nguyen",
+              "id": "6cfbe060-82d7-411e-9403-1be09d3dafbc",
+              "company": {
+                "id": "dea15e7f-8710-489e-b7e9-bf9d94deb67a",
+                "serviceTypes": [
+                  {
+                    "id": "09516ff0-7ad3-4f86-b2e7-f9320d15df13",
+                    "updatedAt": "2023-03-27T19:54:09.015Z",
+                    "createdAt": "2023-03-27T19:54:09.015Z",
+                    "status": "ACTIVE",
+                    "name": "Ngoc",
+                    "description": "this is nice",
+                    "defaultPrice": {
+                      "clientInPersonFee": 5,
+                      "clientRONFee": 5,
+                      "notaryFeePercentage": 5,
+                      "__typename": "PriceSetting"
+                    },
+                    "transactionTypes": [
+                      {
+                        "id": "8469c74b-1b1f-49bc-8915-94a424f16c73",
+                        "description": "Ngoc",
+                        "name": "test",
+                        "configs": {
+                          "RON": {
+                            "duration": 3600
+                          },
+                          "IN_PERSON": {
+                            "duration": 3600
+                          }
+                        },
+                        "defaultPrice": {
+                          "clientInPersonFee": 5,
+                          "clientRONFee": 5,
+                          "notaryGetInPerson": 5,
+                          "notaryGetRON": 5,
+                          "brokerFeeRON": 5,
+                          "brokerFeeInPerson": 5,
+                          "notaryFeePercentage": 5,
+                          "__typename": "PriceSetting"
+                        },
+                        "__typename": "TransactionType"
+                      }
+                    ],
+                    "__typename": "ServiceType"
+                  }
+                ],
+                "__typename": "Company"
+              },
+              "__typename": "User"
+            }
+          ],
+          "__typename": "Transaction"
+        },
+        {
+          "id": "e99a93ee-78b9-4ccd-9006-966b976132aa",
+          "updatedAt": "2023-03-31T02:08:50.149Z",
+          "createdAt": "2023-03-28T21:06:03.179Z",
+          "status": "ACTIVE",
+          "returnShippingAddress": {
+            "zip": "80219",
+            "city": "Denver",
+            "state": "CO",
+            "address1": "State Farm Insurance Agent, 1699 S Federal",
+            "address2": ""
+          },
+          "reference": "ngoc",
+          "description": "This is test",
+          "requiredScanDoc": true,
+          "appointments": [
+            {
+              "id": "fd91a15a-4561-4abb-92c1-b67836ce2a0f",
+              "updatedAt": "2023-03-31T02:08:50.075Z",
+              "createdAt": "2023-03-29T01:02:39.449Z",
+              "status": "COMPLETED",
+              "brokerFeeInPerson": 5,
+              "brokerFeeRON": 5,
+              "notaryFeeInPerson": 5,
+              "notaryFeeRON": 5,
+              "oldNotaryFee": 0,
+              "documentStatus": "ACCEPTED",
+              "type": "IN_PERSON",
+              "signatoryIds": ["f33d59a8-8f36-4a53-afe7-da562f96bc49"],
+              "assignedSignatories": [
+                {
+                  "id": "f33d59a8-8f36-4a53-afe7-da562f96bc49",
+                  "email": "signatory@zigvy.com",
+                  "firstName": "Ngoc",
+                  "lastName": " Luc",
+                  "contacts": [
+                    {
+                      "id": "53e7bf3d-662e-4dfa-bacb-3226d0047bbc",
+                      "updatedAt": "2023-03-27T19:55:52.084Z",
+                      "createdAt": "2023-03-27T19:55:52.084Z",
+                      "status": "ACTIVE",
+                      "number": "+14343434343",
+                      "numberType": "CELL",
+                      "type": "MAIN",
+                      "__typename": "Contact"
+                    }
+                  ],
+                  "__typename": "User"
+                }
+              ],
+              "date": "2023-03-29T08:05:00.000Z",
+              "address": {
+                "zip": "85003",
+                "city": "Phoenix",
+                "state": "AZ",
+                "address1": "111 West Monroe Street",
+                "address2": "",
+                "coordinate": [-112.07566, 33.450033]
+              },
+              "duration": 3600,
+              "description": "",
+              "clientInPersonFee": 10,
+              "clientRONFee": 10,
+              "notaryGetInPerson": 5,
+              "notaryGetRON": 5,
+              "ratings": [
+                {
+                  "raterUser": {
+                    "id": "13f46316-1e7c-4e32-b456-e8978026abd8",
+                    "firstName": "DEFAULT",
+                    "lastName": "NOTARY",
+                    "email": "notary@zigvy.com",
+                    "role": "NOTARY",
+                    "company": null,
+                    "otherEmails": [],
+                    "contacts": [],
+                    "avatar": null,
+                    "city": "Phoenix",
+                    "state": "AZ",
+                    "__typename": "User"
+                  },
+                  "ratedUser": {
+                    "id": "6cfbe060-82d7-411e-9403-1be09d3dafbc",
+                    "firstName": "Ngoc",
+                    "lastName": "Nguyen",
+                    "email": "clientTest@zigvy.com",
+                    "role": "CLIENT",
+                    "company": {
+                      "name": "Zigvy",
+                      "__typename": "Company"
+                    },
+                    "otherEmails": [],
+                    "contacts": [
+                      {
+                        "status": "ACTIVE",
+                        "number": "+13232323232",
+                        "numberType": "CELL",
+                        "type": "",
+                        "__typename": "Contact"
+                      }
+                    ],
+                    "avatar": null,
+                    "city": "Falls Church",
+                    "state": "VA",
+                    "__typename": "User"
+                  },
+                  "review": "asdsa",
+                  "rating": 3,
+                  "__typename": "UserRating"
+                },
+                {
+                  "raterUser": {
+                    "id": "f33d59a8-8f36-4a53-afe7-da562f96bc49",
+                    "firstName": "Ngoc",
+                    "lastName": " Luc",
+                    "email": "signatory@zigvy.com",
+                    "role": "SIGNATORY",
+                    "company": null,
+                    "otherEmails": [],
+                    "contacts": [
+                      {
+                        "status": "ACTIVE",
+                        "number": "+14343434343",
+                        "numberType": "CELL",
+                        "type": "MAIN",
+                        "__typename": "Contact"
+                      }
+                    ],
+                    "avatar": null,
+                    "city": null,
+                    "state": null,
+                    "__typename": "User"
+                  },
+                  "ratedUser": {
+                    "id": "13f46316-1e7c-4e32-b456-e8978026abd8",
+                    "firstName": "DEFAULT",
+                    "lastName": "NOTARY",
+                    "email": "notary@zigvy.com",
+                    "role": "NOTARY",
+                    "company": null,
+                    "otherEmails": [],
+                    "contacts": [],
+                    "avatar": null,
+                    "city": "Phoenix",
+                    "state": "AZ",
+                    "__typename": "User"
+                  },
+                  "review": "good\n",
+                  "rating": 4,
+                  "__typename": "UserRating"
+                }
+              ],
+              "notary": {
+                "id": "13f46316-1e7c-4e32-b456-e8978026abd8",
+                "firstName": "DEFAULT",
+                "lastName": "NOTARY",
+                "email": "notary@zigvy.com",
+                "role": "NOTARY",
+                "company": null,
+                "otherEmails": [],
+                "contacts": [],
+                "avatar": null,
+                "city": "Phoenix",
+                "state": "AZ",
+                "__typename": "User",
+                "documents": [],
+                "rating": 3.5
+              },
+              "assignments": [
+                {
+                  "id": "2aa48f80-2f7e-4c72-921a-b230c0bc714d",
+                  "updatedAt": "2023-03-29T01:02:59.002Z",
+                  "createdAt": "2023-03-29T01:02:43.493Z",
+                  "status": "APPROVED",
+                  "notaryStatus": "ACCEPTED",
+                  "unexpectedReason": null,
+                  "desiredFee": null,
+                  "notary": {
+                    "id": "13f46316-1e7c-4e32-b456-e8978026abd8",
+                    "firstName": "DEFAULT",
+                    "lastName": "NOTARY",
+                    "__typename": "User"
+                  },
+                  "__typename": "Assignment"
+                }
+              ],
+              "files": [],
+              "scannedFiles": [
+                {
+                  "createdAt": "2023-03-29T03:12:27.678Z",
+                  "id": "5ad8e490-3794-4df9-96ab-9b498e8021df",
+                  "name": "120e5bc3-f4dd-460d-b7c7-43dfca2e51db.png",
+                  "size": 2739939,
+                  "type": "image/png",
+                  "__typename": "File"
+                }
+              ],
+              "uploadedFiles": [],
+              "labelFiles": [],
+              "autoGenShippingLabel": true,
+              "transaction": {
+                "requiredScanDoc": true,
+                "id": "e99a93ee-78b9-4ccd-9006-966b976132aa",
+                "__typename": "Transaction"
+              },
+              "shippingOptions": {
+                "serviceType": "PRIORITY_OVERNIGHT"
+              },
+              "autoAssignStatus": "NONE",
+              "signatoryTransactionType": null,
+              "__typename": "Appointment"
+            }
+          ],
+          "assignedSignatories": [
+            {
+              "id": "f33d59a8-8f36-4a53-afe7-da562f96bc49",
+              "email": "signatory@zigvy.com",
+              "firstName": "Ngoc",
+              "lastName": " Luc",
+              "avatar": null,
+              "contacts": [
+                {
+                  "id": "53e7bf3d-662e-4dfa-bacb-3226d0047bbc",
+                  "updatedAt": "2023-03-27T19:55:52.084Z",
+                  "createdAt": "2023-03-27T19:55:52.084Z",
+                  "status": "ACTIVE",
+                  "number": "+14343434343",
+                  "numberType": "CELL",
+                  "type": "MAIN",
+                  "__typename": "Contact"
+                }
+              ],
+              "__typename": "User"
+            }
+          ],
+          "signatories": [],
+          "isPaid": false,
+          "transactionType": {
+            "id": "8469c74b-1b1f-49bc-8915-94a424f16c73",
+            "description": "Ngoc",
+            "name": "test",
+            "configs": {
+              "RON": {
+                "duration": 3600
+              },
+              "IN_PERSON": {
+                "duration": 3600
+              }
+            },
+            "defaultPrice": {
+              "clientInPersonFee": 5,
+              "clientRONFee": 5,
+              "notaryGetInPerson": 5,
+              "notaryGetRON": 5,
+              "brokerFeeRON": 5,
+              "brokerFeeInPerson": 5,
+              "notaryFeePercentage": 5,
+              "__typename": "PriceSetting"
+            },
+            "__typename": "TransactionType",
+            "serviceType": {
+              "id": "09516ff0-7ad3-4f86-b2e7-f9320d15df13",
+              "name": "Ngoc",
+              "__typename": "ServiceType"
+            }
+          },
+          "clientFee": 10,
+          "createdBy": {
+            "firstName": "Ngoc",
+            "lastName": "Nguyen",
+            "id": "6cfbe060-82d7-411e-9403-1be09d3dafbc",
+            "company": {
+              "id": "dea15e7f-8710-489e-b7e9-bf9d94deb67a",
+              "serviceTypes": [
+                {
+                  "id": "09516ff0-7ad3-4f86-b2e7-f9320d15df13",
+                  "updatedAt": "2023-03-27T19:54:09.015Z",
+                  "createdAt": "2023-03-27T19:54:09.015Z",
+                  "status": "ACTIVE",
+                  "name": "Ngoc",
+                  "description": "this is nice",
+                  "defaultPrice": {
+                    "clientInPersonFee": 5,
+                    "clientRONFee": 5,
+                    "notaryFeePercentage": 5,
+                    "__typename": "PriceSetting"
+                  },
+                  "transactionTypes": [
+                    {
+                      "id": "8469c74b-1b1f-49bc-8915-94a424f16c73",
+                      "description": "Ngoc",
+                      "name": "test",
+                      "configs": {
+                        "RON": {
+                          "duration": 3600
+                        },
+                        "IN_PERSON": {
+                          "duration": 3600
+                        }
+                      },
+                      "defaultPrice": {
+                        "clientInPersonFee": 5,
+                        "clientRONFee": 5,
+                        "notaryGetInPerson": 5,
+                        "notaryGetRON": 5,
+                        "brokerFeeRON": 5,
+                        "brokerFeeInPerson": 5,
+                        "notaryFeePercentage": 5,
+                        "__typename": "PriceSetting"
+                      },
+                      "__typename": "TransactionType"
+                    }
+                  ],
+                  "__typename": "ServiceType"
+                }
+              ],
+              "__typename": "Company"
+            },
+            "__typename": "User"
+          },
+          "assigners": [
+            {
+              "firstName": "Ngoc",
+              "lastName": "Nguyen",
+              "id": "6cfbe060-82d7-411e-9403-1be09d3dafbc",
+              "company": {
+                "id": "dea15e7f-8710-489e-b7e9-bf9d94deb67a",
+                "serviceTypes": [
+                  {
+                    "id": "09516ff0-7ad3-4f86-b2e7-f9320d15df13",
+                    "updatedAt": "2023-03-27T19:54:09.015Z",
+                    "createdAt": "2023-03-27T19:54:09.015Z",
+                    "status": "ACTIVE",
+                    "name": "Ngoc",
+                    "description": "this is nice",
+                    "defaultPrice": {
+                      "clientInPersonFee": 5,
+                      "clientRONFee": 5,
+                      "notaryFeePercentage": 5,
+                      "__typename": "PriceSetting"
+                    },
+                    "transactionTypes": [
+                      {
+                        "id": "8469c74b-1b1f-49bc-8915-94a424f16c73",
+                        "description": "Ngoc",
+                        "name": "test",
+                        "configs": {
+                          "RON": {
+                            "duration": 3600
+                          },
+                          "IN_PERSON": {
+                            "duration": 3600
+                          }
+                        },
+                        "defaultPrice": {
+                          "clientInPersonFee": 5,
+                          "clientRONFee": 5,
+                          "notaryGetInPerson": 5,
+                          "notaryGetRON": 5,
+                          "brokerFeeRON": 5,
+                          "brokerFeeInPerson": 5,
+                          "notaryFeePercentage": 5,
+                          "__typename": "PriceSetting"
+                        },
+                        "__typename": "TransactionType"
+                      }
+                    ],
+                    "__typename": "ServiceType"
+                  }
+                ],
+                "__typename": "Company"
+              },
+              "__typename": "User"
+            }
+          ],
+          "__typename": "Transaction"
+        }
+      ],
+      "company": {
+        "id": "dea15e7f-8710-489e-b7e9-bf9d94deb67a",
+        "name": "Zigvy",
+        "address": {},
+        "serviceTypes": [
+          {
+            "id": "09516ff0-7ad3-4f86-b2e7-f9320d15df13",
+            "updatedAt": "2023-03-27T19:54:09.015Z",
+            "createdAt": "2023-03-27T19:54:09.015Z",
+            "status": "ACTIVE",
+            "name": "Ngoc",
+            "description": "this is nice",
+            "defaultPrice": {
+              "clientInPersonFee": 5,
+              "clientRONFee": 5,
+              "notaryFeePercentage": 5,
+              "__typename": "PriceSetting"
+            },
+            "transactionTypes": [
+              {
+                "id": "8469c74b-1b1f-49bc-8915-94a424f16c73",
+                "description": "Ngoc",
+                "name": "test",
+                "configs": {
+                  "RON": {
+                    "duration": 3600
+                  },
+                  "IN_PERSON": {
+                    "duration": 3600
+                  }
+                },
+                "defaultPrice": {
+                  "clientInPersonFee": 5,
+                  "clientRONFee": 5,
+                  "notaryGetInPerson": 5,
+                  "notaryGetRON": 5,
+                  "brokerFeeRON": 5,
+                  "brokerFeeInPerson": 5,
+                  "notaryFeePercentage": 5,
+                  "__typename": "PriceSetting"
+                },
+                "__typename": "TransactionType"
+              }
+            ],
+            "__typename": "ServiceType"
+          }
+        ],
+        "__typename": "Company"
+      },
+      "inviteUrl": "http://localhost:3000/signup?token=278a32a69968f0ce07acea1dc5e406859ade889e8c5b5d3665a5ce74f6497954",
+      "usersLocations": [],
+      "isAssignedTransaction": false,
+      "mainLocation": {
+        "id": "25ca7f7b-9698-4add-9f30-915e8277aa6b",
+        "name": "Ngoc",
+        "__typename": "Location"
+      },
+      "__typename": "User"
+    }
+  }
+}

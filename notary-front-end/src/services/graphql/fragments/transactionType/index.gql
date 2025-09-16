@@ -1,0 +1,14 @@
+fragment BaseTransactionTypeFields on TransactionType {
+  id
+  createdAt
+  description
+  name
+  configs
+}
+
+fragment TransactionTypeByClientCompany on TransactionType {
+  ...BaseTransactionTypeFields
+  defaultPrice {
+    ...ClientFee
+  }
+}

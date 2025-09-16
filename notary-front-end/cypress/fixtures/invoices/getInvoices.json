@@ -1,0 +1,45 @@
+{
+    "data": {
+        "findInvoiceEntity": {
+            "data": [
+                {
+                    "id": "a2d7e0d8-452b-462d-b1ad-f3159d10216b",
+                    "invoiceId": "INV-d3edf8-0002",
+                    "paid": 0,
+                    "total": 0,
+                    "balance": 0,
+                    "createdAt": "2023-03-31T02:58:07.848Z",
+                    "type": "CLIENT",
+                    "payments": [],
+                    "invoiceDetails": [],
+                    "transaction": {
+                        "id": "34c1af91-8929-4477-b744-c7a19ad3edf8",
+                        "__typename": "Transaction"
+                    },
+                    "notary": {
+                        "firstName": "Admin",
+                        "lastName": "Notarizeme",
+                        "id": "aec18ba6-b830-4b88-843c-29d8b64445b9",
+                        "__typename": "User"
+                    },
+                    "company": {
+                        "name": "Test company 1",
+                        "id": "760c1951-81d0-46a8-b682-690591da1abd",
+                        "__typename": "Company"
+                    },
+                    "__typename": "Invoice"
+                }
+            ],
+            "meta": {
+                "page": 1,
+                "take": 10,
+                "itemCount": 1,
+                "hasNextPage": false,
+                "hasPreviousPage": false,
+                "pageCount": 1,
+                "__typename": "PageMetaDto"
+            },
+            "__typename": "InvoiceEntityPageDto"
+        }
+    }
+}

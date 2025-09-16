@@ -1,0 +1,59 @@
+{
+    "data": {
+        "findServiceTypeByClientCompany": {
+            "data": [
+                {
+                    "id": "09516ff0-7ad3-4f86-b2e7-f9320d15df13",
+                    "updatedAt": "2023-03-27T19:54:09.015Z",
+                    "createdAt": "2023-03-27T19:54:09.015Z",
+                    "status": "ACTIVE",
+                    "name": "Mortgage",
+                    "description": "this is nice",
+                    "defaultPrice": {
+                        "clientInPersonFee": 5,
+                        "clientRONFee": 5,
+                        "notaryFeePercentage": 5,
+                        "__typename": "PriceSetting"
+                    },
+                    "transactionTypesByClientCompany": [
+                        {
+                            "id": "8469c74b-1b1f-49bc-8915-94a424f16c73",
+                            "description": "DEFAULT",
+                            "name": "DEFAULT",
+                            "configs": {
+                                "RON": {
+                                    "duration": 3600
+                                },
+                                "IN_PERSON": {
+                                    "duration": 3600
+                                }
+                            },
+                            "defaultPrice": {
+                                "clientInPersonFee": 5,
+                                "clientRONFee": 5,
+                                "notaryGetInPerson": 5,
+                                "notaryGetRON": 5,
+                                "brokerFeeRON": 5,
+                                "brokerFeeInPerson": 5,
+                                "notaryFeePercentage": 5,
+                                "__typename": "PriceSetting"
+                            },
+                            "__typename": "TransactionType"
+                        }
+                    ],
+                    "__typename": "ServiceType"
+                }
+            ],
+            "meta": {
+                "page": 1,
+                "take": 50,
+                "itemCount": 1,
+                "hasNextPage": false,
+                "hasPreviousPage": false,
+                "pageCount": 1,
+                "__typename": "PageMetaDto"
+            },
+            "__typename": "ServiceTypeEntityPageDto"
+        }
+    }
+}

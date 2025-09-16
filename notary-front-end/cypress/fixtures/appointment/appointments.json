@@ -1,0 +1,87 @@
+{
+  "data": {
+    "findAppointmentEntity": {
+      "data": [
+        {
+          "id": "edcb052c-73e9-4daf-a8d1-9e690d147f2c",
+          "updatedAt": "2023-03-28T00:36:30.263Z",
+          "createdAt": "2023-03-28T00:36:30.070Z",
+          "status": "OPEN",
+          "brokerFeeInPerson": 5,
+          "brokerFeeRON": 5,
+          "notaryFeeInPerson": 5,
+          "notaryFeeRON": 5,
+          "oldNotaryFee": 0,
+          "documentStatus": "NONE",
+          "type": "IN_PERSON",
+          "signatoryIds": ["f33d59a8-8f36-4a53-afe7-da562f96bc49"],
+          "assignedSignatories": [
+            {
+              "id": "f33d59a8-8f36-4a53-afe7-da562f96bc49",
+              "email": "signatory@zigvy.com",
+              "firstName": "Ngoc",
+              "lastName": " Luc",
+              "contacts": [
+                {
+                  "id": "53e7bf3d-662e-4dfa-bacb-3226d0047bbc",
+                  "updatedAt": "2023-03-27T19:55:52.084Z",
+                  "createdAt": "2023-03-27T19:55:52.084Z",
+                  "status": "ACTIVE",
+                  "number": "+14343434343",
+                  "numberType": "CELL",
+                  "type": "MAIN",
+                  "__typename": "Contact"
+                }
+              ],
+              "__typename": "User"
+            }
+          ],
+          "date": "2023-03-28T03:00:00.000Z",
+          "address": {
+            "zip": "85003",
+            "city": "Phoenix",
+            "state": "AZ",
+            "address1": "111 West Monroe Street",
+            "address2": "",
+            "coordinate": [-112.07566, 33.450033]
+          },
+          "duration": 3600,
+          "description": "",
+          "clientInPersonFee": 10,
+          "clientRONFee": 10,
+          "notaryGetInPerson": 0,
+          "notaryGetRON": 0,
+          "ratings": [],
+          "notary": null,
+          "assignments": [],
+          "files": [],
+          "scannedFiles": [],
+          "uploadedFiles": [],
+          "labelFiles": [],
+          "autoGenShippingLabel": true,
+          "transaction": {
+            "requiredScanDoc": false,
+            "id": "e42d3c7b-962b-49a5-a85a-28a8eb435347",
+            "__typename": "Transaction"
+          },
+          "shippingOptions": {
+            "serviceType": "PRIORITY_OVERNIGHT"
+          },
+          "autoAssignStatus": "NONE",
+          "signatoryTransactionType": null,
+          "__typename": "Appointment"
+        }
+      ],
+      "meta": {
+        "page": 1,
+        "take": 50,
+        "itemCount": 1,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "pageCount": 1,
+        "__typename": "PageMetaDto"
+      },
+      "__typename": "AppointmentEntityPageDto"
+    }
+  }
+}

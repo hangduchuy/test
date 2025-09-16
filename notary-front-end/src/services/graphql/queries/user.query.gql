@@ -1,0 +1,37 @@
+query getClientForTransactionDetailPage($id: String, $companyId: String) {
+  findOneUserEntity(id: $id) {
+    id
+    usersLocations {
+      location {
+        ...BaseLocationFields
+      }
+    }
+    company {
+      serviceTypes {
+        ...BaseServiceTypeFields
+        description
+        transactionTypesByClientCompany(companyId: $companyId) {
+          ...TransactionTypeByClientCompany
+        }
+      }
+    }
+  }
+}
+
+query getClientForTransactionsPage($id: String) {
+  findOneUserEntity(id: $id) {
+    id
+    role
+    companyRole
+    mainLocation {
+      id
+    }
+    usersLocations {
+      id
+      location {
+        id
+        name
+      }
+    }
+  }
+}

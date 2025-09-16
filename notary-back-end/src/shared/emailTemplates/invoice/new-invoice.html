@@ -1,0 +1,17 @@
+<div>
+  <div class="email-receiver">
+    Dear, <b>{{username}}</b>!
+  </div>
+  <div class="email-content">
+    <div class="email-content-top">You have new invoice</div>
+    <div class="email-body">
+      <p>Id: {{invoiceId}}</p>
+      <p>Total: {{total}}$</p>
+      <p>Paid: {{paid}}$</p>
+      <p>Balance: {{balance}}$</p>
+    </div>
+    <div class="email-content-bottom" style="margin-top: 30px">
+      <a class="btn-email-action" href="{{url}}">Invoice details</a>
+    </div>
+  </div>
+</div>

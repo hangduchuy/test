@@ -1,0 +1,313 @@
+/*Tables Styles*/
+.ant-table-small {
+  & .ant-table-thead > tr > th {
+    background-color: transparent;
+  }
+
+  > .ant-table-content {
+    > .ant-table-header > table,
+    > .ant-table-body > table,
+    > .ant-table-scroll > .ant-table-header > table,
+    > .ant-table-scroll > .ant-table-body > table,
+    > .ant-table-fixed-left > .ant-table-header > table,
+    > .ant-table-fixed-right > .ant-table-header > table,
+    > .ant-table-fixed-left > .ant-table-body-outer > .ant-table-body-inner > table,
+    > .ant-table-fixed-right > .ant-table-body-outer > .ant-table-body-inner > table {
+      padding: 0;
+    }
+
+    > .ant-table-body {
+      margin: 0;
+    }
+  }
+}
+
+.ant-table {
+  &-thead > tr > th,
+  &-tbody > tr > td {
+    word-break: normal;
+  }
+}
+
+.@{class-prefix}-table-responsive .ant-table {
+  min-height: 0.01%;
+  overflow-x: auto;
+}
+
+@media screen and (max-width: @screen-sm-max) {
+  .@{class-prefix}-table-responsive .ant-table {
+    width: 100%;
+    overflow-y: hidden;
+    -ms-overflow-style: -ms-autohiding-scrollbar;
+    border: @border-style-base @border-width-base @border-color;
+
+    .ant-card-bordered.@{class-prefix}-card-full & {
+      border: 0 none;
+      border-bottom: @border-style-base @border-width-base @border-color;
+    }
+
+    & .ant-table-tbody > tr:last-child > td {
+      border-bottom: 0 none;
+    }
+
+    &.ant-table-bordered {
+      & .ant-table-header > table,
+      & .ant-table-body > table,
+      & .ant-table-fixed-left table,
+      & .ant-table-fixed-right table {
+        border-top: 0 none;
+        border-left: 0 none;
+      }
+
+      & .ant-table-title {
+        border: 0 none;
+      }
+
+      & .ant-table-footer {
+        border: 0 none;
+        border-top: @border-style-base @border-width-base @border-color;
+      }
+
+      & .ant-table-thead > tr > th:last-child,
+      & .ant-table-tbody > tr > td:last-child {
+        border-right: 0 none;
+      }
+    }
+  }
+
+  .@{class-prefix}-table-responsive .ant-table-body > table > thead > tr > th,
+  .@{class-prefix}-table-responsive .ant-table-body > table > tbody > tr > th,
+  .@{class-prefix}-table-responsive .ant-table-body > table > tfoot > tr > th,
+  .@{class-prefix}-table-responsive .ant-table-body > table > thead > tr > td,
+  .@{class-prefix}-table-responsive .ant-table-body > table > tbody > tr > td,
+  .@{class-prefix}-table-responsive .ant-table-body > table > tfoot > tr > td {
+    white-space: nowrap;
+  }
+}
+
+.@{class-prefix}-table {
+  width: 100%;
+  max-width: 100%;
+  margin-bottom: 1rem;
+  background-color: transparent;
+
+  & th,
+  & td {
+    padding: 0.75rem;
+    vertical-align: top;
+    border-top: @border-style-base @border-width-base @border-color;
+  }
+
+  & thead th {
+    vertical-align: bottom;
+    border-bottom: 2px @border-style-base @border-color;
+  }
+
+  & tbody + tbody {
+    border-top: 2px @border-style-base @border-color;
+  }
+}
+
+.@{class-prefix}-table-bordered {
+  border: @border-width-base @border-style-base @border-color;
+
+  & th,
+  & td {
+    border: @border-width-base @border-style-base @border-color;
+  }
+
+  & thead th,
+  & thead td {
+    border-bottom-width: 2px;
+  }
+}
+
+.@{class-prefix}-table-no-bordered {
+  border: 0 none;
+
+  & th,
+  & td {
+    border: 0 none;
+  }
+
+  & thead th,
+  & thead td {
+    border-bottom-width: 2px;
+  }
+
+  & .ant-table {
+    border: 0 none;
+    .border-radius(0);
+  }
+
+  & .ant-table-thead > tr > th {
+    font-weight: @font-weight-light;
+    text-transform: uppercase;
+    font-size: @font-size-sm - 1px;
+  }
+
+  & .ant-table-tbody > tr > td {
+    border-bottom: 0 none;
+  }
+}
+
+.@{class-prefix}-table-thead-uppercase {
+  & thead th {
+    text-transform: uppercase;
+  }
+}
+
+.@{class-prefix}-table-padding-lg {
+  & thead th,
+  & tbody td {
+    padding: 20px 30px !important;
+
+    @media screen and (max-width: @screen-md-max) {
+      padding: 15px 20px !important;
+    }
+
+    @media screen and (max-width: @screen-sm-max) {
+      padding: 10px !important;
+    }
+  }
+
+  & .ant-table-pagination {
+    float: none;
+    text-align: center;
+    margin: 22px 0;
+
+    @media screen and (max-width: @screen-md-max) {
+      margin: 16px 0;
+    }
+  }
+}
+
+.table-gradient-wrapper {
+  @gradient-box-shadow: 0px 0px 10px rgba(0, 247, 200, 0.5);
+  @color-black: #1e2225;
+  @color-white: #ffffff;
+  @color-blue-gray: #365165;
+  @color-gray: #d5d5d5;
+  color: @color-black;
+  &.clickable tr {
+    cursor: pointer;
+  }
+  .id {
+    font-weight: bold;
+  }
+  .date {
+    font-style: italic;
+  }
+  .title {
+    color: #8b8b8b;
+    line-height: 1.5;
+    margin-bottom: 0.25em;
+  }
+  .value {
+    .text-ellipsis;
+    line-height: 1.5;
+  }
+  // Reset ant's grid css
+  .ant-row {
+    margin-left: 0;
+    margin-right: 0;
+    flex-wrap: nowrap;
+  }
+  .ant-col {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .card-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .card-title,
+  .grid-row:not(:last-child) {
+    margin-bottom: 1em;
+  }
+  .box-gradient.box-gradient-simple {
+    margin-bottom: 1em;
+
+    > div {
+      padding: 1em;
+    }
+  }
+  .mobile-table__wrapper {
+    .data__wrapper {
+      position: relative;
+    }
+    .gx-loader-view {
+      width: 100%;
+      height: 100%;
+      visibility: hidden;
+      border-radius: 5px;
+      position: absolute;
+      background-color: rgba(0, 0, 0, 0.1);
+      z-index: 1;
+
+      &.show {
+        visibility: visible;
+      }
+    }
+
+    button {
+      display: block;
+      color: @color-black;
+
+      &:focus,
+      &:active {
+        box-shadow: none;
+      }
+
+      &.active {
+        @include text-gradient();
+      }
+    }
+
+    .ant-pagination {
+      text-align: center;
+    }
+  }
+}
+
+.dark-theme {
+  .table-gradient-wrapper {
+    color: #fff;
+  }
+}
+
+.@{class-prefix}-custom-table {
+  & .odd-row {
+    background-color: @grey-2;
+    &:hover {
+      background-color: @grey-3;
+      & td {
+        background-color: transparent !important;
+      }
+    }
+    & + tr.ant-table-expanded-row td {
+      background-color: @grey-2;
+    }
+  }
+  & .even-row {
+    background-color: white;
+    &:hover {
+      background-color: @grey-3;
+      & td {
+        background-color: transparent !important;
+      }
+    }
+    & + tr.ant-table-expanded-row td {
+      background-color: white;
+    }
+  }
+}
+
+.row-animation-linear{
+  background-size: 200% 100%;
+  background-image: linear-gradient(to right, transparent 50%, rgba(3, 143, 222, .07) 50%);
+  animation: background-linear 2s cubic-bezier(0.2, 0, 0.3, 1) 1;
+  -webkit-animation:background-linear 2s cubic-bezier(0.2, 0, 0.3, 1) 1;
+  -moz-animation:  background-linear 2s cubic-bezier(0.2, 0, 0.3, 1) 1;
+}

@@ -1,0 +1,6 @@
+mutation deleteFile($id: String!) {
+  deleteFileEntity(id: $id) {
+    affected
+    message
+  }
+}

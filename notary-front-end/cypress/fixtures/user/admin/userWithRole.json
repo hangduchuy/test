@@ -1,0 +1,60 @@
+{
+    "data": {
+        "findUserEntityWithRole": {
+            "data": [
+                {
+                    "id": "aec18ba6-b830-4b88-843c-29d8b64445b9",
+                    "updatedAt": "2023-03-27T19:47:38.392Z",
+                    "createdAt": "2023-03-28T02:47:38.392Z",
+                    "status": "ACTIVE",
+                    "email": "admin@notarizeme.com",
+                    "firstName": "Admin",
+                    "lastName": "Notarizeme",
+                    "role": "ADMIN",
+                    "isVerified": true,
+                    "ableScanDoc": false,
+                    "mainLocation": null,
+                    "__typename": "User",
+                    "address1": "111 W Monroe St, Phoenix, AZ 85003, USA",
+                    "address2": "111 W Monroe St, Phoenix, AZ 85003, USA",
+                    "city": "Phoenix",
+                    "zip": "85003",
+                    "state": "AZ",
+                    "inviteUrl": "http://localhost:3000/signup?token=f82bc25e8c214cf62469aa6969aa2c797e7f6cb67ad4bf8c598955d982f66fbf",
+                    "companyRole": null
+                },
+                {
+                    "id": "aec18ba6-b830-4b88-843c-29d8b64445b1",
+                    "updatedAt": "2023-03-27T19:47:38.392Z",
+                    "createdAt": "2023-03-28T02:47:38.392Z",
+                    "status": "ACTIVE",
+                    "email": "admin@zigvy.com",
+                    "firstName": "Admin",
+                    "lastName": "Notarizeme",
+                    "role": "ADMIN",
+                    "isVerified": true,
+                    "ableScanDoc": false,
+                    "mainLocation": null,
+                    "__typename": "User",
+                    "address1": "111 W Monroe St, Phoenix, AZ 85003, USA",
+                    "address2": "111 W Monroe St, Phoenix, AZ 85003, USA",
+                    "city": "Phoenix",
+                    "zip": "85003",
+                    "state": "AZ",
+                    "inviteUrl": "http://localhost:3000/signup?token=41f8d863e0467dfd15d314f6bb3b0b552dac81a1d3193e08654ff24f13e75659",
+                    "companyRole": null
+                }
+            ],
+            "meta": {
+                "page": 1,
+                "take": 10,
+                "itemCount": 2,
+                "hasNextPage": false,
+                "hasPreviousPage": false,
+                "pageCount": 1,
+                "__typename": "PageMetaDto"
+            },
+            "__typename": "UserEntityPageDto"
+        }
+    }
+}

@@ -1,0 +1,48 @@
+{
+  "data": {
+    "findOneUserEntity": {
+      "id": "859928e4-6100-460f-be87-feb9ad0c1a91",
+      "status": "REGISTERED",
+      "email": "test123+456@gmail.com",
+      "role": "SIGNATORY",
+      "firstName": "Test",
+      "lastName": "Sign up",
+      "avatar": null,
+      "availability": [],
+      "availabilityTimezone": null,
+      "maximumDistance": null,
+      "otherEmails": [],
+      "contacts": [],
+      "documents": [],
+      "notaryServiceTypes": [],
+      "address1": null,
+      "address2": null,
+      "city": null,
+      "zip": null,
+      "state": null,
+      "paymentDetail": null,
+      "paymentAddress": null,
+      "isVerified": false,
+      "userAddress": null,
+      "docShippingAddress": null,
+      "companyRole": null,
+      "emailDisable": {
+        "all": false,
+        "invoice": false,
+        "payment": false,
+        "profile": false,
+        "assignment": false,
+        "appointment": false,
+        "transaction": false
+      },
+      "ableScanDoc": false,
+      "assignedTransactions": [],
+      "company": null,
+      "inviteUrl": "http://localhost:3000/signup?token=28379e1ac37834f33a1b97f92ab0dd043e36647da16a99c3fdc0072503324f7a",
+      "usersLocations": [],
+      "isAssignedTransaction": false,
+      "mainLocation": null,
+      "__typename": "User"
+    }
+  }
+}

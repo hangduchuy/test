@@ -1,0 +1,64 @@
+{
+    "data": {
+        "findInvoiceUserEntity": {
+            "data": [
+                {
+                    "id": "34316da8-b89f-4920-b7a1-84ea08e6646a",
+                    "updatedAt": "2023-03-31T02:58:03.191Z",
+                    "createdAt": "2023-03-31T09:57:44.684Z",
+                    "status": "ACTIVE",
+                    "email": "32b92410-3613-42fb-81ae-441075c24a15@zigvy.com",
+                    "firstName": "Notary",
+                    "lastName": "Zigvy",
+                    "role": "NOTARY",
+                    "isVerified": true,
+                    "ableScanDoc": true,
+                    "mainLocation": null,
+                    "__typename": "User",
+                    "total": 0,
+                    "paid": 0,
+                    "balance": 0,
+                    "appointmentCount": 1,
+                    "address1": "Alabama Walk Of Champions",
+                    "address2": null,
+                    "state": "AL",
+                    "city": "Tuscaloosa",
+                    "zip": "35401"
+                },
+                {
+                    "id": "13f46316-1e7c-4e32-b456-e8978026abd8",
+                    "updatedAt": "2023-03-27T19:47:38.392Z",
+                    "createdAt": "2023-03-28T02:47:38.392Z",
+                    "status": "ACTIVE",
+                    "email": "notary@zigvy.com",
+                    "firstName": "DEFAULT",
+                    "lastName": "NOTARY",
+                    "role": "NOTARY",
+                    "isVerified": true,
+                    "ableScanDoc": true,
+                    "mainLocation": null,
+                    "__typename": "User",
+                    "total": 10,
+                    "paid": 0,
+                    "balance": 10,
+                    "appointmentCount": 2,
+                    "address1": "111 W Monroe St, Phoenix, AZ 85003, USA",
+                    "address2": "111 W Monroe St, Phoenix, AZ 85003, USA",
+                    "state": "AZ",
+                    "city": "Phoenix",
+                    "zip": "85003"
+                }
+            ],
+            "meta": {
+                "page": 1,
+                "take": 10,
+                "itemCount": 2,
+                "hasNextPage": false,
+                "hasPreviousPage": false,
+                "pageCount": 1,
+                "__typename": "PageMetaDto"
+            },
+            "__typename": "UserEntityPageDto"
+        }
+    }
+}

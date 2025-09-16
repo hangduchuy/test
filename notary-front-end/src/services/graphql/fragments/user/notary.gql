@@ -1,0 +1,11 @@
+fragment Payment on User {
+  paymentDetail
+  paymentAddress
+}
+
+fragment BaseNotaryFields on User {
+  ...BaseUserFields
+  maximumDistance
+  isVerified
+  ableScanDoc
+}

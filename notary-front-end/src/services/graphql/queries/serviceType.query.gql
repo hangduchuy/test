@@ -1,0 +1,19 @@
+query getFormServiceTypes($companyId: String) {
+  findServiceTypeByClientCompany(companyId: $companyId) {
+    data {
+      id
+      name
+      transactionTypesByClientCompany(companyId: $companyId) {
+        id
+        name
+        defaultPrice {
+          notaryGetInPerson
+          notaryFeePercentage
+          notaryGetRON
+          clientInPersonFee
+          clientRONFee
+        }
+      }
+    }
+  }
+}

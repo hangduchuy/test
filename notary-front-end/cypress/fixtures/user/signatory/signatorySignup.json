@@ -1,0 +1,41 @@
+{
+  "user": {
+    "id": "859928e4-6100-460f-be87-feb9ad0c1a91",
+    "createdAt": "2023-04-14T10:13:05.290Z",
+    "updatedAt": "2023-04-14T03:13:05.290Z",
+    "status": "REGISTERED",
+    "email": "test123+456@gmail.com",
+    "role": "SIGNATORY",
+    "firstName": "Test",
+    "lastName": "Sign up",
+    "companyRole": null,
+    "address1": null,
+    "address2": null,
+    "city": null,
+    "zip": null,
+    "state": null,
+    "paymentAddress": null,
+    "paymentDetail": null,
+    "shippingAddress": null,
+    "availabilityTimezone": null,
+    "isVerified": false,
+    "userAddress": null,
+    "docShippingAddress": null,
+    "maximumDistance": null,
+    "backupStatus": null,
+    "emailDisable": {
+      "all": false,
+      "invoice": false,
+      "payment": false,
+      "profile": false,
+      "assignment": false,
+      "appointment": false,
+      "transaction": false
+    },
+    "ableScanDoc": false
+  },
+  "token": {
+    "expiresIn": 3600,
+    "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg1OTkyOGU0LTYxMDAtNDYwZi1iZTg3LWZlYjlhZDBjMWE5MSIsInR5cGUiOiJBQ0NFU1NfVE9LRU4iLCJpYXQiOjE2ODE0NjcxODUsImV4cCI6MTY4MTQ3MDc4NX0._oYFjaCtxkWx3O4HPMR-1roL2Kmm7W6HxMILln3uG3k"
+  }
+}

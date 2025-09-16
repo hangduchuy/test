@@ -1,0 +1,102 @@
+{
+  "data": {
+    "updateAppointmentEntity": {
+      "id": "be80c566-7e53-44a4-891e-c67b99ad69c1",
+      "updatedAt": "2023-04-14T04:16:26.743Z",
+      "createdAt": "2023-04-05T18:33:08.645Z",
+      "status": "OPEN",
+      "brokerFeeInPerson": 200,
+      "brokerFeeRON": 100,
+      "notaryFeeInPerson": 100,
+      "notaryFeeRON": 200,
+      "oldNotaryFee": 0,
+      "documentStatus": "NONE",
+      "type": "IN_PERSON",
+      "signatoryIds": [
+        "44d2150d-5ed1-4aef-8aa8-8856d2d128da",
+        "cccc2b32-1ea7-4fde-a214-21f9876d2172",
+        "9c11a5df-1e76-43cf-8d38-a4951c951e45"
+      ],
+      "assignedSignatories": [
+        {
+          "id": "44d2150d-5ed1-4aef-8aa8-8856d2d128da",
+          "email": "test+4@mail.com",
+          "firstName": "New Signatory",
+          "lastName": "Test",
+          "contacts": [
+            {
+              "id": "1a943aab-8b30-4082-929e-85c6dd68b6f6",
+              "updatedAt": "2023-04-05T02:50:00.551Z",
+              "createdAt": "2023-04-05T02:50:00.551Z",
+              "status": "ACTIVE",
+              "number": "+13324234324",
+              "numberType": "CELL",
+              "type": "MAIN",
+              "__typename": "Contact"
+            }
+          ],
+          "__typename": "User"
+        },
+        {
+          "id": "cccc2b32-1ea7-4fde-a214-21f9876d2172",
+          "email": "test+2@mail.com",
+          "firstName": "New Signatory",
+          "lastName": "Test",
+          "contacts": [],
+          "__typename": "User"
+        },
+        {
+          "id": "9c11a5df-1e76-43cf-8d38-a4951c951e45",
+          "email": "Signatory1@gmail.com",
+          "firstName": "Signatory",
+          "lastName": "Real",
+          "contacts": [
+            {
+              "id": "a1b80e33-82c7-448f-aef0-508b115dbb9e",
+              "updatedAt": "2023-04-04T02:04:09.125Z",
+              "createdAt": "2023-04-04T02:04:09.125Z",
+              "status": "ACTIVE",
+              "number": "+84338758004",
+              "numberType": "PHONE",
+              "type": "Main",
+              "__typename": "Contact"
+            }
+          ],
+          "__typename": "User"
+        }
+      ],
+      "date": "2023-04-12T20:09:00.000Z",
+      "address": {
+        "zip": "11237",
+        "city": "New York City",
+        "state": "NY",
+        "address1": "234 Starr Warehouse, 234 Starr St",
+        "address2": "123",
+        "coordinate": [-73.92234, 40.705551]
+      },
+      "duration": 3600,
+      "description": "",
+      "clientInPersonFee": 300,
+      "clientRONFee": 300,
+      "notaryGetInPerson": 0,
+      "notaryGetRON": 0,
+      "ratings": [],
+      "notary": null,
+      "assignments": [],
+      "files": [],
+      "scannedFiles": [],
+      "uploadedFiles": [],
+      "labelFiles": [],
+      "autoGenShippingLabel": true,
+      "transaction": {
+        "requiredScanDoc": false,
+        "id": "82090a9e-f3f7-4dc9-be88-22974a3b5232",
+        "__typename": "Transaction"
+      },
+      "shippingOptions": { "serviceType": "PRIORITY_OVERNIGHT" },
+      "autoAssignStatus": "RUNNING",
+      "signatoryTransactionType": null,
+      "__typename": "Appointment"
+    }
+  }
+}

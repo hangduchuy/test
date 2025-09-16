@@ -1,0 +1,93 @@
+.notary-appointment-modal {
+  width: 800px !important;
+  max-width: 100%;
+  .notary-appointment-contents {
+    .appointment-container {
+      padding: 15px 0;
+      margin: 0 15px;
+    }
+    .appointment-detail-container {
+      display: flex;
+      justify-content: space-between;
+      @media screen and (max-width: @screen-xs-max) {
+        flex-direction: column;
+      }
+      .appointment-info-section {
+        margin-right: 50px;
+        > div {
+          margin-bottom: 20px;
+        }
+        .appointment-description {
+          font-size: 18px;
+          font-weight: 500;
+        }
+        .appointment-day {
+          color: #2A7DDA;
+          font-weight: 500;
+          font-size: 16px;
+        }
+        .appointment-time {
+          color: #2A7DDA;
+        }
+        .appointment-address {
+          &-street {
+            color: #aaaaaa;
+          }
+          &-city-state {
+            color: #aaaaaa;
+          }
+        }
+        .appointment-distance {
+          display: flex;
+          .distance {
+            color: #aaaaaa;
+            margin-left: 5px;
+          }
+        }
+        .appointment-payout {
+          display: flex;
+          .price {
+            color: #aaaaaa;
+            margin-left: 5px;
+          }
+        }
+      }
+      .appointment-map-section {
+        width: 50%;
+        flex: 1;
+        min-width: 280px;
+        max-width: 100%;
+      }
+    }
+    .appointment-same-day-container {
+      border-top: 1px solid #e8e8e8;
+      .appointment-schedule-title {
+        font-size: 18px;
+        margin-bottom: 10px;
+      }
+      .appointment-row {
+        display: flex;
+        > * {
+          padding: 7px;
+          font-weight: 500;
+        }
+        .appointment-time {
+          min-width: 110px;
+        }
+        .appointment-distance {
+          flex: 1;
+          text-align: right;
+          min-width: 100px;
+        }
+      }
+    }
+  }
+  .appointment-button-container {
+    button {
+      font-size: 20px;
+      @media screen and (max-width: @screen-xs-max) {
+        font-size: 14px;
+      }
+    }
+  }
+}

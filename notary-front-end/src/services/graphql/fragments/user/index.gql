@@ -1,0 +1,19 @@
+fragment FullName on User {
+  firstName
+  lastName
+}
+
+fragment Address on User {
+  address1
+  address2
+  city
+  zip
+  state
+}
+
+fragment BaseUserFields on User {
+  id
+  email
+  createdAt
+  ...FullName
+}

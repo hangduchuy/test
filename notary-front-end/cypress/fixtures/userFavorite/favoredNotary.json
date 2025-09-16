@@ -1,0 +1,29 @@
+{
+  "data": {
+    "findFavoriteUsers": [
+      {
+        "id": "2a3fe28a-9a04-48a9-9dc7-dc8c87b54957",
+        "updatedAt": "2023-03-29T01:30:27.224Z",
+        "createdAt": "2023-03-29T08:30:27.224Z",
+        "status": "ACTIVE",
+        "favoredUser": {
+          "id": "13f46316-1e7c-4e32-b456-e8978026abd8",
+          "firstName": "Test",
+          "lastName": "3",
+          "email": "notary@zigvy.com",
+          "role": "NOTARY",
+          "company": null,
+          "otherEmails": [],
+          "contacts": [],
+          "avatar": null,
+          "city": "Phoenix",
+          "state": "AZ",
+          "__typename": "User",
+          "documents": [],
+          "rating": 0
+        },
+        "__typename": "UserFavorite"
+      }
+    ]
+  }
+}

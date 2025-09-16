@@ -1,0 +1,317 @@
+.accounting-page-container {
+  width: 100%;
+  height: 100%;
+  .header-section {
+  }
+  .search-filter-container {
+    margin: 15px -15px 0;
+    padding: 15px 15px 0;
+    border-top: 1px solid @gray-color;
+  }
+  .summary-box-container {
+    display: flex;
+    flex-wrap: nowrap;
+    .summary-box {
+      cursor: pointer;
+      display: flex;
+      flex-flow: row nowrap;
+      justify-content: center;
+      align-items: center;
+      height: 100px;
+      width: 230px;
+      max-width: 100%;
+      padding: 15px;
+      .summary-box-main-content {
+        display: flex;
+        flex-flow: column nowrap;
+      }
+      .mark {
+        font-size: 35px;
+        font-weight: 400;
+        width: auto;
+        margin-right: 10px;
+      }
+      &:hover {
+        background-color: lighten(@gray-color, 10%);
+      }
+      &.active {
+        background-color: #e6faff;
+      }
+
+      & > * {
+        width: 100%;
+      }
+      .title {
+        font-weight: 400;
+        font-size: 16px;
+        color: @text-color;
+      }
+      .main-data {
+        // color: @primary-color;
+        font-size: 30px;
+        font-weight: 500;
+        line-height: 1;
+      }
+    }
+
+    @media screen and (max-width: @sm) {
+      flex-direction: column;
+      > * {
+        width: 100% !important;
+      }
+      > *:not(:first-child) {
+        border-top: none;
+      }
+    }
+  }
+
+  .accounting-table {
+    .ant-table-thead th:first-child {
+      padding-left: 55px;
+    }
+    .ant-pagination {
+      margin: 16px 10px;
+    }
+    .responsive-table-left-col {
+      padding: 0 16px;
+    }
+  }
+}
+
+.accounting-detail-container {
+  width: 100%;
+  height: 100%;
+  .responsive-table-left-col {
+    padding: 0 16px;
+  }
+  .summary-box-container {
+    margin: 0;
+    width: 100%;
+    .summary-box-item {
+      border: 1px solid @light-gray-color;
+      text-align: center;
+      padding: 8px;
+      &:not(:last-child) {
+        border-right: none;
+      }
+      .main-data {
+        font-size: 28px;
+        color: @primary-color;
+        font-weight: 500;
+      }
+    }
+  }
+  .header-section {
+    .user-info-container {
+      display: flex;
+      align-items: center;
+      margin-right: 20px;
+      order: 0;
+      @media screen and (max-width: @sm) {
+        margin-right: 0;
+        margin-bottom: 10px;
+      }
+    }
+    .user-info {
+      width: 350px;
+      overflow: hidden;
+      /* word-break: break-all; */
+      text-overflow: ellipsis;
+      flex-wrap: wrap;
+      height: 100%;
+      @media screen and (min-width: 1500px) {
+        width: 550px;
+      }
+      @media screen and (max-width: @xl) {
+        width: 240px;
+      }
+      @media screen and (max-width: @md) {
+        width: 100%;
+      }
+    }
+    &.user-summary {
+      align-items: center;
+      @media screen and (max-width: @sm) {
+        flex-wrap: wrap;
+        padding: 10px;
+      }
+    }
+    .invoice-summary {
+      display: flex;
+      order: 1;
+      @media screen and (max-width: @sm) {
+        // order: 2;
+        min-width: 100%;
+        margin-bottom: 10px;
+      }
+      flex-direction: column;
+      flex-wrap: nowrap;
+      flex: 1 1 auto;
+      .invoice-title {
+        color: @text-color;
+        font-size: 14px;
+      }
+      .invoice-data {
+        color: @primary-color;
+        font-size: 25px;
+        font-weight: 500;
+      }
+      .invoice-balance {
+        color: @pending-color;
+      }
+    }
+    .invoice-generator {
+      order: 2;
+      @media screen and (max-width: @sm) {
+        // order: 1;
+        min-width: 100%;
+      }
+    }
+  }
+  .ant-pagination {
+    margin-right: 16px;
+  }
+}
+
+.invoice-detail-container {
+  .invoice-header {
+    padding: 16px;
+    padding-right: 35px;
+    .customer-tag {
+      color: '#8C8C8C';
+    }
+    .customer-name {
+      font-size: 18;
+      color: #2a3037;
+    }
+    .customer-address {
+      color: #2a3037;
+    }
+    .invoice-info {
+      display: flex;
+      flex-flow: column wrap;
+      justify-content: flex-end;
+      @media screen and (max-width: @sm) {
+        justify-content: flex-start;
+        margin-top: 10px;
+      }
+    }
+    .invoice-total {
+      display: flex;
+      color: @text-color;
+      justify-content: flex-end;
+      flex-wrap: wrap;
+      align-items: center;
+      font-weight: 500;
+      @media screen and (max-width: @sm) {
+        justify-content: flex-start;
+        margin-top: 10px;
+      }
+      .invoice-total-number {
+        color: @primary-color;
+        margin-left: 20px;
+        font-size: 25px;
+      }
+    }
+  }
+  .responsive-table-left-col {
+    padding: 0 16px;
+  }
+  .invoice-detail-table {
+    // .responsive-table-left-col {
+    //   padding: 0 16px;
+    // }
+  }
+  .invoice-conclusion {
+    padding-right: 35px;
+    padding-top: 15px;
+    color: @text-color;
+    & > * {
+      margin-bottom: 16px;
+    }
+    .invoice-price-number {
+      margin-left: 20px;
+      font-size: 18px;
+    }
+    .conclusion-price-container {
+      min-width: 110px;
+      display: flex;
+      justify-content: space-between;
+    }
+  }
+  .payment-detail-table {
+    .payment-detail-title {
+      font-size: 20px;
+      color: @text-color;
+      padding: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      &-side {
+        @media screen and (min-width: @md) {
+          flex: 1;
+        }
+        form {
+          display: flex;
+          flex-direction: row;
+          flex-wrap: wrap;
+        }
+      }
+    }
+    .payment-form {
+      display: flex;
+      flex-wrap: wrap;
+      margin-left: -16px;
+      font-size: 14px;
+      & > * {
+      }
+    }
+    .payment-action-buttons-container {
+      display: flex;
+      width: 100%;
+      justify-content: flex-end;
+      align-items: center;
+      @media screen and (max-width: @screen-xs-max) {
+        justify-content: center;
+      }
+    }
+    .editable-input {
+      margin-bottom: 30px;
+      margin-top: 30px;
+      .input-error {
+        position: absolute;
+        bottom: 5px;
+        margin-bottom: 0 !important;
+        min-height: 30px;
+      }
+    }
+  }
+}
+
+.dark-theme {
+  .invoice-title,
+  .summarybox .title,
+  .invoice-conclusion,
+  .payment-detail-title,
+  .invoice-detail-container,
+  .invoice-total {
+    color: @white-color !important;
+  }
+  .invoice-header {
+    .customer-address,
+    .customer-name,
+    .customer-tag {
+      color: @white-color !important;
+    }
+  }
+  .accounting-page-container .summary-box-container .summary-box {
+    &:hover {
+      background-color: @dark-hover-bg-color;
+    }
+    &.active {
+      background-color: lighten(@header-text-color, 5%);
+    }
+    .title {
+      color: @hor-nav-text-color !important;
+    }
+  }
+}

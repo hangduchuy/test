@@ -1,0 +1,13 @@
+{
+    "data": {
+        "getSummaryPrice": {
+            "totalClientFee": 20,
+            "totalClientPaid": 0,
+            "totalNotaryGet": 10,
+            "totalNotaryPaid": 0,
+            "totalClientBalance": 20,
+            "totalNotaryBalance": 10,
+            "__typename": "SummaryPrice"
+        }
+    }
+}

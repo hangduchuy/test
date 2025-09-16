@@ -1,0 +1,20 @@
+{
+    "data": {
+        "createServiceTypeEntity": {
+            "id": "c00aadce-7e4b-4030-a41b-5511fecc7efb",
+            "updatedAt": "2023-04-07T00:26:57.632Z",
+            "createdAt": "2023-04-07T00:26:57.632Z",
+            "status": "ACTIVE",
+            "name": "Mortgage",
+            "description": "this is nice",
+            "defaultPrice": {
+                "clientInPersonFee": 10,
+                "clientRONFee": 25,
+                "notaryFeePercentage": 5,
+                "__typename": "PriceSetting"
+            },
+            "transactionTypes": [],
+            "__typename": "ServiceType"
+        }
+    }
+}

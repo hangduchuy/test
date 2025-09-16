@@ -1,0 +1,24 @@
+mutation CreateAppointment($input: CreateAppointmentInput!) {
+  createAppointment(input: $input) {
+    id
+  }
+}
+
+# Deprecated, use UpdateAppointment instead
+mutation updateTransactionAppointment($updatedDoc: AppointmentInput!, $filter: AppointmentInput!) {
+  updateAppointmentEntity(updatedDoc: $updatedDoc, filter: $filter) {
+    ...AppointmentCollapse
+  }
+}
+
+mutation UpdateAppointment($input: UpdateAppointmentInput!) {
+  updateAppointment(input: $input) {
+    ...AppointmentCollapse
+  }
+}
+
+mutation deleteAppointment($id: String!) {
+  deleteAppointmentEntity(id: $id) {
+    message
+  }
+}

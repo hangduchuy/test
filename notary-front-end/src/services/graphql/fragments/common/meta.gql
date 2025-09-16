@@ -1,0 +1,16 @@
+fragment Pagination on PageMetaDto {
+  hasPreviousPage
+  hasNextPage
+}
+
+fragment Count on PageMetaDto {
+  itemCount
+  pageCount
+}
+
+fragment Meta on PageMetaDto {
+  page
+  take
+  ...Pagination
+  ...Count
+}

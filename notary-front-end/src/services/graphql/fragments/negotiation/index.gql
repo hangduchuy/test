@@ -1,0 +1,7 @@
+fragment BaseNegotiationFields on Negotiation {
+  id
+  createdAt
+  status
+  desiredPrice
+  message
+}

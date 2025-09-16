@@ -1,0 +1,435 @@
+@common-appointment-border-color: #aaaaaa;
+@common-border-style: 1px solid @common-appointment-border-color;
+@day-date-width: 90px;
+.notary-appointments-wrapper {
+  width: 100%;
+  overflow: auto;
+  padding: 15px;
+  .appointments-section {
+    &:first-of-type {
+      margin-bottom: 15px;
+    }
+    &-title {
+      margin-bottom: 8px;
+    }
+    .appointment-card {
+      cursor: pointer;
+      overflow: hidden;
+      display: flex;
+    }
+    &-title {
+      font-size: 20px;
+      color: @grey-7;
+    }
+    .contact-label-button {
+      margin-top: 3px;
+      display: flex;
+      flex-direction: row;
+      button {
+        height: auto;
+      }
+      span {
+        line-height: 1;
+      }
+    }
+    .common-appointment {
+      border: @common-border-style;
+      &:not(:first-child) {
+        border-top: none;
+      }
+      .year {
+        color: #038fdd;
+        text-align: center;
+        padding: 10px;
+        font-size: 25px;
+        line-height: 1;
+        font-weight: 500;
+        padding-left: @day-date-width;
+      }
+      .common-appointments-by-day-container {
+        &:not(:last-child) {
+          // border-bottom: @common-border-style;
+        }
+        &:first-child {
+          // border-top: @common-border-style;
+        }
+      }
+      .day-date {
+        color: #038fdd;
+        // border-bottom: @common-border-style;
+      }
+    }
+    &.overdue .time {
+      .year {
+        background-color: @common-appointment-border-color;
+        color: white;
+      }
+      .day-date {
+        background-color: #dddddd;
+        color: #2a3037;
+        border-bottom: none;
+      }
+    }
+  }
+  // DESKTOP VER
+  &.desktop {
+    .mobile-only {
+      display: none;
+    }
+    .appointment-info-action-buttons {
+      // min-width: 200px;
+      // width: 200px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+    }
+    .today-appointment {
+      border: @common-border-style;
+      border-bottom: none;
+      height: 160px;
+      // &:nth-child(odd) {
+      //   border: @common-border-style;
+      //   border-bottom: none;
+      // }
+      &:last-of-type {
+        border-bottom: @common-border-style;
+      }
+      .time {
+        // style based on the index of the text of time section
+        line-height: 1.1;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-width: 130px;
+        width: 130px;
+        font-size: 16px;
+        font-weight: 500;
+        border-right: @common-border-style;
+        color: darken(@secondary-color, 10%);
+        > *:not(:first-child) {
+          padding-top: 5px;
+        }
+        .highlight {
+          font-size: 40px;
+          font-weight: 600;
+          .sup {
+            display: inline-block;
+            padding-left: 4px;
+            transform: translateY(-8px);
+            font-size: 20px;
+          }
+        }
+        .past-status {
+          width: 100%;
+          height: 100%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          color: white;
+          background-color: #fb1153;
+          font-size: 23px;
+          font-weight: 500;
+        }
+        .now-status {
+          width: 100%;
+          height: 100%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          color: white;
+          background-color: #038fdd;
+          font-size: 23px;
+          font-weight: 500;
+        }
+      }
+      .appointment-info {
+        padding: 15px;
+        flex: 1;
+        &-description {
+          font-size: 18px;
+          font-weight: 500;
+        }
+        &-notary {
+          font-size: 16px;
+          font-weight: 500;
+          margin-right: 8px;
+        }
+        & > * {
+          margin-bottom: 5px;
+        }
+        &-action-buttons {
+          padding: 15px;
+          min-width: 200px;
+          width: 200px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+        }
+      }
+      .appointment-map {
+        min-width: 150px;
+        display: flex;
+      }
+    }
+    // common appointment
+    .common-appointment {
+      // border: @common-border-style;
+      &:not(:first-of-type) {
+        // border-top: none;
+      }
+      &.time {
+        display: flex;
+        // height: 100px;
+        // min-width: 130px;
+        // width: 130px;
+        // border: 1px solid  @grey-6;
+        // border-right: none;
+        flex-direction: column;
+        &.bordered {
+          border-bottom: @common-border-style;
+        }
+        .year {
+          border-bottom: @common-border-style;
+        }
+        .common-appointments-by-day-container {
+          display: flex;
+          &:not(:last-child) {
+            // border-top: none;
+            border-bottom: @common-border-style;
+          }
+        }
+        .day-date {
+          flex: 1;
+          min-width: @day-date-width;
+          max-width: @day-date-width;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          border-right: @common-border-style;
+        }
+        .day {
+          font-weight: 500;
+        }
+        .date {
+          font-size: 32px;
+          font-weight: 700;
+          sup {
+            font-size: 20px;
+          }
+        }
+      }
+      &-by-day-list {
+        width: 100%;
+      }
+      &-by-day-single {
+        height: 120px;
+        // border: 1px solid  @grey-6;
+        &:not(:last-child) {
+          border-bottom: @common-border-style;
+        }
+      }
+      &-info {
+        cursor: pointer;
+        width: 100%;
+        padding: 15px;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+
+        .description {
+          font-size: 16px;
+        }
+
+        &-action-buttons {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        }
+
+        &-extra,
+        &-main {
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+        }
+
+        &-main {
+          justify-self: start;
+        }
+
+        &-extra {
+          justify-self: center;
+        }
+
+        .notary-client-rating {
+          justify-self: center;
+          align-self: center;
+        }
+
+        & .appointment-info-action-buttons {
+          justify-self: end;
+        }
+      }
+      .appointment-info {
+        padding: 15px;
+      }
+      .appointment-map {
+        flex: 1;
+        min-width: 150px;
+        display: flex;
+        justify-content: flex-end;
+      }
+    }
+  }
+  // MOBILE VER
+  &.mobile {
+    .desktop-only {
+      display: none;
+    }
+    .appointment-info-action-buttons {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 0;
+    }
+    .today-appointment {
+      display: flex;
+      flex-direction: column;
+      border: @common-border-style;
+      &:not(:first-child) {
+        border-top: none;
+      }
+      .time {
+        border-bottom: @common-border-style;
+        height: 45px;
+        order: 1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 16px;
+        font-weight: 500;
+        & :nth-child(2) {
+          font-size: 30px;
+          font-weight: 500;
+        }
+        & :nth-child(4) {
+          &::before {
+            content: '-';
+            margin-right: 8px;
+          }
+        }
+        > * {
+          margin-right: 8px;
+        }
+      }
+      .appointment-info {
+        order: 3;
+        padding: 15px;
+        > * {
+          margin-bottom: 8px;
+        }
+        &-description {
+          font-size: 18px;
+          font-weight: 500;
+        }
+      }
+      .appointment-info-action-buttons {
+        order: 4;
+      }
+
+      .appointment-map {
+        order: 2;
+      }
+    }
+    .common-appointments-container {
+      // border-bottom: @common-border-style;
+      // border: @common-border-style;
+    }
+    .common-appointment {
+      display: flex;
+      flex-direction: column;
+      // border: @common-border-style;
+      &.time {
+        .year {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          padding: 10px;
+          // background-color: @common-appointment-border-color;
+          font-size: 25px;
+          line-height: 1;
+          font-weight: 500;
+        }
+        .day-date {
+          flex: 1;
+          padding: 0 30px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          justify-content: space-between;
+          border-top: @common-border-style;
+          border-bottom: @common-border-style;
+          // background-color: #DDDDDD;
+        }
+        .day {
+          font-weight: 500;
+        }
+        .date {
+          font-size: 32px;
+          font-weight: 700;
+          sup {
+            font-size: 20px;
+          }
+        }
+      }
+      &-by-day-list {
+        width: 100%;
+      }
+      &-by-day-single {
+        padding: 15px;
+        // border: 1px solid  @grey-6;
+        // border-left: @common-border-style;
+        // border-right: @common-border-style;
+        &:not(:first-child) {
+          border-top: @common-border-style;
+        }
+        .common-appointment-info {
+          width: 100%;
+          &-main {
+            > * {
+              margin-bottom: 8px;
+            }
+          }
+          &-extra {
+            > * {
+              margin-bottom: 8px;
+            }
+          }
+          &-action-buttons {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+          }
+        }
+      }
+    }
+  }
+}
+
+.dark-theme {
+  .year {
+    background-color: darken(@dark-theme-primary-color, 5%) !important;
+    color: white !important;
+  }
+  .day-date {
+    background-color: darken(@dark-theme-active-tab-background, 8%) !important;
+    color: white !important;
+  }
+  .today-appointment {
+    .time {
+      background-color: darken(@dark-theme-primary-color, 5%) !important;
+      color: white !important;
+    }
+  }
+}

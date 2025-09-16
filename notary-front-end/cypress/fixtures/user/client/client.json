@@ -1,0 +1,44 @@
+
+{
+    "user": {
+        "id": "6cfbe060-82d7-411e-9403-1be09d3dafbc",
+        "createdAt": "2023-03-28T02:54:23.655Z",
+        "updatedAt": "2023-03-27T19:55:09.058Z",
+        "status": "ACTIVE",
+        "email": "client@zigvy.com",
+        "role": "CLIENT",
+        "firstName": "DEFAULT",
+        "lastName": "CLIENT",
+        "company": "dea15e7f-8710-489e-b7e9-bf9d94deb67a",
+        "companyRole": "ADMIN",
+        "address1": "Ngoc Anh Restaurant, 6795 Wilson Blvd",
+        "address2": "",
+        "city": "Falls Church",
+        "zip": "22044",
+        "state": "VA",
+        "paymentAddress": null,
+        "paymentDetail": null,
+        "shippingAddress": null,
+        "availabilityTimezone": null,
+        "isVerified": false,
+        "userAddress": null,
+        "docShippingAddress": null,
+        "maximumDistance": null,
+        "backupStatus": null,
+        "emailDisable": {
+            "all": false,
+            "invoice": false,
+            "payment": false,
+            "profile": false,
+            "assignment": false,
+            "appointment": false,
+            "transaction": false
+        },
+        "mainLocation": "25ca7f7b-9698-4add-9f30-915e8277aa6b",
+        "ableScanDoc": false
+    },
+    "token": {
+        "expiresIn": 3600,
+        "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZjZmJlMDYwLTgyZDctNDExZS05NDAzLTFiZTA5ZDNkYWZiYyIsInR5cGUiOiJBQ0NFU1NfVE9LRU4iLCJpYXQiOjE2ODA1MTc1MTIsImV4cCI6MTY4MDUyMTExMn0.duasFY6IgqrkQDW8360PjJyuDEVr6TBrxaMhUpEF-Zg"
+    }
+}

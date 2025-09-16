@@ -1,0 +1,9 @@
+{
+  "data": {
+    "findUserEntity": { "meta": { "itemCount": 3, "__typename": "PageMetaDto" }, "__typename": "UserEntityPageDto" },
+    "findTransactionEntity": {
+      "meta": { "itemCount": 3, "__typename": "PageMetaDto" },
+      "__typename": "TransactionEntityPageDto"
+    }
+  }
+}

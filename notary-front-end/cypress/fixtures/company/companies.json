@@ -1,0 +1,61 @@
+{
+    "data": {
+        "findInvoiceCompanyEntity": {
+            "data": [
+                {
+                    "id": "9da1d2a8-f9a6-48f5-823f-fcb8865cf877",
+                    "name": "Test company 2",
+                    "total": 0,
+                    "paid": 0,
+                    "appointmentCount": 0,
+                    "balance": 0,
+                    "avatar": null,
+                    "address": {
+                        "zip": "35401",
+                        "city": "Tuscaloosa",
+                        "state": "AL",
+                        "address1": "University of Alabama, 739 University Blvd E"
+                    },
+                    "__typename": "Company"
+                },
+                {
+                    "id": "760c1951-81d0-46a8-b682-690591da1abd",
+                    "name": "Test company 1",
+                    "total": 0,
+                    "paid": 0,
+                    "appointmentCount": 1,
+                    "balance": 0,
+                    "avatar": null,
+                    "address": {
+                        "zip": "35401",
+                        "city": "Tuscaloosa",
+                        "state": "AL",
+                        "address1": "University of Alabama, 739 University Blvd E"
+                    },
+                    "__typename": "Company"
+                },
+                {
+                    "id": "dea15e7f-8710-489e-b7e9-bf9d94deb67a",
+                    "name": "Zigvy",
+                    "total": 20,
+                    "paid": 0,
+                    "appointmentCount": 2,
+                    "balance": 20,
+                    "avatar": null,
+                    "address": {},
+                    "__typename": "Company"
+                }
+            ],
+            "meta": {
+                "page": 1,
+                "take": 10,
+                "itemCount": 3,
+                "hasNextPage": false,
+                "hasPreviousPage": false,
+                "pageCount": 1,
+                "__typename": "PageMetaDto"
+            },
+            "__typename": "CompanyEntityPageDto"
+        }
+    }
+}

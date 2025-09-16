@@ -1,0 +1,43 @@
+{
+    "user": {
+        "id": "aec18ba6-b830-4b88-843c-29d8b64445b1",
+        "createdAt": "2023-03-28T02:47:38.392Z",
+        "updatedAt": "2023-03-27T19:47:38.392Z",
+        "status": "ACTIVE",
+        "email": "admin@zigvy.com",
+        "role": "ADMIN",
+        "firstName": "Admin",
+        "lastName": "Notarizeme",
+        "company": null,
+        "companyRole": null,
+        "address1": "111 W Monroe St, Phoenix, AZ 85003, USA",
+        "address2": "111 W Monroe St, Phoenix, AZ 85003, USA",
+        "city": "Phoenix",
+        "zip": "85003",
+        "state": "AZ",
+        "paymentAddress": null,
+        "paymentDetail": null,
+        "shippingAddress": null,
+        "availabilityTimezone": "America/Phoenix",
+        "isVerified": true,
+        "userAddress": null,
+        "docShippingAddress": null,
+        "maximumDistance": null,
+        "backupStatus": null,
+        "emailDisable": {
+            "all": false,
+            "invoice": false,
+            "payment": false,
+            "profile": false,
+            "assignment": false,
+            "appointment": false,
+            "transaction": false
+        },
+        "mainLocation": null,
+        "ableScanDoc": false
+    },
+    "token": {
+        "expiresIn": 3600,
+        "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFlYzE4YmE2LWI4MzAtNGI4OC04NDNjLTI5ZDhiNjQ0NDViMSIsInR5cGUiOiJBQ0NFU1NfVE9LRU4iLCJpYXQiOjE2ODA1MTc0MzEsImV4cCI6MTY4MDUyMTAzMX0.utgTVdUyzKBvsM4FsRvP_Q9oAORRIqpP2csxwM3JX7I"
+    }
+}

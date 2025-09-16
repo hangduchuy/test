@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="theme-color" content="#000000" />
+
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="stylesheet" href="/loader.css" />
+    <link
+      rel="stylesheet"
+      href="https://api.mapbox.com/mapbox-gl-js/plugins/mapbox-gl-geocoder/v4.7.0/mapbox-gl-geocoder.css"
+      type="text/css"
+    />
+    <!-- <link rel="stylesheet" href="/css/react-phone-number-input/style.css" /> -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/pdfjs-dist@2.6.347/build/pdf.min.js"
+      integrity="sha256-LcN79UmfecVJ8WEjAgndjZ29b+d2nf4t+FJd6pKrlG0="
+      crossorigin="anonymous"
+    ></script>
+
+    <script type="text/javascript">
+      if (window.location.hostname === 'app.notarizeme.com') {
+        // only run on prod
+        (function () {
+          window.__insp = window.__insp || [];
+          __insp.push(['wid', 1167932043]);
+          var ldinsp = function () {
+            if (typeof window.__inspld != 'undefined') return;
+            window.__inspld = 1;
+            var insp = document.createElement('script');
+            insp.type = 'text/javascript';
+            insp.async = true;
+            insp.id = 'inspsync';
+            insp.src =
+              ('https:' == document.location.protocol ? 'https' : 'http') +
+              '://cdn.inspectlet.com/inspectlet.js?wid=1167932043&r=' +
+              Math.floor(new Date().getTime() / 3600000);
+            var x = document.getElementsByTagName('script')[0];
+            x.parentNode.insertBefore(insp, x);
+          };
+          setTimeout(ldinsp, 0);
+        })();
+      }
+    </script>
+    <!-- End Inspectlet Asynchronous Code -->
+
+    <title>Notary - Notarize without worry</title>
+  </head>
+
+  <body>
+    <noscript> You need to enable JavaScript to run this app. </noscript>
+    <div id="root">
+      <div class="loader loading">
+        <img height="70px" style="height: 70px" width="100%" src="/loader.svg" alt="loader" />
+      </div>
+    </div>
+    <script type="module" src="./src/index.tsx"></script>
+  </body>
+</html>

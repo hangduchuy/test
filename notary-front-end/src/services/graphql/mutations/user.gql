@@ -1,0 +1,8 @@
+mutation updateSignatory($updatedDoc: UserInput!, $filter: UserInput!) {
+  updateUserEntity(updatedDoc: $updatedDoc, filter: $filter) {
+    ...BaseUserFields
+    contacts {
+      ...Contact
+    }
+  }
+}

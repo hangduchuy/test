@@ -1,0 +1,441 @@
+.service-page-container {
+  background-color: white;
+  height: 100%;
+  .separator {
+    display: inline-block;
+    padding: 0 15px;
+    color: @gray-color;
+  }
+  .custom-tabs-nav-bar {
+    width: 250px !important;
+  }
+  .tab-header {
+    .service-tab-header();
+    font-size: 18px;
+    align-items: center;
+    justify-content: center;
+    background-color: lighten(@gray-color, 10%);
+    font-weight: 500;
+  }
+  .add-button-container {
+    padding: 20px;
+    text-align: center;
+    &.transaction-type {
+      text-align: left;
+    }
+    & .add-service-button {
+      margin: 0;
+      width: 100%;
+    }
+    & .add-transaction-type-button {
+      margin: 0;
+    }
+  }
+  .tab-content {
+    & .tab-content-header {
+      display: flex;
+      justify-content: space-between;
+      padding: 15px 20px 10px 20px;
+      &-title {
+        font-size: 14px;
+        font-weight: 500;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        display: -webkit-box;
+        -webkit-line-clamp: 1;
+        -webkit-box-orient: vertical;
+      }
+      &-extra {
+        font-size: 14px;
+        color: @light-gray-color;
+      }
+    }
+    & .tab-content-body {
+      display: flex;
+      justify-content: space-between;
+      padding: 0px 20px 15px 20px;
+    }
+  }
+  .custom-tabs-active {
+    & .tab-content {
+      background-color: #e6faff;
+      color: @primary-color;
+      & .fee-info {
+        background-color: #e6faff;
+        color: @primary-color;
+        font-weight: 500;
+      }
+    }
+  }
+  .tab-body-container {
+    & .tab-body-header {
+      .service-tab-header();
+      padding: 20px 25px;
+      align-items: center;
+      & .header-burger-container {
+        margin-right: 10px;
+        display: none;
+        & button {
+          display: flex;
+          border: none;
+          background-color: transparent;
+          align-items: center;
+        }
+      }
+
+      & .title-container {
+        display: flex;
+        flex-flow: column wrap;
+        & .title {
+          font-size: 18px;
+          font-weight: 500;
+          overflow: hidden;
+          text-overflow: ellipsis;
+          display: -webkit-box;
+          -webkit-line-clamp: 1;
+          -webkit-box-orient: vertical;
+        }
+
+        & .subtitle {
+          font-size: 14px;
+          margin-top: 5px;
+          overflow: hidden;
+          text-overflow: ellipsis;
+          display: -webkit-box;
+          -webkit-line-clamp: 1;
+          -webkit-box-orient: vertical;
+        }
+      }
+      & .divider {
+        height: 100%;
+        margin: 0 24px;
+        border-left: 2px solid @gray-color;
+
+        @media screen and (max-width: @screen-md-max) {
+          margin: 0 16px;
+        }
+      }
+
+      & .service-fee {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+
+        @media screen and (max-width: @screen-md-max) {
+          gap: 12px;
+        }
+
+        & .service-fee__wrapper {
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+        }
+
+        & .automate-assign {
+          position: absolute;
+          right: 35px;
+          padding: 20px;
+        }
+
+        & .service-fee__value {
+          margin-top: 5px;
+          font-size: 15px;
+          font-weight: 500;
+          color: @primary-color;
+        }
+        & .service-fee__value__disabled {
+          color: grey;
+        }
+      }
+      & .header-action-buttons-container {
+        display: flex;
+        flex: 1 1 auto;
+        justify-content: flex-end;
+        @media screen and (max-width: @screen-md-max) {
+          flex-direction: column;
+          align-items: flex-end;
+          .delete-button, .edit-button {
+            text-align: center;
+            width: 56px;
+          }
+        }
+        & > span {
+          display: inline-block;
+          padding: 5px 8px;
+        }
+        & .edit-button {
+          color: @primary-color;
+          cursor: pointer;
+        }
+        & .delete-button {
+          color: red;
+          cursor: pointer;
+        }
+        & .separator {
+          @media screen and (max-width: @screen-md-max) {
+            display: none
+          }
+        }
+      }
+    }
+
+    & .transaction-type-container {
+      &:nth-child(2) {
+        border-top: 1px solid @gray-color;
+      }
+      border-bottom: 1px solid @gray-color;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+      cursor: pointer;
+
+      &:hover {
+        background-color: @hover-bg-color;
+      }
+
+      &.active {
+        background-color: @hover-bg-color;
+      }
+
+      & .transaction-detail-container {
+        font-size: 14px;
+        & > *:not(:first-child) {
+          margin-top: 5px;
+        }
+        & .transaction-type-name {
+          font-weight: 400;
+        }
+        & .transaction-type-description {
+          color: @light-gray-color;
+        }
+        & .transaction-price-container {
+          display: flex;
+          flex-flow: row nowrap;
+          align-items: center;
+          & .price-inner-container {
+            display: flex;
+            flex-flow: row nowrap;
+            & .client-tag {
+              max-height: 25.75px;
+              display: inline-block;
+              background-color: @nav-dark-bg;
+              color: @white-color;
+              text-align: center;
+              width: 50px;
+              border-radius: 6px;
+              padding: 5px 0;
+              font-size: 12px;
+            }
+            & .notary-tag {
+              max-height: 25.75px;
+              display: inline-block;
+              background-color: @primary-color;
+              color: @white-color;
+              text-align: center;
+              width: 50px;
+              border-radius: 6px;
+              padding: 5px 0;
+              font-size: 12px;
+            }
+            & .price-detail {
+              display: flex;
+              align-items: center;
+              margin-left: 8px;
+              & .price-number {
+                color: @primary-color;
+                margin-right: 5px;
+              }
+            }
+          }
+        }
+      }
+      & .transaction-action-buttons-container {
+        min-width: 50px;
+      }
+    }
+    // & .transaction-type-container:not(:nth-child(2)) {
+    //   padding-top: 20px
+    // }
+  }
+  &.mobile {
+    & .header-burger-container {
+      display: block !important;
+    }
+    & .transaction-price-container {
+      flex-direction: column !important;
+    }
+    & .price-inner-container {
+      width: 100%;
+      &:not(:first-of-type) {
+        margin-top: 5px;
+      }
+    }
+  }
+}
+
+.transaction-type-drawer {
+  .ant-tabs {
+    height: 100%;
+  }
+  .ant-tabs-content {
+    height: 100%;
+  }
+  .ant-drawer-close {
+    top: 0;
+    padding: 5px;
+  }
+  .ant-drawer-content-wrapper {
+    width: 600px !important;
+    max-width: 100%;
+    padding: 0;
+  }
+  .ant-drawer-header {
+    border: none;
+    padding: 30px 36px;
+    background-color: transparent;
+  }
+  .ant-tabs-nav {
+    margin-left: 16px;
+    margin-right: 16px;
+  }
+  .addable-addPlus-more {
+    margin-left: 16px;
+  }
+  .addable-addMore-button {
+    margin-left: 16px;
+  }
+
+  .specific-price-tab-container {
+    padding: 0 16px 32px;
+    display: flex;
+    max-height: 100%;
+    flex-direction: column;
+    .specific-price-contents {
+      overflow: auto;
+      margin-top: 25px;
+    }
+    .addable-input-element-container:not(:last-of-type) {
+      // border-bottom: 1px solid @light-gray-color;
+    } 
+    .addable-input-element-container:not(:first-of-type) {
+      padding-top: 20px;
+    }
+    .specific-price-detail {
+      display: flex;
+      align-items: center;
+      margin-top: 25px;
+      @media screen and (max-width: @screen-xs-max) {
+        flex-direction: column;
+        align-items: flex-start;
+        border: 1px solid @gray-color;
+        padding: 15px;
+        border-radius: 15px;
+        .delete-specific-price-button {
+          display: none;
+        }
+        .title {
+          width: 100%;
+        }
+      }
+      &:first-of-type {
+        margin-top: 0;
+        // border-bottom: 1px solid @light-gray-color;
+      } 
+      .text-input {
+        &::before {
+          color: #038FDE;
+          left: 0;
+          font-weight: 500;
+          font-size: 20px;
+        }
+        .ant-input {
+          padding-left: 16px !important;
+          color: #038FDE;
+          font-weight: 500;
+          font-size: 20px;
+          border: none;
+          box-shadow: none !important;
+          background-color: transparent !important;
+        }
+      }
+      
+      .title {
+        display: flex;
+        min-width: 200px;
+        width: 200px;
+        max-width: 100%;
+        align-items: center;
+        @media screen and (max-width: @screen-xs-max) {
+          width: 100%;
+        }
+        .delete-specific-price-button {
+          display: flex;
+          justify-content: flex-end;
+          flex: 1;
+          min-width: 50px;
+          @media screen and (min-width: @screen-sm-min) {
+            display: none;
+          }
+        }
+        .ant-tag {
+          margin-bottom: 0;
+          margin-top: 10px;
+          width: 70px;
+          text-align: center;
+        }
+      }
+      .price {
+        @media screen and (max-width: @screen-xs-max) {
+          margin-top: 15px;
+        }
+      }
+      .input-outer-container {
+        margin: 0 !important
+      }
+    }
+  }
+}
+
+.dark-theme {
+  .service-page-container {
+    & .tab-header {
+      background-color: @dark-theme-primary-color;
+    }
+    & .custom-tabs-nav-bar {
+      background: @dark-theme-primary-color;
+      border-right-color: @dark-theme-border-color;
+      & .tab-header {
+        color: @white-color;
+      }
+    }
+
+    & .custom-tabs-tab-nav {
+      &.custom-tabs-disabled {
+        background-color: @dark-theme-primary-color;
+      }
+      &.custom-tabs-active .tab-content {
+        background: @dark-theme-component-background;
+        border-color: lighten(@dark-theme-component-background, 8%);
+        color: @white-color;
+      }
+    }
+    & .custom-tabs-tab-content-container {
+      background: @dark-theme-primary-color;
+      & .transaction-type-container {
+        &:hover {
+          background: @dark-theme-component-background;
+        }
+        &.active {
+          background: @dark-hover-bg-color;
+        }
+      }
+    }
+    & .transaction-type-drawer {
+      .ant-drawer-title {
+        color: white;
+      }
+    }
+  }
+}

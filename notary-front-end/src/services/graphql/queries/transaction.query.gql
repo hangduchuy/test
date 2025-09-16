@@ -1,0 +1,86 @@
+query getTransactions(
+  $pagination: PageOptionsDto
+  $order: TransactionSortFields
+  $query: String
+  $withoutNotary: Boolean
+  $locationIds: [String!]
+  $onlyMine: Boolean
+) {
+  getTransactions(
+    pagination: $pagination
+    order: $order
+    query: $query
+    withoutNotary: $withoutNotary
+    locationIds: $locationIds
+    onlyMine: $onlyMine
+  ) {
+    data {
+      ...BaseTransactionFields
+      clientFee
+      reference
+      createdBy {
+        ...BaseUserFields
+      }
+      assigners {
+        ...BaseUserFields
+        avatar {
+          ...Avatar
+        }
+      }
+      appointmentCount
+    }
+    meta {
+      ...Meta
+    }
+  }
+}
+
+query getDetailTransaction($id: String!) {
+  getOneTransaction(id: $id) {
+    ...BaseTransactionFields
+    requiredScanDoc
+    isPaid
+    returnShippingAddress
+    ...TransactionFee
+    documents {
+      ...BaseDocumentFields
+      files {
+        ...BaseFileFields
+      }
+    }
+    transactionType {
+      ...BaseTransactionTypeFields
+    }
+    createdBy {
+      ...BaseUserFields
+    }
+    assigners {
+      ...BaseUserFields
+      avatar {
+        ...Avatar
+      }
+    }
+    price {
+      id
+      ...NotaryOffer
+    }
+    location {
+      ...BaseLocationFields
+    }
+    appointments {
+      ...AppointmentCollapse
+    }
+    signatories {
+      ...BaseSignatoryFields
+      avatar {
+        ...Avatar
+      }
+      contacts {
+        ...Contact
+      }
+    }
+    assignedAppointmentSignatories {
+      ...BaseSignatoryFields
+    }
+  }
+}

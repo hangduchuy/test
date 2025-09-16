@@ -1,0 +1,30 @@
+{
+  "errors": [
+    {
+      "message": "Must upload files first (From Cypress)!",
+      "locations": [{ "line": 228, "column": 3 }],
+      "path": ["updateAppointmentEntity"],
+      "extensions": {
+        "code": "INTERNAL_SERVER_ERROR",
+        "exception": {
+          "response": {
+            "statusCode": 500,
+            "message": "Must upload files first (From Cypress)!",
+            "error": "Internal Server Error"
+          },
+          "status": 500,
+          "message": "Must upload files first (From Cypress)!",
+          "stacktrace": [
+            "Error: Must upload files first!",
+            "    at AppointmentResolver.<anonymous> (D:\\Work\\Repositories\\notary-back-end\\dist-local\\main.js:32624:27)",
+            "    at Generator.next (<anonymous>)",
+            "    at fulfilled (D:\\Work\\Repositories\\notary-back-end\\dist-local\\main.js:32430:58)",
+            "    at runMicrotasks (<anonymous>)",
+            "    at processTicksAndRejections (node:internal/process/task_queues:96:5)"
+          ]
+        }
+      }
+    }
+  ],
+  "data": null
+}

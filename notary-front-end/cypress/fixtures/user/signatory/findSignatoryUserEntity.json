@@ -1,0 +1,74 @@
+{
+  "data": {
+    "findSignatoryUserEntity": {
+      "data": [
+        {
+          "id": "fe593c5d-942f-40ff-abed-7bce60e75d0e",
+          "updatedAt": "2023-03-27T19:55:51.907Z",
+          "createdAt": "2023-03-28T02:55:51.907Z",
+          "status": "SENT",
+          "email": "signatoryTest@zigvy.com",
+          "firstName": "Ngoc",
+          "lastName": " Luc",
+          "role": "SIGNATORY",
+          "isVerified": false,
+          "ableScanDoc": false,
+          "mainLocation": null,
+          "__typename": "User",
+          "contacts": [
+            {
+              "id": "53e7bf3d-662e-4dfa-bacb-3226d0047bbc",
+              "updatedAt": "2023-03-27T19:55:52.084Z",
+              "createdAt": "2023-03-27T19:55:52.084Z",
+              "status": "ACTIVE",
+              "number": "87465345611",
+              "numberType": "CELL",
+              "type": "MAIN",
+              "__typename": "Contact"
+            }
+          ],
+          "avatar": null,
+          "isAssignedSignatoryTransactions": false
+        },
+        {
+          "id": "f33d59a8-8f36-4a53-afe7-da562f96bc49",
+          "updatedAt": "2023-03-31T02:58:05.042Z",
+          "createdAt": "2023-03-31T09:58:03.984Z",
+          "status": "ACTIVE",
+          "email": "signatoryAccount@zigvy.com",
+          "firstName": "Signatory",
+          "lastName": "Zigvy",
+          "role": "SIGNATORY",
+          "isVerified": false,
+          "ableScanDoc": false,
+          "mainLocation": null,
+          "__typename": "User",
+          "contacts": [
+            {
+              "id": "771f7c34-13b2-4bdc-b5e5-f3c950d476cf",
+              "updatedAt": "2023-03-31T02:58:04.150Z",
+              "createdAt": "2023-03-31T02:58:04.150Z",
+              "status": "ACTIVE",
+              "number": "87465345678",
+              "numberType": "CELL",
+              "type": "MAIN",
+              "__typename": "Contact"
+            }
+          ],
+          "avatar": null,
+          "isAssignedSignatoryTransactions": false
+        }
+      ],
+      "meta": {
+        "page": 1,
+        "take": 10,
+        "itemCount": 2,
+        "hasNextPage": false,
+        "hasPreviousPage": false,
+        "pageCount": 1,
+        "__typename": "PageMetaDto"
+      },
+      "__typename": "UserEntityPageDto"
+    }
+  }
+}

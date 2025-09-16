@@ -1,0 +1,37 @@
+export { ReviewStatusEnum as REVIEW } from './userReview.constant';
+
+export enum TRANSACTION {
+  CREATE = 'TRANSACTION_CREATE',
+  CANCELLED = 'TRANSACTION_CANCELLED',
+  PAID = 'TRANSACTION_PAID',
+}
+
+export enum APPOINTMENT {
+  CREATE = 'APPOINTMENT_CREATE',
+  ASSIGN = 'APPOINTMENT_ASSIGN',
+  APPROVED = 'APPOINTMENT_APPROVED',
+  REJECT = 'APPOINTMENT_REJECT',
+  CANCELLED = 'APPOINTMENT_CANCELLED',
+}
+
+export enum AUTH {
+  RESET = 'reset-password',
+  SIGNUP = 'signup',
+}
+
+export enum PAYMENT {
+  CREATED = 'PAYMENT_CREATED',
+}
+
+export enum INVOICE {
+  CREATED = 'INVOICE_CREATED',
+}
+
+export enum USER {
+  ENABLE = 'ENABLE_USER',
+  DISABLE = 'DISABLE_USER',
+}
+
+export enum CONTACT {
+  SEND_CONTACT_EMAIL = 'CONTACT_SEND_CONTACT_EMAIL',
+}

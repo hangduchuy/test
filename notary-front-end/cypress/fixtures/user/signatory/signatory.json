@@ -1,0 +1,43 @@
+{
+    "user": {
+        "id": "f33d59a8-8f36-4a53-afe7-da562f96bc49",
+        "createdAt": "2023-03-28T02:55:51.907Z",
+        "updatedAt": "2023-03-27T19:55:51.907Z",
+        "status": "SENT",
+        "email": "signatory@zigvy.com",
+        "role": "SIGNATORY",
+        "firstName": "Ngoc",
+        "lastName": " Luc",
+        "company": null,
+        "companyRole": null,
+        "address1": null,
+        "address2": null,
+        "city": null,
+        "zip": null,
+        "state": null,
+        "paymentAddress": null,
+        "paymentDetail": null,
+        "shippingAddress": null,
+        "availabilityTimezone": null,
+        "isVerified": false,
+        "userAddress": null,
+        "docShippingAddress": null,
+        "maximumDistance": null,
+        "backupStatus": null,
+        "emailDisable": {
+            "all": false,
+            "invoice": false,
+            "payment": false,
+            "profile": false,
+            "assignment": false,
+            "appointment": false,
+            "transaction": false
+        },
+        "mainLocation": null,
+        "ableScanDoc": false
+    },
+    "token": {
+        "expiresIn": 3600,
+        "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImYzM2Q1OWE4LThmMzYtNGE1My1hZmU3LWRhNTYyZjk2YmM0OSIsInR5cGUiOiJBQ0NFU1NfVE9LRU4iLCJpYXQiOjE2ODA2ODc3ODYsImV4cCI6MTY4MDY5MTM4Nn0.hdXDot8ixcMrXsJTAH0fa87LgNLKvkLqJCEpZKLqQ10"
+    }
+}

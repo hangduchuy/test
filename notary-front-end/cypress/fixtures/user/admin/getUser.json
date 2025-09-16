@@ -1,0 +1,48 @@
+{
+    "data": {
+        "findOneUserEntity": {
+            "id": "aec18ba6-b830-4b88-843c-29d8b64445b1",
+            "status": "ACTIVE",
+            "email": "admin@zigvy.com",
+            "role": "ADMIN",
+            "firstName": "Admin",
+            "lastName": "Notarizeme",
+            "avatar": null,
+            "availability": [],
+            "availabilityTimezone": "America/Phoenix",
+            "maximumDistance": null,
+            "otherEmails": [],
+            "contacts": [],
+            "documents": [],
+            "notaryServiceTypes": [],
+            "address1": "111 W Monroe St, Phoenix, AZ 85003, USA",
+            "address2": "111 W Monroe St, Phoenix, AZ 85003, USA",
+            "city": "Phoenix",
+            "zip": "85003",
+            "state": "AZ",
+            "paymentDetail": null,
+            "paymentAddress": null,
+            "isVerified": true,
+            "userAddress": null,
+            "docShippingAddress": null,
+            "companyRole": null,
+            "emailDisable": {
+                "all": false,
+                "invoice": false,
+                "payment": false,
+                "profile": false,
+                "assignment": false,
+                "appointment": false,
+                "transaction": false
+            },
+            "ableScanDoc": false,
+            "assignedTransactions": [],
+            "company": null,
+            "inviteUrl": "http://localhost:3000/signup?token=83707d28136258dc8f76192a1c3244ea5142c2c0dd22b7bdf31f0475b05efe98",
+            "usersLocations": [],
+            "isAssignedTransaction": false,
+            "mainLocation": null,
+            "__typename": "User"
+        }
+    }
+}

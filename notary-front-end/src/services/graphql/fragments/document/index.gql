@@ -1,0 +1,7 @@
+fragment BaseDocumentFields on Document {
+  id
+  type
+  createdAt
+  details
+  subType
+}
